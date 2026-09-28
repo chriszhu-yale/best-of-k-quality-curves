@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "case": "RLH_MATH500_DS_ORM-Deepseek",
+  "splits": 100,
+  "audits_per_split": 20,
+  "methods": [
+    "envelope",
+    "harmonic",
+    "geometric_grid"
+  ],
+  "arrays": {
+    "selected_k": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "calibration_error": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "split_permutations": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "calibration_curve": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "test_curve": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "quotas": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "grid_budgets": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "full_label_selected_k": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "test_oracle_k": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    }
+  }
+}

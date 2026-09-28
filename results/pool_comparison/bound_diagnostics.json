@@ -1,0 +1,62 @@
+[
+  {
+    "L": 16,
+    "M": 100,
+    "B": 2.3744505494505495,
+    "n": 512,
+    "quota_radius": 0.2610228396943611,
+    "n_precensus": 1584,
+    "precensus_radius": 0.015980990185369047,
+    "census": 1600,
+    "loose_initialization_radius": 0.43344148761682816,
+    "census_radius": 0.0
+  },
+  {
+    "L": 32,
+    "M": 512,
+    "B": 2.6308179723502305,
+    "n": 512,
+    "quota_radius": 0.3264944077322239,
+    "n_precensus": 16221,
+    "precensus_radius": 0.005210937288535185,
+    "census": 16384,
+    "loose_initialization_radius": 0.4661997091828581,
+    "census_radius": 0.0
+  },
+  {
+    "L": 256,
+    "M": 500,
+    "B": 3.39511718988815,
+    "n": 512,
+    "quota_radius": 0.483211444690884,
+    "n_precensus": 126720,
+    "precensus_radius": 0.0018189967889735606,
+    "census": 128000,
+    "loose_initialization_radius": 0.7344637995418761,
+    "census_radius": 0.0
+  },
+  {
+    "L": 1024,
+    "M": 500,
+    "B": 3.904492118556662,
+    "n": 2048,
+    "quota_radius": 0.2708032250423597,
+    "n_precensus": 506880,
+    "precensus_radius": 0.0009157284996092928,
+    "census": 512000,
+    "loose_initialization_radius": 0.3965154223839683,
+    "census_radius": 0.0
+  },
+  {
+    "L": 2048,
+    "M": 500,
+    "B": 4.15933883681163,
+    "n": 4096,
+    "quota_radius": 0.18635965300468352,
+    "n_precensus": 1013760,
+    "precensus_radius": 0.000649500609432174,
+    "census": 1024000,
+    "loose_initialization_radius": 0.29027042672552045,
+    "census_radius": 0.0
+  }
+]

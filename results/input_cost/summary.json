@@ -1,0 +1,204 @@
+{
+  "rows": [
+    {
+      "family": "SummEval",
+      "alpha": 0.0,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.008115139219505513,
+          "se_mean_error": 7.672110044028239e-05,
+          "expected_labels": 512.0,
+          "expected_inputs": 100.0,
+          "observed_cost": 512.0
+        },
+        "whole_pool": {
+          "mean_error": 0.014425377977852594,
+          "se_mean_error": 0.0001264407608214399,
+          "expected_labels": 512.0,
+          "expected_inputs": 32.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 0.5625599018594005,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.42735512552633503,
+        1.184825776928183
+      ]
+    },
+    {
+      "family": "SummEval",
+      "alpha": 0.5,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.008820904811440612,
+          "se_mean_error": 8.277354955448333e-05,
+          "expected_labels": 462.0,
+          "expected_inputs": 100.0,
+          "observed_cost": 512.0
+        },
+        "whole_pool": {
+          "mean_error": 0.014767438395565477,
+          "se_mean_error": 0.00012998738966401191,
+          "expected_labels": 496.33333333333337,
+          "expected_inputs": 31.333333333333336,
+          "observed_cost": 511.99799999999993
+        }
+      },
+      "ratio_of_mean_errors": 0.597321253365746,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.463622277347268,
+        1.2388115766208394
+      ]
+    },
+    {
+      "family": "SummEval",
+      "alpha": 1.0,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.0097505432269404,
+          "se_mean_error": 9.214540675701592e-05,
+          "expected_labels": 412.0,
+          "expected_inputs": 100.0,
+          "observed_cost": 512.0
+        },
+        "whole_pool": {
+          "mean_error": 0.015105048812037723,
+          "se_mean_error": 0.00013315395442875256,
+          "expected_labels": 481.0,
+          "expected_inputs": 31.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 0.6455155059922655,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.49818310002975547,
+        1.365110047943602
+      ]
+    },
+    {
+      "family": "SummEval",
+      "alpha": 5.0,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.022975758100145266,
+          "se_mean_error": 0.00019561444953986637,
+          "expected_labels": 124.55361711942747,
+          "expected_inputs": 77.48927657611452,
+          "observed_cost": 511.74075
+        },
+        "whole_pool": {
+          "mean_error": 0.017375622895526542,
+          "se_mean_error": 0.00015748128986243303,
+          "expected_labels": 387.0,
+          "expected_inputs": 25.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 1.3222983854041004,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.9928314833649781,
+        2.682251090129165
+      ]
+    },
+    {
+      "family": "WMT22",
+      "alpha": 0.0,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.0108079673313024,
+          "se_mean_error": 7.774343962767859e-05,
+          "expected_labels": 512.0,
+          "expected_inputs": 450.3076523084434,
+          "observed_cost": 512.0
+        },
+        "whole_pool": {
+          "mean_error": 0.020652577239953583,
+          "se_mean_error": 0.00019199902704444946,
+          "expected_labels": 512.0,
+          "expected_inputs": 37.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 0.5233229347470384,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.5139370344726665,
+        0.5373666083506684
+      ]
+    },
+    {
+      "family": "WMT22",
+      "alpha": 0.5,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.013264778575882548,
+          "se_mean_error": 9.639939379317515e-05,
+          "expected_labels": 351.24221653635743,
+          "expected_inputs": 321.515566927285,
+          "observed_cost": 511.98224999999996
+        },
+        "whole_pool": {
+          "mean_error": 0.02096623836267899,
+          "se_mean_error": 0.00019395033620504777,
+          "expected_labels": 494.0,
+          "expected_inputs": 36.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 0.6326732695882421,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.6246734155960717,
+        0.6562193704755048
+      ]
+    },
+    {
+      "family": "WMT22",
+      "alpha": 1.0,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.015492962045320935,
+          "se_mean_error": 0.00011187417098275005,
+          "expected_labels": 264.52992781344415,
+          "expected_inputs": 247.47007218655583,
+          "observed_cost": 511.97274999999996
+        },
+        "whole_pool": {
+          "mean_error": 0.021296949603846527,
+          "se_mean_error": 0.0001988694294670301,
+          "expected_labels": 477.0,
+          "expected_inputs": 35.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 0.7274732923499377,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        0.7200332309332383,
+        0.7512269926810337
+      ]
+    },
+    {
+      "family": "WMT22",
+      "alpha": 5.0,
+      "methods": {
+        "envelope": {
+          "mean_error": 0.02663780424574771,
+          "se_mean_error": 0.00020269636367966978,
+          "expected_labels": 86.9147128729503,
+          "expected_inputs": 85.01705742540993,
+          "observed_cost": 512.1034999999999
+        },
+        "whole_pool": {
+          "mean_error": 0.024130916563184182,
+          "se_mean_error": 0.00022665466786284339,
+          "expected_labels": 377.0,
+          "expected_inputs": 27.0,
+          "observed_cost": 512.0
+        }
+      },
+      "ratio_of_mean_errors": 1.103886964923173,
+      "casewise_envelope_to_whole_pool_ratio_range": [
+        1.0776265181994777,
+        1.1473312862180767
+      ]
+    }
+  ]
+}

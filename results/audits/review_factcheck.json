@@ -1,0 +1,153 @@
+{
+  "theorem4_budget_check": [
+    {
+      "M": 512,
+      "L": 32,
+      "B": 2.6308179723502345,
+      "corpus": 16384,
+      "coarse_sufficient_budget": 20897,
+      "complement_sufficient_example": {
+        "n": 10579,
+        "radius": 0.049883573384372264
+      }
+    },
+    {
+      "M": 100,
+      "L": 16,
+      "B": 2.374450549450547,
+      "corpus": 1600,
+      "coarse_sufficient_budget": 18653,
+      "complement_sufficient_example": {
+        "n": 1481,
+        "radius": 0.048181501419010946
+      }
+    },
+    {
+      "M": 1315,
+      "L": 14,
+      "B": 2.321428571428567,
+      "corpus": 18410,
+      "coarse_sufficient_budget": 18193,
+      "complement_sufficient_example": {
+        "n": 10959,
+        "radius": 0.04974920054338532
+      }
+    },
+    {
+      "M": 1875,
+      "L": 14,
+      "B": 2.321428571428567,
+      "corpus": 26250,
+      "coarse_sufficient_budget": 18193,
+      "complement_sufficient_example": {
+        "n": 12082,
+        "radius": 0.04972720222237028
+      }
+    },
+    {
+      "M": 500,
+      "L": 2048,
+      "B": 4.159338836805364,
+      "corpus": 1024000,
+      "coarse_sufficient_budget": 36560,
+      "complement_sufficient_example": {
+        "n": 27596,
+        "radius": 0.04792772191401553
+      }
+    }
+  ],
+  "proposal_geometry": [
+    {
+      "L": 14,
+      "B": 2.321428571428567,
+      "H": 3.251562326562327,
+      "harmonic_gamma": 0.7139425107938399,
+      "B_over_H": 0.7139425107938399,
+      "generic_minimax_gamma": 0.6443650303190799,
+      "gaussian_width_gamma": 0.9246689384295012
+    },
+    {
+      "L": 16,
+      "B": 2.374450549450547,
+      "H": 3.3807289932289937,
+      "harmonic_gamma": 0.7023486810703119,
+      "B_over_H": 0.7023486810703118
+    },
+    {
+      "L": 32,
+      "B": 2.6308179723502345,
+      "H": 4.05849519543652,
+      "harmonic_gamma": 0.6482249813449042,
+      "B_over_H": 0.6482249813449074
+    },
+    {
+      "L": 256,
+      "B": 3.395117189887693,
+      "H": 6.124344962817281,
+      "harmonic_gamma": 0.5543641337155988,
+      "B_over_H": 0.5543641337155988
+    },
+    {
+      "L": 1024,
+      "B": 3.9044921185547423,
+      "H": 7.509175672278134,
+      "harmonic_gamma": 0.5199628146893781,
+      "B_over_H": 0.5199628146893782,
+      "generic_minimax_gamma": 0.6780620568484284,
+      "gaussian_width_gamma": 0.2286634054664779
+    },
+    {
+      "L": 2048,
+      "B": 4.159338836805364,
+      "H": 8.202078771817717,
+      "harmonic_gamma": 0.5071078872220566,
+      "B_over_H": 0.5071078872220566,
+      "generic_minimax_gamma": 0.6832138867638027,
+      "gaussian_width_gamma": 0.12275904981590594
+    },
+    {
+      "L": 10000,
+      "B": 4.742538327833278,
+      "H": 9.787606036044382,
+      "harmonic_gamma": 0.4845452821014804,
+      "B_over_H": 0.4845452821014804
+    },
+    {
+      "L": 1000000,
+      "B": 6.43662873395404,
+      "H": 14.392726722865726,
+      "harmonic_gamma": 0.44721398925251366,
+      "B_over_H": 0.4472139892525137
+    }
+  ],
+  "bootstrap_coverage": [
+    {
+      "group": "PPE",
+      "n": 512,
+      "mean_coverage": 0.9506666666666665,
+      "min_coverage": 0.926,
+      "replications_per_setting": 500
+    },
+    {
+      "group": "PPE",
+      "n": 1024,
+      "mean_coverage": 0.9490666666666667,
+      "min_coverage": 0.932,
+      "replications_per_setting": 500
+    },
+    {
+      "group": "SummEval",
+      "n": 512,
+      "mean_coverage": 0.943,
+      "min_coverage": 0.934,
+      "replications_per_setting": 500
+    },
+    {
+      "group": "SummEval",
+      "n": 1024,
+      "mean_coverage": 0.9470000000000001,
+      "min_coverage": 0.944,
+      "replications_per_setting": 500
+    }
+  ]
+}

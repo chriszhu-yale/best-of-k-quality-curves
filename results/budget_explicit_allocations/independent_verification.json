@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "independent_regret_and_se_rows": 720,
+  "envelope_choices_exactly_replayed": 180000,
+  "maximum_recalculation_difference": 1.3877787807814457e-17,
+  "all_original_sources_unchanged": true,
+  "methodology": "Direct per-split evaluation of raw selected budgets on original test curves; SE across 100 split means"
+}

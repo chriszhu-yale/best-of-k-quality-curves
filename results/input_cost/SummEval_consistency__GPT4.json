@@ -1,0 +1,499 @@
+{
+  "case": "SummEval_consistency__GPT4",
+  "M": 100,
+  "L": 16,
+  "truth": [
+    0.9151041666666666,
+    0.9800486111111112,
+    0.9913050595238095,
+    0.9941694139194139,
+    0.9952566010378511,
+    0.995751227938728,
+    0.9960033508158507,
+    0.9961541051541051,
+    0.9962674096736597,
+    0.9963745629370631,
+    0.9964932463369962,
+    0.9966346153846154,
+    0.9968050595238096,
+    0.9970069444444445,
+    0.9972395833333334,
+    0.9975
+  ],
+  "plan_sha256": "64f8951b4552928e7cbc287fc00a7e3af786f94ecd950d382c62fde54841cd14",
+  "rows": [
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "envelope",
+      "alpha": 0.0,
+      "n_lower": 512,
+      "n_upper": 512,
+      "probability_upper": 0.0,
+      "expected_labels": 512.0,
+      "expected_inputs": 100.0,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        18,
+        20,
+        22,
+        25,
+        29,
+        36,
+        49,
+        80,
+        100
+      ],
+      "quotas_upper": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        18,
+        20,
+        22,
+        25,
+        29,
+        36,
+        49,
+        80,
+        100
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.007853558772918606,
+        "se": 0.00017198091969592986
+      },
+      "labels": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 100.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 8.269489317735967e-05,
+      "raw_key": "envelope_alpha_0"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "whole_pool",
+      "alpha": 0.0,
+      "n_lower": 512,
+      "n_upper": 512,
+      "probability_upper": 0.0,
+      "expected_labels": 512.0,
+      "expected_inputs": 32.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.006628450296954201,
+        "se": 0.0001341160123228933
+      },
+      "labels": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 32.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 5.130208333392616e-05,
+      "raw_key": "whole_pool_alpha_0"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "envelope",
+      "alpha": 0.5,
+      "n_lower": 462,
+      "n_upper": 462,
+      "probability_upper": 0.0,
+      "expected_labels": 462.0,
+      "expected_inputs": 100.0,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        17,
+        17,
+        17,
+        16,
+        16,
+        16,
+        16,
+        16,
+        18,
+        20,
+        22,
+        26,
+        32,
+        43,
+        70,
+        100
+      ],
+      "quotas_upper": [
+        17,
+        17,
+        17,
+        16,
+        16,
+        16,
+        16,
+        16,
+        18,
+        20,
+        22,
+        26,
+        32,
+        43,
+        70,
+        100
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.008403425537552413,
+        "se": 0.00018609314460369455
+      },
+      "labels": {
+        "mean": 462.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 100.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.00018446503409597081,
+      "raw_key": "envelope_alpha_0.5"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "whole_pool",
+      "alpha": 0.5,
+      "n_lower": 496,
+      "n_upper": 497,
+      "probability_upper": 0.3333333333333333,
+      "expected_labels": 496.33333333333337,
+      "expected_inputs": 31.333333333333336,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.006783457384596619,
+        "se": 0.00013779487387383026
+      },
+      "labels": {
+        "mean": 496.324,
+        "se": 0.014806864733738984
+      },
+      "distinct_inputs": {
+        "mean": 31.324,
+        "se": 0.014806864733738986
+      },
+      "cost": {
+        "mean": 511.986,
+        "se": 0.022210297100608477
+      },
+      "cost_range": [
+        511.5,
+        513.0
+      ],
+      "probability_cost_exceeds_expectation": 0.324,
+      "cost_q05_q95": [
+        511.5,
+        513.0
+      ],
+      "maximum_coordinate_bias": 6.539468525812442e-05,
+      "raw_key": "whole_pool_alpha_0.5"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "envelope",
+      "alpha": 1.0,
+      "n_lower": 412,
+      "n_upper": 412,
+      "probability_upper": 0.0,
+      "expected_labels": 412.0,
+      "expected_inputs": 100.0,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        15,
+        17,
+        19,
+        23,
+        28,
+        37,
+        61,
+        100
+      ],
+      "quotas_upper": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        15,
+        17,
+        19,
+        23,
+        28,
+        37,
+        61,
+        100
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.00947588388300706,
+        "se": 0.0002067658846004777
+      },
+      "labels": {
+        "mean": 412.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 100.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.00016795634145061467,
+      "raw_key": "envelope_alpha_1"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "whole_pool",
+      "alpha": 1.0,
+      "n_lower": 481,
+      "n_upper": 481,
+      "probability_upper": 0.0,
+      "expected_labels": 481.0,
+      "expected_inputs": 31.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.006941479844267138,
+        "se": 0.00014269359601466408
+      },
+      "labels": {
+        "mean": 481.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 31.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.00010735327061062172,
+      "raw_key": "whole_pool_alpha_1"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "envelope",
+      "alpha": 5.0,
+      "n_lower": 124,
+      "n_upper": 125,
+      "probability_upper": 0.5536171194274793,
+      "expected_labels": 124.55361711942747,
+      "expected_inputs": 77.48927657611452,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        7,
+        9,
+        14,
+        52
+      ],
+      "quotas_upper": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        7,
+        9,
+        14,
+        53
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.021458432658813812,
+        "se": 0.0004624028835364092
+      },
+      "labels": {
+        "mean": 124.51,
+        "se": 0.015816135752773183
+      },
+      "distinct_inputs": {
+        "mean": 77.512,
+        "se": 0.08749577996401606
+      },
+      "cost": {
+        "mean": 512.07,
+        "se": 0.4393268807028635
+      },
+      "cost_range": [
+        470.0,
+        555.0
+      ],
+      "probability_cost_exceeds_expectation": 0.482,
+      "cost_q05_q95": [
+        489.0,
+        535.0
+      ],
+      "maximum_coordinate_bias": 0.0003451102485324542,
+      "raw_key": "envelope_alpha_5"
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "method": "whole_pool",
+      "alpha": 5.0,
+      "n_lower": 387,
+      "n_upper": 387,
+      "probability_upper": 0.0,
+      "expected_labels": 387.0,
+      "expected_inputs": 25.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.008000158052980965,
+        "se": 0.00016666931217763188
+      },
+      "labels": {
+        "mean": 387.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 25.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.00014284722222079882,
+      "raw_key": "whole_pool_alpha_5"
+    }
+  ],
+  "raw_sha256": "457ce2fb8b8bc3f49c3d17f84c5c912c3cae68338490fb494543692ee7757042"
+}

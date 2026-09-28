@@ -1,0 +1,541 @@
+{
+  "arrays": [
+    {
+      "case": "PPE_math__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -12.5,
+        -5.875,
+        -0.0446777344,
+        6.3125,
+        14.8125
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_math__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        0.11328125,
+        0.1298828125,
+        0.142578125,
+        0.154296875,
+        0.166015625
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_math__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -1.52734375,
+        -0.9887695312,
+        -0.578125,
+        -0.1638183594,
+        0.3514404297
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_mmlu_pro__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -18.625,
+        -13.75,
+        -8.8125,
+        -2.65625,
+        5.59375
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_mmlu_pro__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        0.0747070312,
+        0.0908203125,
+        0.1020507812,
+        0.1137695312,
+        0.1298828125
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_mmlu_pro__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -0.955078125,
+        -0.439453125,
+        -0.0701599121,
+        0.2932128906,
+        0.7319335938
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_gpqa__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -14.8125,
+        -9.0625,
+        -3.4375,
+        3.359375,
+        12.6875
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_gpqa__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        0.1176757812,
+        0.1396484375,
+        0.154296875,
+        0.1669921875,
+        0.181640625
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_gpqa__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -0.6110839844,
+        -0.1522216797,
+        0.20294189455,
+        0.5356445312,
+        0.9299316406
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_ifeval__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -13.625,
+        -8.8125,
+        -5.03125,
+        -1.375,
+        3.515625
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_ifeval__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        0.10546875,
+        0.130859375,
+        0.14453125,
+        0.1552734375,
+        0.1689453125
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_ifeval__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "score_edges": [
+        -0.2913818359,
+        0.28125,
+        0.7490234375,
+        1.17578125,
+        1.6943359375
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B",
+      "M": 507,
+      "L": 32,
+      "score_edges": [
+        2.4661458333333286,
+        10.375,
+        15.875,
+        21.375,
+        28.125
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_mbpp_plus__ArmoRM-Llama3-8B-v0.1",
+      "M": 507,
+      "L": 32,
+      "score_edges": [
+        0.14453125,
+        0.1552734375,
+        0.162109375,
+        0.1689453125,
+        0.17578125
+      ],
+      "bins": 6
+    },
+    {
+      "case": "PPE_mbpp_plus__internlm2-1_8b-reward",
+      "M": 507,
+      "L": 32,
+      "score_edges": [
+        0.6434733072833332,
+        1.1875,
+        1.62109375,
+        2.013671875,
+        2.47265625
+      ],
+      "bins": 6
+    },
+    {
+      "case": "SummEval_coherence__GPT4",
+      "M": 100,
+      "L": 16,
+      "score_edges": [
+        0.25,
+        0.3125,
+        0.42500000000000004,
+        0.5,
+        0.6
+      ],
+      "bins": 6
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "score_edges": [
+        0.3845394736842105,
+        0.5875,
+        0.7309210526315789,
+        0.8125,
+        0.9125000000000001
+      ],
+      "bins": 6
+    },
+    {
+      "case": "SummEval_fluency__GPT4",
+      "M": 100,
+      "L": 16,
+      "score_edges": [
+        0.25,
+        0.42500000000000004,
+        0.5
+      ],
+      "bins": 4
+    },
+    {
+      "case": "SummEval_relevance__GPT4",
+      "M": 100,
+      "L": 16,
+      "score_edges": [
+        0.30000000000000004,
+        0.42500000000000004,
+        0.5375,
+        0.625,
+        0.7125
+      ],
+      "bins": 6
+    },
+    {
+      "case": "SAL_256",
+      "M": 500,
+      "L": 256,
+      "score_edges": [
+        0.2451171875,
+        0.62109375,
+        0.89453125,
+        0.98046875,
+        1.0
+      ],
+      "bins": 6
+    },
+    {
+      "case": "SAL_1024",
+      "M": 500,
+      "L": 1024,
+      "score_edges": [
+        0.26953125,
+        0.62109375,
+        0.89453125,
+        0.98046875,
+        1.0
+      ],
+      "bins": 6
+    },
+    {
+      "case": "SAL_2048",
+      "M": 500,
+      "L": 2048,
+      "score_edges": [
+        0.2451171875,
+        0.62109375,
+        0.89453125,
+        0.98046875,
+        1.0
+      ],
+      "bins": 6
+    }
+  ],
+  "tasks": [
+    {
+      "case": "PPE_math__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_math__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_math__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_math__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_math__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_math__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_mmlu_pro__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_mmlu_pro__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_mmlu_pro__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_mmlu_pro__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_mmlu_pro__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_mmlu_pro__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_gpqa__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_gpqa__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_gpqa__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_gpqa__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_gpqa__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_gpqa__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_ifeval__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_ifeval__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_ifeval__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_ifeval__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_ifeval__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_ifeval__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_mbpp_plus__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_mbpp_plus__ArmoRM-Llama3-8B-v0.1",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "PPE_mbpp_plus__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "PPE_mbpp_plus__internlm2-1_8b-reward",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SummEval_coherence__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SummEval_coherence__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SummEval_fluency__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SummEval_fluency__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SummEval_relevance__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SummEval_relevance__GPT4",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SAL_256",
+      "budget": 512,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SAL_256",
+      "budget": 512,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SAL_256",
+      "budget": 2048,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SAL_256",
+      "budget": 2048,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SAL_1024",
+      "budget": 2048,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SAL_1024",
+      "budget": 2048,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SAL_1024",
+      "budget": 8192,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SAL_1024",
+      "budget": 8192,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SAL_2048",
+      "budget": 4096,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SAL_2048",
+      "budget": 4096,
+      "pilot_fraction": 0.25
+    },
+    {
+      "case": "SAL_2048",
+      "budget": 16384,
+      "pilot_fraction": 0.125
+    },
+    {
+      "case": "SAL_2048",
+      "budget": 16384,
+      "pilot_fraction": 0.25
+    }
+  ],
+  "array_sha256": "c4832d1dd08ca4ec85aded4fa29f16d759230597c1ccdba0ee8806ee841f4dbd"
+}

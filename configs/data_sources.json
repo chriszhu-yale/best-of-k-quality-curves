@@ -1,0 +1,234 @@
+{
+  "small": [
+    {
+      "path": "sources/ppe/data.zip",
+      "url": "https://huggingface.co/datasets/lmarena-ai/ppe-result-data/resolve/e12638f5e3751057068947cae94afa75a6511cbe/data.zip",
+      "bytes": 167315632,
+      "sha256": "2eaafe748c193139675888f94a7e10537bb165b2b700c51f9521255163c2ed4d"
+    },
+    {
+      "path": "sources/geval/summeval.json",
+      "url": "https://raw.githubusercontent.com/nlpyang/geval/6f84404ce4503d2ba0cde0293c5d402ecf2976a8/data/summeval.json",
+      "bytes": 5052406,
+      "sha256": "b109068754e58722f7e50f1bef70cf121eb34c9015fc3486f51bc5b8e3e3ec81"
+    },
+    {
+      "path": "sources/geval/gpt4_coh_detailed.json",
+      "url": "https://raw.githubusercontent.com/nlpyang/geval/6f84404ce4503d2ba0cde0293c5d402ecf2976a8/results/gpt4_coh_detailed.json",
+      "bytes": 11728239,
+      "sha256": "bec62a6a8408b7f0c7a55a665d8c9a44b97eecf671bf0b4319284b192d218508"
+    },
+    {
+      "path": "sources/geval/gpt4_con_detailed.json",
+      "url": "https://raw.githubusercontent.com/nlpyang/geval/6f84404ce4503d2ba0cde0293c5d402ecf2976a8/results/gpt4_con_detailed.json",
+      "bytes": 12027524,
+      "sha256": "e09609ab249fc6aa2e4f11b7c16d7531b7036b163c8251e54a04ce4c3efa76ed"
+    },
+    {
+      "path": "sources/geval/gpt4_flu_detailed.json",
+      "url": "https://raw.githubusercontent.com/nlpyang/geval/6f84404ce4503d2ba0cde0293c5d402ecf2976a8/results/gpt4_flu_detailed.json",
+      "bytes": 7633836,
+      "sha256": "4f08454a9ac1c3c58f6e4d067a00ed37d83d4de2206b010d8a1ba6ef18ceae7d"
+    },
+    {
+      "path": "sources/geval/gpt4_rel_detailed.json",
+      "url": "https://raw.githubusercontent.com/nlpyang/geval/6f84404ce4503d2ba0cde0293c5d402ecf2976a8/results/gpt4_rel_detailed.json",
+      "bytes": 11435439,
+      "sha256": "c222933ff5ba552bb9ec3d2b495022a89b8019cf246710988a4e49804d47585a"
+    }
+  ],
+  "sal256": [
+    {
+      "path": "data/sal/seed0.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-256--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00000-of-00001.parquet",
+      "bytes": 68260586,
+      "sha256": "663099e99b29bfc049498bff48ea17f40800da671f4433fe399e8b5f456910eb"
+    },
+    {
+      "path": "data/sal/seed0_evals.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-256--max_tokens-2048--bsz-8--seed-0--agg_strategy-last--evals/train-00000-of-00001.parquet",
+      "bytes": 2570,
+      "sha256": "376a0fa117dbe6ea19a7f849f290fe5702a01c08f75bef1cdff95198743c0133"
+    }
+  ],
+  "sal-large": [
+    {
+      "L": 1024,
+      "path": "data/sal_large/1024_train-00000-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-1024--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00000-of-00002.parquet",
+      "bytes": 139877071,
+      "sha256": "9583f92b87f56b2dd777a76a6a0770c6eca44efe8debbfedf1f159c9b95511c2"
+    },
+    {
+      "L": 1024,
+      "path": "data/sal_large/1024_train-00001-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-1024--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00001-of-00002.parquet",
+      "bytes": 128526910,
+      "sha256": "e3114eab53945f1059623d84b5ddc4e6defb9f71e1ddccf4482e16afdc45c200"
+    },
+    {
+      "L": 2048,
+      "path": "data/sal_large/2048_train-00000-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00000-of-00004.parquet",
+      "bytes": 138335870,
+      "sha256": "a00c9bd670718585633963d922819caac4430dde3e18e7857e8b3a9a69ed18e6"
+    },
+    {
+      "L": 2048,
+      "path": "data/sal_large/2048_train-00001-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00001-of-00004.parquet",
+      "bytes": 140369232,
+      "sha256": "4c43e12a24d51e1d17a9e789d9272737a9a71ac856aa06f6d3f898870b8bb895"
+    },
+    {
+      "L": 2048,
+      "path": "data/sal_large/2048_train-00002-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00002-of-00004.parquet",
+      "bytes": 124413714,
+      "sha256": "c376a7f610b046cd771c6168820d25776ff058f705074d2619d8d14adda1a261"
+    },
+    {
+      "L": 2048,
+      "path": "data/sal_large/2048_train-00003-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-1B-Instruct-best-of-N-completions/resolve/79ec3e22a0ea82b386d72464bce5cba2823b06be/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00003-of-00004.parquet",
+      "bytes": 131820033,
+      "sha256": "6a18727688a69dac4d3dcc2e83c4050d02e8dc787230c3512d59d233e7530e17"
+    }
+  ],
+  "wmt": [
+    {
+      "path": "data/wmt22/en-de.mqm.tsv",
+      "url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/generalMT2022/ende/mqm_generalMT2022_ende.avg_seg_scores.tsv",
+      "bytes": 12312021,
+      "sha256": "baf16f907e5d9544c67a6d216f522307db5121e6f228398f657561f2ad921bd4"
+    },
+    {
+      "path": "data/wmt22/en-de.gpt4-src.score",
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/mt-metrics-eval-v2/wmt22/metric-scores/en-de/GEMBA-GPT4-DA-src.seg.score",
+      "bytes": 493307,
+      "sha256": "80f1723d3cc399a640f7661ed0a10acb02fa5314d34c7ded6717aaaf3c06094d"
+    },
+    {
+      "path": "data/wmt22/en-de.gpt4-refA.score",
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/mt-metrics-eval-v2/wmt22/metric-scores/en-de/GEMBA-GPT4-DA-refA.seg.score",
+      "bytes": 490028,
+      "sha256": "b1ffb96a443f59eacf1d812e760bf921e885b982ff83ab9f719dac29893a4513"
+    },
+    {
+      "path": "data/wmt22/zh-en.mqm.tsv",
+      "url": "https://raw.githubusercontent.com/google/wmt-mqm-human-evaluation/29acd6999aaea3586378c9dcb58d8cc4820cede3/generalMT2022/zhen/mqm_generalMT2022_zhen.avg_seg_scores.tsv",
+      "bytes": 17390033,
+      "sha256": "39a06e55da9ba19c5ccfa7708d0a9615cf6ffc81b81166e3ba17644f78a6c2d7"
+    },
+    {
+      "path": "data/wmt22/zh-en.gpt4-src.score",
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/mt-metrics-eval-v2/wmt22/metric-scores/zh-en/GEMBA-GPT4-DA-src.seg.score",
+      "bytes": 522559,
+      "sha256": "7c3e9a9631316b410cb3285abb1c2050f4e33e9064c6b3b2f13efd80eb245a94"
+    },
+    {
+      "path": "data/wmt22/zh-en.gpt4-refA.score",
+      "url": "https://raw.githubusercontent.com/MicrosoftTranslator/GEMBA/a7a7eff8e46998447c6cbf09d06affc8f1b99ab4/mt-metrics-eval-v2/wmt22/metric-scores/zh-en/GEMBA-GPT4-DA-refA.seg.score",
+      "bytes": 523798,
+      "sha256": "800b2b060539b28f20e40c28abb02b0006b3f5cdb4e84f8a1a850708c35bae03"
+    }
+  ],
+  "large": [
+    {
+      "path": "data/large_pool/SAL_3B_2048/train-00000-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-3B-Instruct-best-of-N-completions/resolve/ececaacab21564bc1b89c334e14185d8f4e605eb/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00000-of-00004.parquet",
+      "bytes": 130780722,
+      "sha256": "8e5c518dcf22626a8dbe640ef7b8bcc1b3ebaf227d9d739e8e7446f123cccfd8"
+    },
+    {
+      "path": "data/large_pool/SAL_3B_2048/train-00001-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-3B-Instruct-best-of-N-completions/resolve/ececaacab21564bc1b89c334e14185d8f4e605eb/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00001-of-00004.parquet",
+      "bytes": 116620943,
+      "sha256": "cd6923efdb6b7279781a49f146198194bf316e7b76540a5a24177bf9aa2f0c2c"
+    },
+    {
+      "path": "data/large_pool/SAL_3B_2048/train-00002-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-3B-Instruct-best-of-N-completions/resolve/ececaacab21564bc1b89c334e14185d8f4e605eb/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00002-of-00004.parquet",
+      "bytes": 108522456,
+      "sha256": "93c5e0a7af9f4af9a1a44dcd2000c32cdef21b7b3009c52b45e6226a91aaccd0"
+    },
+    {
+      "path": "data/large_pool/SAL_3B_2048/train-00003-of-00004.parquet",
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/Llama-3.2-3B-Instruct-best-of-N-completions/resolve/ececaacab21564bc1b89c334e14185d8f4e605eb/HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/train-00003-of-00004.parquet",
+      "bytes": 112694648,
+      "sha256": "37d62ab9ad983006daae7df7bef3ea571d0d5ebc8c4448efced1bb751228926b"
+    },
+    {
+      "path": "data/large_pool/RLH_MATH500_DS_ORM-Deepseek/train-00000-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-MATH500-Test-Result-of-DS-ORM/resolve/1532ef9e1b5110bf9a6320b1ab9640dafa4589c4/data/train-00000-of-00002.parquet",
+      "bytes": 71309329,
+      "sha256": "483ea62436c3db40304db8ca1dbe12396a46ec3ec3e6b4129f49191cdff87791"
+    },
+    {
+      "path": "data/large_pool/RLH_MATH500_DS_ORM-Deepseek/train-00001-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-MATH500-Test-Result-of-DS-ORM/resolve/1532ef9e1b5110bf9a6320b1ab9640dafa4589c4/data/train-00001-of-00002.parquet",
+      "bytes": 74557052,
+      "sha256": "b981a4b59971a966494ac66e43080ecf88fb8f26a33dbbaa5a439b9b5daad73b"
+    },
+    {
+      "path": "data/large_pool/RLH_MATH500_DS_ORM-Mistral/train-00000-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-MATH500-Test-Result-of-Mistral-ORM/resolve/35d03b32e35e01e36c76083cfdcf282c604ba859/data/train-00000-of-00002.parquet",
+      "bytes": 71277064,
+      "sha256": "d04addab43500c5184d1a7b6af67a0509e09059d53f987b47036525d3b77330e"
+    },
+    {
+      "path": "data/large_pool/RLH_MATH500_DS_ORM-Mistral/train-00001-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-MATH500-Test-Result-of-Mistral-ORM/resolve/35d03b32e35e01e36c76083cfdcf282c604ba859/data/train-00001-of-00002.parquet",
+      "bytes": 74524744,
+      "sha256": "25bc64c10f98e276de172782cc5a772f2ea1eeaf4bbdea88679ef0b63409f5f3"
+    },
+    {
+      "path": "data/large_pool/RLH_MATH500_Mistral_ORM-Mistral/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/Mistral-MATH500-Test-Result-of-Mistral-ORM/resolve/0788cd5d47688d8a290e0153c032de9035acdad8/data/train-00000-of-00001.parquet",
+      "bytes": 71567110,
+      "sha256": "2e58c8ac9a7f9293a9b5da655d3aa8b14fdae4cd2771b8074b780fc04eda872f"
+    },
+    {
+      "path": "data/large_pool/RLH_MATH500_Mistral_PRM-Mistral/train-00000-of-00001.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/Mistral-MATH500-Test-Result-of-Mistral-PRM/resolve/46f20a8fc67f9639c91d7bc952a6eced5a1269e4/data/train-00000-of-00001.parquet",
+      "bytes": 74546112,
+      "sha256": "56344389e4d8bdd4490b511f675d7c9a24bd051432636cdef25ece3da7098edd"
+    },
+    {
+      "path": "data/large_pool/RLH_GSM8K_DS_ORM-Deepseek/train-00000-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-GSM8K-Test-Result-of-DS-ORM/resolve/19c74572dcbd12eb071410017c7d180565acced6/data/train-00000-of-00002.parquet",
+      "bytes": 71993105,
+      "sha256": "1fbb837b42a8ca9dd6d865ccd1098596daf2bf21a744ef7e1fb5861f1958d1bf"
+    },
+    {
+      "path": "data/large_pool/RLH_GSM8K_DS_ORM-Deepseek/train-00001-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-GSM8K-Test-Result-of-DS-ORM/resolve/19c74572dcbd12eb071410017c7d180565acced6/data/train-00001-of-00002.parquet",
+      "bytes": 73324905,
+      "sha256": "5b6b934f07bec3a39c25ad91d98b9bd7d3c331e2534138c7eb9adf9dd11cc19e"
+    },
+    {
+      "path": "data/large_pool/RLH_GSM8K_DS_ORM-Mistral/train-00000-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-GSM8K-Test-Result-of-Mistral-ORM/resolve/6a3d3d785dbf0ef60e9259c27120f5ab0ca5ad89/data/train-00000-of-00002.parquet",
+      "bytes": 71977763,
+      "sha256": "7eb7fea860893f0807d23103e33e381cb22c66db967351dec9f6712b3db34381"
+    },
+    {
+      "path": "data/large_pool/RLH_GSM8K_DS_ORM-Mistral/train-00001-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/DS-GSM8K-Test-Result-of-Mistral-ORM/resolve/6a3d3d785dbf0ef60e9259c27120f5ab0ca5ad89/data/train-00001-of-00002.parquet",
+      "bytes": 73312515,
+      "sha256": "ea406fcff55217a643b0b6a3c030f616eab9498fff2db8921375c6407093e000"
+    },
+    {
+      "path": "data/large_pool/RLH_GSM8K_Mistral_ORM-Mistral/train-00000-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/Mistral-GSM8K-Test-Result-of-Mistral-ORM/resolve/8f799de1543262e99666b45a7d5b7d329a1d7fe4/data/train-00000-of-00002.parquet",
+      "bytes": 39856774,
+      "sha256": "5cb30f4363e599c067339aeeaf8669213cda0511559671775c35bc990cb6611e"
+    },
+    {
+      "path": "data/large_pool/RLH_GSM8K_Mistral_ORM-Mistral/train-00001-of-00002.parquet",
+      "url": "https://huggingface.co/datasets/RLHFlow/Mistral-GSM8K-Test-Result-of-Mistral-ORM/resolve/8f799de1543262e99666b45a7d5b7d329a1d7fe4/data/train-00001-of-00002.parquet",
+      "bytes": 40925166,
+      "sha256": "bceed87a2780c959e73b1159af1140513911ff5ad1e1f1e63604be029d3e64ed"
+    }
+  ]
+}

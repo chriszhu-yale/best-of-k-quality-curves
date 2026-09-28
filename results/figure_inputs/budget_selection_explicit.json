@@ -1,0 +1,3894 @@
+{
+  "primary_price": 0.1,
+  "uncertainty": "Across 100 split means after averaging 20 audits per split",
+  "rows": [
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03377016759061584,
+        "mc_se": 0.0009884392705557267
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.029721066114105646,
+        "mc_se": 0.0009758799262800768
+      },
+      "regret_ratio_to_envelope": 8.340163314385848,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.03225872600732354,
+        "mc_se": 0.001036670097644172
+      },
+      "mean_selected_k": 716.5935
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.004465089849612217,
+        "mc_se": 0.00018685913933381277
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0004159883731020293,
+        "mc_se": 0.00012003001509041531
+      },
+      "regret_ratio_to_envelope": 1.1027359713050606,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00295364826631992,
+        "mc_se": 0.00017906442301203717
+      },
+      "mean_selected_k": 137.4875
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.004255407505003039,
+        "mc_se": 0.00021873401698450906
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00020630602849285062,
+        "mc_se": 8.823788652711759e-05
+      },
+      "regret_ratio_to_envelope": 1.0509510640051087,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0027439659217107417,
+        "mc_se": 0.00016333750928744425
+      },
+      "mean_selected_k": 154.9105
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.004046159374390831,
+        "mc_se": 0.0001965247811405077
+      },
+      "paired_difference_from_envelope": {
+        "mean": -2.942102119355772e-06,
+        "mc_se": 6.0392095589499377e-05
+      },
+      "regret_ratio_to_envelope": 0.999273393829119,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0025347177910985353,
+        "mc_se": 0.00016473236242381818
+      },
+      "mean_selected_k": 145.1355
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0040491014765101875,
+        "mc_se": 0.00020172570299273953
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0025376598932178905,
+        "mc_se": 0.00015883217694436563
+      },
+      "mean_selected_k": 147.53
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.04563492492552632,
+        "mc_se": 0.0011475161399750477
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.04158582344901613,
+        "mc_se": 0.0011870879649408094
+      },
+      "regret_ratio_to_envelope": 11.270383118394417,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.04412348334223403,
+        "mc_se": 0.0012090931704559263
+      },
+      "mean_selected_k": 514.9635
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.004019479446893619,
+        "mc_se": 0.00020652718544950842
+      },
+      "paired_difference_from_envelope": {
+        "mean": -2.962202961656829e-05,
+        "mc_se": 5.463466173332175e-05
+      },
+      "regret_ratio_to_envelope": 0.9926842955681864,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0025080378636013227,
+        "mc_se": 0.00016327995409134413
+      },
+      "mean_selected_k": 147.562
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.004037161158107611,
+        "mc_se": 0.00020726128389850348
+      },
+      "paired_difference_from_envelope": {
+        "mean": -1.1940318402576165e-05,
+        "mc_se": 5.8515589161145154e-05
+      },
+      "regret_ratio_to_envelope": 0.9970511190021182,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0025257195748153143,
+        "mc_se": 0.00016594617963511645
+      },
+      "mean_selected_k": 148.1055
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03004704402937544,
+        "mc_se": 0.0010861346798982643
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.028074554206457103,
+        "mc_se": 0.0011000656194650063
+      },
+      "regret_ratio_to_envelope": 15.233054021500788,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.028535602446083143,
+        "mc_se": 0.00110144541415734
+      },
+      "mean_selected_k": 658.3865
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.001845559429841182,
+        "mc_se": 0.000195776106111718
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00012693039307714668,
+        "mc_se": 4.173005312799363e-05
+      },
+      "regret_ratio_to_envelope": 0.9356496588208743,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0003341178465488859,
+        "mc_se": 6.295551141344337e-05
+      },
+      "mean_selected_k": 135.1815
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.002246867251660376,
+        "mc_se": 0.00018246853503083523
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0002743774287420467,
+        "mc_se": 3.9235127468249456e-05
+      },
+      "regret_ratio_to_envelope": 1.1391020757390273,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0007354256683680791,
+        "mc_se": 5.23559574285268e-05
+      },
+      "mean_selected_k": 142.8415
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.001973056944678102,
+        "mc_se": 0.00018475958482928122
+      },
+      "paired_difference_from_envelope": {
+        "mean": 5.671217597725099e-07,
+        "mc_se": 1.6340565891419037e-05
+      },
+      "regret_ratio_to_envelope": 1.0002875156835707,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004616153613858051,
+        "mc_se": 5.1376543010889906e-05
+      },
+      "mean_selected_k": 137.565
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.00197248982291833,
+        "mc_se": 0.00018542439568145028
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004610482396260326,
+        "mc_se": 4.8687904788816714e-05
+      },
+      "mean_selected_k": 137.85
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.02570757292946614,
+        "mc_se": 0.0010180128729790987
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.023735083106547813,
+        "mc_se": 0.0010381967781768774
+      },
+      "regret_ratio_to_envelope": 13.03305732215712,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.024196131346173853,
+        "mc_se": 0.0010357316893584282
+      },
+      "mean_selected_k": 438.4645
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0018674189974667197,
+        "mc_se": 0.00018016877414649599
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.0001050708254516096,
+        "mc_se": 2.1171516961497015e-05
+      },
+      "regret_ratio_to_envelope": 0.9467318795611548,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00035597741417442305,
+        "mc_se": 4.8054699212850174e-05
+      },
+      "mean_selected_k": 137.418
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0018433108126749893,
+        "mc_se": 0.00018161404793479052
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00012917901024333972,
+        "mc_se": 2.5505448868944303e-05
+      },
+      "regret_ratio_to_envelope": 0.9345096695849014,
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0003318692293826929,
+        "mc_se": 5.160979077045583e-05
+      },
+      "mean_selected_k": 137.1735
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.04622042067879854,
+        "mc_se": 0.0012289805408737923
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.04224261450984538,
+        "mc_se": 0.0012114535622008873
+      },
+      "regret_ratio_to_envelope": 11.619575895766278,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.04530217597284387,
+        "mc_se": 0.0012348321756120559
+      },
+      "mean_selected_k": 691.3435
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.00501415583178869,
+        "mc_se": 0.000197982284255309
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0010363496628355302,
+        "mc_se": 0.00013591827351865085
+      },
+      "regret_ratio_to_envelope": 1.2605329718989968,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0040959111258340045,
+        "mc_se": 0.0001699823763900301
+      },
+      "mean_selected_k": 52.429
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.003954758098293832,
+        "mc_se": 0.0001734567074755694
+      },
+      "paired_difference_from_envelope": {
+        "mean": -2.304807065932732e-05,
+        "mc_se": 7.043978219694982e-05
+      },
+      "regret_ratio_to_envelope": 0.9942058336478992,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003036513392339146,
+        "mc_se": 0.00012664089402899964
+      },
+      "mean_selected_k": 41.972
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.004009009105116999,
+        "mc_se": 0.00017550133766108995
+      },
+      "paired_difference_from_envelope": {
+        "mean": 3.120293616383988e-05,
+        "mc_se": 5.1860317295869397e-05
+      },
+      "regret_ratio_to_envelope": 1.0078442575727744,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003090764399162314,
+        "mc_se": 0.00013000747032831966
+      },
+      "mean_selected_k": 42.313
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.00397780616895316,
+        "mc_se": 0.00018366600679800088
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003059561462998474,
+        "mc_se": 0.0001355621077684223
+      },
+      "mean_selected_k": 41.6105
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.04001500899660366,
+        "mc_se": 0.0010019478401062732
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.03603720282765049,
+        "mc_se": 0.0009879842529327259
+      },
+      "regret_ratio_to_envelope": 10.059567333602486,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.03909676429064896,
+        "mc_se": 0.0009979147446611213
+      },
+      "mean_selected_k": 348.086
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0039582277293079,
+        "mc_se": 0.000182942075790288
+      },
+      "paired_difference_from_envelope": {
+        "mean": -1.9578439645260435e-05,
+        "mc_se": 4.817963891527107e-05
+      },
+      "regret_ratio_to_envelope": 0.9950780810291687,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003039983023353213,
+        "mc_se": 0.00012962050753546016
+      },
+      "mean_selected_k": 41.5475
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 4096,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.003971940384949073,
+        "mc_se": 0.00018294340415957218
+      },
+      "paired_difference_from_envelope": {
+        "mean": -5.865784004087794e-06,
+        "mc_se": 4.4559630745314585e-05
+      },
+      "regret_ratio_to_envelope": 0.9985253720882958,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0030536956789943863,
+        "mc_se": 0.00013199300308429574
+      },
+      "mean_selected_k": 41.5235
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03576338622451889,
+        "mc_se": 0.0012809000865055765
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.034183489613980635,
+        "mc_se": 0.0013078740255112443
+      },
+      "regret_ratio_to_envelope": 22.636535825173148,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.03484514151856421,
+        "mc_se": 0.001307808092913236
+      },
+      "mean_selected_k": 535.8265
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.001972354033773983,
+        "mc_se": 0.0001598513546119083
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0003924574232357256,
+        "mc_se": 6.998419547094627e-05
+      },
+      "regret_ratio_to_envelope": 1.2484070290536409,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.001054109327819297,
+        "mc_se": 8.398261116661253e-05
+      },
+      "mean_selected_k": 27.4405
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0016939508328349781,
+        "mc_se": 0.00014008212868766199
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00011405422229672064,
+        "mc_se": 3.0175579864540633e-05
+      },
+      "regret_ratio_to_envelope": 1.0721909405564605,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0007757061268802921,
+        "mc_se": 5.030262885151116e-05
+      },
+      "mean_selected_k": 29.738
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0016148940440199849,
+        "mc_se": 0.00014025658979528057
+      },
+      "paired_difference_from_envelope": {
+        "mean": 3.49974334817273e-05,
+        "mc_se": 2.1255279881844293e-05
+      },
+      "regret_ratio_to_envelope": 1.0221517238838838,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006966493380652989,
+        "mc_se": 4.391579951774357e-05
+      },
+      "mean_selected_k": 28.851
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0015798966105382574,
+        "mc_se": 0.00013759245917666522
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006616519045835718,
+        "mc_se": 4.148411580772797e-05
+      },
+      "mean_selected_k": 28.653
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.022447149451880737,
+        "mc_se": 0.0008313721753102287
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.020867252841342478,
+        "mc_se": 0.0008293667656427901
+      },
+      "regret_ratio_to_envelope": 14.207986334139411,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.021528904745926048,
+        "mc_se": 0.0008374486376519786
+      },
+      "mean_selected_k": 224.058
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0014930767142553691,
+        "mc_se": 0.0001351166952117697
+      },
+      "paired_difference_from_envelope": {
+        "mean": -8.68198962828888e-05,
+        "mc_se": 1.619102299145094e-05
+      },
+      "regret_ratio_to_envelope": 0.9450471026371089,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0005748320083006828,
+        "mc_se": 3.573367971875301e-05
+      },
+      "mean_selected_k": 28.4845
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "L": 2048,
+      "n": 16384,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.001458414413620062,
+        "mc_se": 0.00013431125642812816
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00012148219691819586,
+        "mc_se": 1.766402718681292e-05
+      },
+      "regret_ratio_to_envelope": 0.9231075020302705,
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0005401697076653757,
+        "mc_se": 3.4998212488926715e-05
+      },
+      "mean_selected_k": 28.445
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03390525749613005,
+        "mc_se": 0.000970964863303046
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.027890070350322604,
+        "mc_se": 0.0009290734591370991
+      },
+      "regret_ratio_to_envelope": 5.636608915777764,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.031167117959717792,
+        "mc_se": 0.0009661363981275193
+      },
+      "mean_selected_k": 337.771
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.006327937322956816,
+        "mc_se": 0.0002867215649992029
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0003127501771493693,
+        "mc_se": 0.00013025678093082872
+      },
+      "regret_ratio_to_envelope": 1.0519934242390705,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003589797786544566,
+        "mc_se": 0.00021294338978971325
+      },
+      "mean_selected_k": 60.422
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.006084238780268579,
+        "mc_se": 0.00029354182572938913
+      },
+      "paired_difference_from_envelope": {
+        "mean": 6.905163446113463e-05,
+        "mc_se": 9.942671147804894e-05
+      },
+      "regret_ratio_to_envelope": 1.0114795488132504,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0033460992438563318,
+        "mc_se": 0.00021439028989178962
+      },
+      "mean_selected_k": 54.553
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.005756489931366976,
+        "mc_se": 0.000253483580734935
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.0002586972144404695,
+        "mc_se": 7.69582081916564e-05
+      },
+      "regret_ratio_to_envelope": 0.956992657390422,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003018350394954727,
+        "mc_se": 0.00021708713507318124
+      },
+      "mean_selected_k": 52.23
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.006015187145807446,
+        "mc_se": 0.0002805248079188986
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0032770476093951966,
+        "mc_se": 0.00020140074429435872
+      },
+      "mean_selected_k": 52.933
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.0344570463782998,
+        "mc_se": 0.0009440588951777528
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.02844185923249235,
+        "mc_se": 0.0009520925064764133
+      },
+      "regret_ratio_to_envelope": 5.728341536691204,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.03171890684188755,
+        "mc_se": 0.000981105966745547
+      },
+      "mean_selected_k": 160.385
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.005823916422462347,
+        "mc_se": 0.0002600082051776783
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.0001912707233450968,
+        "mc_se": 8.773587457271904e-05
+      },
+      "regret_ratio_to_envelope": 0.9682020328364325,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0030857768860501006,
+        "mc_se": 0.00020928232516956896
+      },
+      "mean_selected_k": 52.05
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.005962739018724703,
+        "mc_se": 0.00027720495647713683
+      },
+      "paired_difference_from_envelope": {
+        "mean": -5.244812708274215e-05,
+        "mc_se": 7.634237740959213e-05
+      },
+      "regret_ratio_to_envelope": 0.9912807156599777,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003224599482312454,
+        "mc_se": 0.00021201217211062878
+      },
+      "mean_selected_k": 53.0225
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.030097742874340347,
+        "mc_se": 0.0010395034315341663
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.026567613006372358,
+        "mc_se": 0.001023883479155426
+      },
+      "regret_ratio_to_envelope": 8.525959100667647,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0273596033379281,
+        "mc_se": 0.0010373837785904792
+      },
+      "mean_selected_k": 310.677
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.00404667348679719,
+        "mc_se": 0.0002510180651543683
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0005165436188292023,
+        "mc_se": 0.00010291532703896812
+      },
+      "regret_ratio_to_envelope": 1.146324253823142,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0013085339503849424,
+        "mc_se": 0.00015963666497092048
+      },
+      "mean_selected_k": 32.806
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.003756811502515287,
+        "mc_se": 0.00026103203048009156
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0002266816345472984,
+        "mc_se": 5.1175297473205794e-05
+      },
+      "regret_ratio_to_envelope": 1.0642133980973854,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0010186719661030384,
+        "mc_se": 0.00013784756780894604
+      },
+      "mean_selected_k": 38.665
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.003527804454340719,
+        "mc_se": 0.00026381447242408907
+      },
+      "paired_difference_from_envelope": {
+        "mean": -2.3254136272694155e-06,
+        "mc_se": 3.2864190308835235e-05
+      },
+      "regret_ratio_to_envelope": 0.999341266833164,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0007896649179284705,
+        "mc_se": 0.00012056966919632912
+      },
+      "mean_selected_k": 36.243
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0035301298679679878,
+        "mc_se": 0.0002669340271633919
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00079199033155574,
+        "mc_se": 0.00011640472754548251
+      },
+      "mean_selected_k": 36.5035
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.020622302393703832,
+        "mc_se": 0.0007804810211276814
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.01709217252573584,
+        "mc_se": 0.0007353031073565965
+      },
+      "regret_ratio_to_envelope": 5.841797091044255,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.017884162857291584,
+        "mc_se": 0.0007567864543952025
+      },
+      "mean_selected_k": 141.9035
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.003470963283908777,
+        "mc_se": 0.0002677905032631418
+      },
+      "paired_difference_from_envelope": {
+        "mean": -5.9166584059210686e-05,
+        "mc_se": 3.842623433239223e-05
+      },
+      "regret_ratio_to_envelope": 0.9832395446422293,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0007328237474965294,
+        "mc_se": 0.00011702253515806323
+      },
+      "mean_selected_k": 36.0035
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0034016949918158896,
+        "mc_se": 0.0002650582614361761
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00012843487615209776,
+        "mc_se": 4.1878503156845786e-05
+      },
+      "regret_ratio_to_envelope": 0.9636175208970349,
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006635554554036422,
+        "mc_se": 0.00011677083791536233
+      },
+      "mean_selected_k": 35.416
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.0328233358956427,
+        "mc_se": 0.0008868281454430822
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.02753532368051375,
+        "mc_se": 0.0008331406854073899
+      },
+      "regret_ratio_to_envelope": 6.207121799328579,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.03142634988080832,
+        "mc_se": 0.0008700029797915973
+      },
+      "mean_selected_k": 369.111
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.005339735809058404,
+        "mc_se": 0.0002481080243612569
+      },
+      "paired_difference_from_envelope": {
+        "mean": 5.1723593929453496e-05,
+        "mc_se": 0.00011787867492388921
+      },
+      "regret_ratio_to_envelope": 1.0097812924451035,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003942749794224028,
+        "mc_se": 0.0001768621601372051
+      },
+      "mean_selected_k": 75.3085
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.005506997828986761,
+        "mc_se": 0.00027033984085456965
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0002189856138578123,
+        "mc_se": 8.537490325197004e-05
+      },
+      "regret_ratio_to_envelope": 1.0414117072633262,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.004110011814152386,
+        "mc_se": 0.00017819366752289744
+      },
+      "mean_selected_k": 80.06
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.005247124525870668,
+        "mc_se": 0.0002548008225243473
+      },
+      "paired_difference_from_envelope": {
+        "mean": -4.088768925828032e-05,
+        "mc_se": 6.983567371728264e-05
+      },
+      "regret_ratio_to_envelope": 0.9922678527214251,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003850138511036294,
+        "mc_se": 0.00017937050270693574
+      },
+      "mean_selected_k": 74.8275
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0052880122151289476,
+        "mc_se": 0.00025206778653214976
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003891026200294574,
+        "mc_se": 0.00017340385281376924
+      },
+      "mean_selected_k": 74.8145
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.035701534652195124,
+        "mc_se": 0.0010069736304984538
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.030413522437066173,
+        "mc_se": 0.0009657127900457663
+      },
+      "regret_ratio_to_envelope": 6.751409263022012,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.034304548637360745,
+        "mc_se": 0.0009970849670165277
+      },
+      "mean_selected_k": 195.6525
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.005379873027237098,
+        "mc_se": 0.0002631482166138356
+      },
+      "paired_difference_from_envelope": {
+        "mean": 9.186081210815146e-05,
+        "mc_se": 7.8992103697024e-05
+      },
+      "regret_ratio_to_envelope": 1.0173715204071083,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003982887012402726,
+        "mc_se": 0.0001852578211928799
+      },
+      "mean_selected_k": 76.2965
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.005365827513748166,
+        "mc_se": 0.00026030357993745654
+      },
+      "paired_difference_from_envelope": {
+        "mean": 7.781529861921768e-05,
+        "mc_se": 6.091542811352168e-05
+      },
+      "regret_ratio_to_envelope": 1.0147154158223366,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003968841498913791,
+        "mc_se": 0.00017848452808957098
+      },
+      "mean_selected_k": 76.129
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.02805198392680848,
+        "mc_se": 0.0008133036909490238
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.025442191904112538,
+        "mc_se": 0.0008309074037661854
+      },
+      "regret_ratio_to_envelope": 10.748743073339053,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.026654997911974107,
+        "mc_se": 0.0008289199327193702
+      },
+      "mean_selected_k": 335.177
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.003386457158451496,
+        "mc_se": 0.00027874650516196864
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0007766651357555582,
+        "mc_se": 0.00011809277862715636
+      },
+      "regret_ratio_to_envelope": 1.297596562868353,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0019894711436171226,
+        "mc_se": 0.00016547845020833623
+      },
+      "mean_selected_k": 57.0735
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.002814966460118273,
+        "mc_se": 0.00021504053987535747
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00020517443742233454,
+        "mc_se": 5.6317762581453005e-05
+      },
+      "regret_ratio_to_envelope": 1.0786171601560754,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.001417980445283899,
+        "mc_se": 9.608494096457186e-05
+      },
+      "mean_selected_k": 66.7865
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0025877170444308217,
+        "mc_se": 0.0002215395588667402
+      },
+      "paired_difference_from_envelope": {
+        "mean": -2.2074978265116733e-05,
+        "mc_se": 3.447920495698052e-05
+      },
+      "regret_ratio_to_envelope": 0.9915414799060069,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0011907310295964475,
+        "mc_se": 9.181548202389378e-05
+      },
+      "mean_selected_k": 63.2465
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.002609792022695938,
+        "mc_se": 0.00023027007808122343
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0012128060078615643,
+        "mc_se": 9.394411245732989e-05
+      },
+      "mean_selected_k": 63.45
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.021998149069791865,
+        "mc_se": 0.000665605391284702
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.01938835704709593,
+        "mc_se": 0.0006207578568708801
+      },
+      "regret_ratio_to_envelope": 8.4290812748625,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.02060116305495749,
+        "mc_se": 0.0006374089282616519
+      },
+      "mean_selected_k": 174.8405
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0024419510822301805,
+        "mc_se": 0.00023037355316510777
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00016784094046575767,
+        "mc_se": 3.647629113475456e-05
+      },
+      "regret_ratio_to_envelope": 0.9356880015701878,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.001044965067395807,
+        "mc_se": 8.478301192522706e-05
+      },
+      "mean_selected_k": 63.39
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.002400847785498124,
+        "mc_se": 0.00023352145968376096
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00020894423719781458,
+        "mc_se": 4.14052051921042e-05
+      },
+      "regret_ratio_to_envelope": 0.9199383570105433,
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0010038617706637498,
+        "mc_se": 8.847183385309718e-05
+      },
+      "mean_selected_k": 63.496
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.030133470823549134,
+        "mc_se": 0.0008375818551621998
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.02509958690034626,
+        "mc_se": 0.0008569014733468888
+      },
+      "regret_ratio_to_envelope": 5.98612746802798,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.027954471458739458,
+        "mc_se": 0.0008908127503107665
+      },
+      "mean_selected_k": 397.771
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.005157708216107731,
+        "mc_se": 0.0002496464789351304
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00012382429290486537,
+        "mc_se": 0.00011272986775092146
+      },
+      "regret_ratio_to_envelope": 1.024598162133639,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002978708851298052,
+        "mc_se": 0.00020014879258794163
+      },
+      "mean_selected_k": 88.9555
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.00516450731957419,
+        "mc_se": 0.0002776864537315421
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00013062339637132266,
+        "mc_se": 7.833906450556713e-05
+      },
+      "regret_ratio_to_envelope": 1.0259488296440915,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0029855079547645084,
+        "mc_se": 0.00020424074552561564
+      },
+      "mean_selected_k": 89.4005
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.005130888170780526,
+        "mc_se": 0.00027623301451705756
+      },
+      "paired_difference_from_envelope": {
+        "mean": 9.70042475776589e-05,
+        "mc_se": 5.3054024604179924e-05
+      },
+      "regret_ratio_to_envelope": 1.0192702591195106,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0029518888059708454,
+        "mc_se": 0.00021282640758561847
+      },
+      "mean_selected_k": 87.6
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.005033883923202868,
+        "mc_se": 0.00026263980373087694
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002854884558393187,
+        "mc_se": 0.00021620935607386574
+      },
+      "mean_selected_k": 89.247
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.047010478524875186,
+        "mc_se": 0.001223919956156411
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.04197659460167232,
+        "mc_se": 0.0011384222366572724
+      },
+      "regret_ratio_to_envelope": 9.338808610224016,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.044831479160065496,
+        "mc_se": 0.0011816863936776017
+      },
+      "mean_selected_k": 156.2305
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.005183111126473575,
+        "mc_se": 0.0002811340560214989
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0001492272032707067,
+        "mc_se": 7.291948430415433e-05
+      },
+      "regret_ratio_to_envelope": 1.0296445459504675,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0030041117616638937,
+        "mc_se": 0.00021902233633707864
+      },
+      "mean_selected_k": 88.052
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.005201464406274451,
+        "mc_se": 0.0002893820698435717
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0001675804830715852,
+        "mc_se": 6.486622703802031e-05
+      },
+      "regret_ratio_to_envelope": 1.0332904941051875,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0030224650414647715,
+        "mc_se": 0.000221125059744162
+      },
+      "mean_selected_k": 87.6385
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.026019297528934705,
+        "mc_se": 0.0007645965852114657
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.023113042250044152,
+        "mc_se": 0.0007957508151726605
+      },
+      "regret_ratio_to_envelope": 8.95286030718795,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.02384029816412504,
+        "mc_se": 0.0008165768441940836
+      },
+      "mean_selected_k": 360.459
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0034248369369189067,
+        "mc_se": 0.0003470705847014423
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0005185816580283507,
+        "mc_se": 0.00014876944871046197
+      },
+      "regret_ratio_to_envelope": 1.1784363754261515,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0012458375721092268,
+        "mc_se": 0.00015163673227892933
+      },
+      "mean_selected_k": 70.569
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0030678694635015214,
+        "mc_se": 0.0002520485030681294
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00016161418461096473,
+        "mc_se": 6.147560767942801e-05
+      },
+      "regret_ratio_to_envelope": 1.055609080793708,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.000888870098691841,
+        "mc_se": 0.0001208459097292155
+      },
+      "mean_selected_k": 80.6315
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.002904685965994656,
+        "mc_se": 0.00026230171182027817
+      },
+      "paired_difference_from_envelope": {
+        "mean": -1.569312895900707e-06,
+        "mc_se": 2.4396066151983724e-05
+      },
+      "regret_ratio_to_envelope": 0.9994600223499639,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0007256866011849755,
+        "mc_se": 0.00010106589150867704
+      },
+      "mean_selected_k": 75.3035
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0029062552788905564,
+        "mc_se": 0.00026280096504778565
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0007272559140808761,
+        "mc_se": 0.00010472027510008148
+      },
+      "mean_selected_k": 75.5415
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.024289051864110553,
+        "mc_se": 0.0010090378616204698
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.021382796585219993,
+        "mc_se": 0.0009776100519477667
+      },
+      "regret_ratio_to_envelope": 8.357508041545042,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.022110052499300873,
+        "mc_se": 0.0009927663385594196
+      },
+      "mean_selected_k": 180.0355
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0028456053826403523,
+        "mc_se": 0.00027160228897507604
+      },
+      "paired_difference_from_envelope": {
+        "mean": -6.064989625020469e-05,
+        "mc_se": 3.4546043400763605e-05
+      },
+      "regret_ratio_to_envelope": 0.9791312564003817,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006666060178306715,
+        "mc_se": 9.297193982682265e-05
+      },
+      "mean_selected_k": 75.007
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.002797677964231411,
+        "mc_se": 0.0002711737649744302
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00010857731465914569,
+        "mc_se": 3.985569892270038e-05
+      },
+      "regret_ratio_to_envelope": 0.9626401316333801,
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006186785994217306,
+        "mc_se": 8.660389092164196e-05
+      },
+      "mean_selected_k": 75.349
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.034294377763052906,
+        "mc_se": 0.0009404512124458834
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.029747739695500375,
+        "mc_se": 0.0009037829042712542
+      },
+      "regret_ratio_to_envelope": 7.54279915258653,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0332696369561188,
+        "mc_se": 0.0009271243738868124
+      },
+      "mean_selected_k": 383.504
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.005555813073884529,
+        "mc_se": 0.00019326705096262155
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0010091750063319957,
+        "mc_se": 0.00014248299488396716
+      },
+      "regret_ratio_to_envelope": 1.2219607084043171,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.004531072266950421,
+        "mc_se": 0.00017284739417574468
+      },
+      "mean_selected_k": 97.0775
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.004548330945458352,
+        "mc_se": 0.00020775150790474902
+      },
+      "paired_difference_from_envelope": {
+        "mean": 1.6928779058191998e-06,
+        "mc_se": 8.338399137545319e-05
+      },
+      "regret_ratio_to_envelope": 1.0003723361922956,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003523590138524244,
+        "mc_se": 0.0001719674109106995
+      },
+      "mean_selected_k": 103.778
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.004531836052238197,
+        "mc_se": 0.00019519488953383365
+      },
+      "paired_difference_from_envelope": {
+        "mean": -1.4802015314336203e-05,
+        "mc_se": 6.506837523785249e-05
+      },
+      "regret_ratio_to_envelope": 0.9967444043061241,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0035070952453040887,
+        "mc_se": 0.00016236674917457315
+      },
+      "mean_selected_k": 101.5175
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.004546638067552533,
+        "mc_se": 0.0001935059339384861
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0035218972606184244,
+        "mc_se": 0.0001593090116666272
+      },
+      "mean_selected_k": 100.6275
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.04823448392278715,
+        "mc_se": 0.0012449597126562772
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.043687845855234615,
+        "mc_se": 0.001236785168390977
+      },
+      "regret_ratio_to_envelope": 10.608824191882924,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.047209743115853034,
+        "mc_se": 0.001254351877196123
+      },
+      "mean_selected_k": 162.8695
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.00451066033110534,
+        "mc_se": 0.00020495503765982512
+      },
+      "paired_difference_from_envelope": {
+        "mean": -3.5977736447193306e-05,
+        "mc_se": 7.190312996899872e-05
+      },
+      "regret_ratio_to_envelope": 0.9920869583387445,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0034859195241712317,
+        "mc_se": 0.00016721918385455677
+      },
+      "mean_selected_k": 102.2205
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.004559990336711943,
+        "mc_se": 0.00019986153712647005
+      },
+      "paired_difference_from_envelope": {
+        "mean": 1.3352269159410075e-05,
+        "mc_se": 6.50862715159146e-05
+      },
+      "regret_ratio_to_envelope": 1.0029367345632147,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0035352495297778347,
+        "mc_se": 0.0001730194156428415
+      },
+      "mean_selected_k": 101.501
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.028585091311123047,
+        "mc_se": 0.0009861235076763547
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.027040446998365972,
+        "mc_se": 0.0009665823512477878
+      },
+      "regret_ratio_to_envelope": 18.505937629162375,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.02756035050418894,
+        "mc_se": 0.0009630449036765642
+      },
+      "mean_selected_k": 342.5415
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0013975809426922002,
+        "mc_se": 0.00014717548000075015
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00014706337006488755,
+        "mc_se": 3.747945703736242e-05
+      },
+      "regret_ratio_to_envelope": 0.9047914339564755,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0003728401357580915,
+        "mc_se": 4.322882599786698e-05
+      },
+      "mean_selected_k": 90.262
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0016978002846759703,
+        "mc_se": 0.00013637256895908655
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00015315597191888265,
+        "mc_se": 3.7014475134345844e-05
+      },
+      "regret_ratio_to_envelope": 1.0991529057233307,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006730594777418615,
+        "mc_se": 5.220392382092891e-05
+      },
+      "mean_selected_k": 93.951
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0015200982166251895,
+        "mc_se": 0.00014327489931565952
+      },
+      "paired_difference_from_envelope": {
+        "mean": -2.454609613189801e-05,
+        "mc_se": 1.9249733435127564e-05
+      },
+      "regret_ratio_to_envelope": 0.9841089007163824,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004953574096910811,
+        "mc_se": 4.488154533016996e-05
+      },
+      "mean_selected_k": 91.9965
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0015446443127570878,
+        "mc_se": 0.00014373428588604212
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.000519903505822979,
+        "mc_se": 4.162999043776018e-05
+      },
+      "mean_selected_k": 92.056
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.02125848582023756,
+        "mc_se": 0.0007636941646240859
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.01971384150748047,
+        "mc_se": 0.0007412933209894613
+      },
+      "regret_ratio_to_envelope": 13.762706174272942,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.020233745013303443,
+        "mc_se": 0.0007538833239452376
+      },
+      "mean_selected_k": 176.621
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.001436790189349591,
+        "mc_se": 0.00014375987472622505
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00010785412340749657,
+        "mc_se": 2.006624434887316e-05
+      },
+      "regret_ratio_to_envelope": 0.9301754309929227,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004120493824154826,
+        "mc_se": 3.504627274154329e-05
+      },
+      "mean_selected_k": 92.2975
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0014425434375356643,
+        "mc_se": 0.00014561877523528685
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00010210087522142332,
+        "mc_se": 2.1638420352852276e-05
+      },
+      "regret_ratio_to_envelope": 0.9339000737074672,
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004178026306015558,
+        "mc_se": 3.538259602449713e-05
+      },
+      "mean_selected_k": 92.243
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.016964063792841263,
+        "mc_se": 0.0005199074999562053
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.014652624428630037,
+        "mc_se": 0.0005137951613327373
+      },
+      "regret_ratio_to_envelope": 7.339177507963838,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.016773984629710453,
+        "mc_se": 0.0005198438122997944
+      },
+      "mean_selected_k": 225.599
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.003113706079182153,
+        "mc_se": 7.134440965614271e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0008022667149709271,
+        "mc_se": 7.108769040806551e-05
+      },
+      "regret_ratio_to_envelope": 1.3470853388553843,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002923626916051339,
+        "mc_se": 7.352716763190265e-05
+      },
+      "mean_selected_k": 66.691
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0022326929505936985,
+        "mc_se": 6.986880414369516e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -7.874641361752759e-05,
+        "mc_se": 3.772948291393254e-05
+      },
+      "regret_ratio_to_envelope": 0.9659318713539348,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0020426137874628844,
+        "mc_se": 6.710208999833461e-05
+      },
+      "mean_selected_k": 60.167
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0023747520874440424,
+        "mc_se": 7.80907705592264e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 6.331272323281674e-05,
+        "mc_se": 2.9856634327418947e-05
+      },
+      "regret_ratio_to_envelope": 1.0273910379017976,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0021846729243132283,
+        "mc_se": 7.61865759316724e-05
+      },
+      "mean_selected_k": 60.5685
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0023114393642112256,
+        "mc_se": 7.951350169090332e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0021213602010804115,
+        "mc_se": 7.835239601862895e-05
+      },
+      "mean_selected_k": 60.8755
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.023248398746662666,
+        "mc_se": 0.0007208807928242586
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.02093695938245144,
+        "mc_se": 0.0007206062936870174
+      },
+      "regret_ratio_to_envelope": 10.057974743627392,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.023058319583531852,
+        "mc_se": 0.0007217610751269457
+      },
+      "mean_selected_k": 70.156
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.002106951690396901,
+        "mc_se": 7.198273327695378e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.0002044876738143251,
+        "mc_se": 4.9316653245573344e-05
+      },
+      "regret_ratio_to_envelope": 0.9115323218162351,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0019168725272660867,
+        "mc_se": 6.53252200381345e-05
+      },
+      "mean_selected_k": 60.0445
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0021890235829636223,
+        "mc_se": 7.175676585735904e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00012241578124760354,
+        "mc_se": 4.476740323237059e-05
+      },
+      "regret_ratio_to_envelope": 0.9470391552800359,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.001998944419832808,
+        "mc_se": 6.63478279044614e-05
+      },
+      "mean_selected_k": 59.989
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.007950420775168795,
+        "mc_se": 0.0002950308937414762
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.007310735572902397,
+        "mc_se": 0.00029846827324927366
+      },
+      "regret_ratio_to_envelope": 12.42864575732025,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00776034161203798,
+        "mc_se": 0.00029731475702155
+      },
+      "mean_selected_k": 130.8595
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.001351815903026328,
+        "mc_se": 6.63398128942615e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0007121307007599315,
+        "mc_se": 5.5588484935986885e-05
+      },
+      "regret_ratio_to_envelope": 2.1132517967226088,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0011617367398955138,
+        "mc_se": 6.313966138934929e-05
+      },
+      "mean_selected_k": 50.7605
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0006558039334579894,
+        "mc_se": 3.514266188543304e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 1.6118731191592852e-05,
+        "mc_se": 9.45718436611376e-06
+      },
+      "regret_ratio_to_envelope": 1.0251979116204102,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004657247703271753,
+        "mc_se": 2.2566229569875493e-05
+      },
+      "mean_selected_k": 54.6375
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0006293374893300091,
+        "mc_se": 3.497031110961135e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -1.034771293638742e-05,
+        "mc_se": 8.611544735471574e-06
+      },
+      "regret_ratio_to_envelope": 0.9838237418972244,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00043925832619919503,
+        "mc_se": 2.2602848096545416e-05
+      },
+      "mean_selected_k": 54.019
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0006396852022663965,
+        "mc_se": 3.636323015940995e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00044960603913558254,
+        "mc_se": 2.2032775914797865e-05
+      },
+      "mean_selected_k": 54.1445
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.009704388117985062,
+        "mc_se": 0.00043078229073101657
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.009064702915718667,
+        "mc_se": 0.00042977743206849427
+      },
+      "regret_ratio_to_envelope": 15.170568403962665,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.009514308954854249,
+        "mc_se": 0.00043228442006856707
+      },
+      "mean_selected_k": 76.3435
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0005829374516314646,
+        "mc_se": 3.4264468568518224e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -5.674775063493203e-05,
+        "mc_se": 9.183283107060298e-06
+      },
+      "regret_ratio_to_envelope": 0.9112880047343984,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00039285828850065056,
+        "mc_se": 2.142117719787533e-05
+      },
+      "mean_selected_k": 53.8915
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0005643623378875985,
+        "mc_se": 3.300276884277881e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -7.532286437879804e-05,
+        "mc_se": 1.0320531858061254e-05
+      },
+      "regret_ratio_to_envelope": 0.8822501065962913,
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0003742831747567845,
+        "mc_se": 2.0011940109994923e-05
+      },
+      "mean_selected_k": 53.682
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03218288861040453,
+        "mc_se": 0.0008829688876941267
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.029516911272197778,
+        "mc_se": 0.0008760908098322386
+      },
+      "regret_ratio_to_envelope": 12.071703742257611,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.031797827579166625,
+        "mc_se": 0.0008844553985820382
+      },
+      "mean_selected_k": 329.88
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0035317281352486357,
+        "mc_se": 0.00010642350439423828
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0008657507970418754,
+        "mc_se": 8.870003001641756e-05
+      },
+      "regret_ratio_to_envelope": 1.324740493714854,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.003146667104010719,
+        "mc_se": 0.00010846367831658557
+      },
+      "mean_selected_k": 48.4845
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0025459989044433824,
+        "mc_se": 7.482122498919769e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00011997843376337772,
+        "mc_se": 4.250953328730353e-05
+      },
+      "regret_ratio_to_envelope": 0.954996454004339,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002160937873205466,
+        "mc_se": 7.51101224293213e-05
+      },
+      "mean_selected_k": 38.825
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0026867781439502635,
+        "mc_se": 7.568815901790968e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 2.0800805743503555e-05,
+        "mc_se": 2.6586807334533735e-05
+      },
+      "regret_ratio_to_envelope": 1.0078023190390264,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002301717112712347,
+        "mc_se": 7.519122805053129e-05
+      },
+      "mean_selected_k": 40.1175
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0026659773382067603,
+        "mc_se": 8.103271305115551e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0022809163069688436,
+        "mc_se": 7.766148397821059e-05
+      },
+      "mean_selected_k": 39.998
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.02301171173551818,
+        "mc_se": 0.0007121907331713976
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.02034573439731142,
+        "mc_se": 0.0007085758133848531
+      },
+      "regret_ratio_to_envelope": 8.631623159631488,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.02262665070428026,
+        "mc_se": 0.0007118846160346717
+      },
+      "mean_selected_k": 63.701
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0024932008448038602,
+        "mc_se": 7.376834417831802e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00017277649340290008,
+        "mc_se": 5.5741305792320224e-05
+      },
+      "regret_ratio_to_envelope": 0.9351920622404404,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0021081398135659435,
+        "mc_se": 7.460349792789578e-05
+      },
+      "mean_selected_k": 38.5685
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0024541402207610362,
+        "mc_se": 7.448945988523251e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00021183711744572435,
+        "mc_se": 5.254774591150138e-05
+      },
+      "regret_ratio_to_envelope": 0.9205405408328737,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0020690791895231196,
+        "mc_se": 7.476427311443942e-05
+      },
+      "mean_selected_k": 38.155
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.016215855058967752,
+        "mc_se": 0.0007640022511383253
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.015198122651118447,
+        "mc_se": 0.0007651017441388768
+      },
+      "regret_ratio_to_envelope": 15.933318948971477,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.015830794027729838,
+        "mc_se": 0.0007633399371710358
+      },
+      "mean_selected_k": 174.7835
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0015630165525436018,
+        "mc_se": 5.2400315090210643e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0005452841446942935,
+        "mc_se": 4.4710808753908716e-05
+      },
+      "regret_ratio_to_envelope": 1.5357834146665315,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.001177955521305685,
+        "mc_se": 5.489791999029373e-05
+      },
+      "mean_selected_k": 29.422
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0010291594262666346,
+        "mc_se": 5.31458760097269e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 1.1427018417326504e-05,
+        "mc_se": 1.5614137984868194e-05
+      },
+      "regret_ratio_to_envelope": 1.0112279203543042,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006440983950287181,
+        "mc_se": 3.9878241701305705e-05
+      },
+      "mean_selected_k": 29.759
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0010099820578458275,
+        "mc_se": 5.137268199243787e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -7.750350003480737e-06,
+        "mc_se": 1.2692389609670813e-05
+      },
+      "regret_ratio_to_envelope": 0.9923846878180297,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006249210266079109,
+        "mc_se": 3.727499418708295e-05
+      },
+      "mean_selected_k": 29.312
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0010177324078493083,
+        "mc_se": 5.046263891902722e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0006326713766113916,
+        "mc_se": 3.830413955285422e-05
+      },
+      "mean_selected_k": 29.533
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.010809398737899472,
+        "mc_se": 0.0004103154418972235
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.00979166633005016,
+        "mc_se": 0.0004104279690977074
+      },
+      "regret_ratio_to_envelope": 10.621061739344727,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.010424337706661553,
+        "mc_se": 0.0004100758477514115
+      },
+      "mean_selected_k": 60.2
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.000959867352637033,
+        "mc_se": 5.023129617063201e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -5.7865055212275096e-05,
+        "mc_se": 1.3972339989755183e-05
+      },
+      "regret_ratio_to_envelope": 0.9431431535775137,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0005748063213991165,
+        "mc_se": 3.572739924330807e-05
+      },
+      "mean_selected_k": 29.264
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0009480896315149467,
+        "mc_se": 5.042079035007817e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -6.964277633436154e-05,
+        "mc_se": 1.4837334816932148e-05
+      },
+      "regret_ratio_to_envelope": 0.9315706409688456,
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00056302860027703,
+        "mc_se": 3.386382391563315e-05
+      },
+      "mean_selected_k": 29.0795
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03388270836983868,
+        "mc_se": 0.0007903275751760573
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.030852511677905606,
+        "mc_se": 0.0007800673600958742
+      },
+      "regret_ratio_to_envelope": 11.18168614599858,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.03338921591470384,
+        "mc_se": 0.0007819685745501477
+      },
+      "mean_selected_k": 419.698
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0035834102622045463,
+        "mc_se": 0.0001269082179645549
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0005532135702714815,
+        "mc_se": 8.12051527783782e-05
+      },
+      "regret_ratio_to_envelope": 1.1825668847650177,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0030899178070697107,
+        "mc_se": 0.0001103647253340681
+      },
+      "mean_selected_k": 71.067
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0029374786260035696,
+        "mc_se": 0.0001341388913932097
+      },
+      "paired_difference_from_envelope": {
+        "mean": -9.271806592949536e-05,
+        "mc_se": 3.839187225416925e-05
+      },
+      "regret_ratio_to_envelope": 0.9694019645073445,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002443986170868734,
+        "mc_se": 0.00011388765571451257
+      },
+      "mean_selected_k": 64.3825
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0030688494083013383,
+        "mc_se": 0.00014037246413159328
+      },
+      "paired_difference_from_envelope": {
+        "mean": 3.865271636827343e-05,
+        "mc_se": 4.386053694809199e-05
+      },
+      "regret_ratio_to_envelope": 1.0127558440252984,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002575356953166503,
+        "mc_se": 0.00011957528943447131
+      },
+      "mean_selected_k": 63.5935
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.003030196691933065,
+        "mc_se": 0.00013614893273974224
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0025367042367982293,
+        "mc_se": 0.00011239153930510172
+      },
+      "mean_selected_k": 64.27
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.03728030537330562,
+        "mc_se": 0.0008710999009127654
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.03425010868137255,
+        "mc_se": 0.0008674991852868045
+      },
+      "regret_ratio_to_envelope": 12.30293250354097,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.036786812918170785,
+        "mc_se": 0.0008701771982955163
+      },
+      "mean_selected_k": 59.332
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.002778469432393688,
+        "mc_se": 0.00013464195837055724
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.0002517272595393768,
+        "mc_se": 5.848499611036783e-05
+      },
+      "regret_ratio_to_envelope": 0.9169270891854907,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.002284976977258853,
+        "mc_se": 0.00010952008256215332
+      },
+      "mean_selected_k": 63.399
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 2048,
+      "n_over_L": 2,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.002922590332554746,
+        "mc_se": 0.00013678256429313788
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00010760635937831954,
+        "mc_se": 4.960985618589686e-05
+      },
+      "regret_ratio_to_envelope": 0.9644886552530446,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.00242909787741991,
+        "mc_se": 0.00011181155773775098
+      },
+      "mean_selected_k": 64.0265
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.0214935060037255,
+        "mc_se": 0.0007845377493144526
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.020404605507597352,
+        "mc_se": 0.0007906891000533675
+      },
+      "regret_ratio_to_envelope": 19.738723675993167,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.021000013548590664,
+        "mc_se": 0.0007864655151935699
+      },
+      "mean_selected_k": 278.6425
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0019167266588754378,
+        "mc_se": 0.00012763900119517292
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0008278261627472842,
+        "mc_se": 8.635679321225491e-05
+      },
+      "regret_ratio_to_envelope": 1.7602404128667566,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.001423234203740603,
+        "mc_se": 0.00010539323903367667
+      },
+      "mean_selected_k": 53.001
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0010932437215249013,
+        "mc_se": 7.731281437621678e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 4.3432253967471995e-06,
+        "mc_se": 2.305941011877461e-05
+      },
+      "regret_ratio_to_envelope": 1.0039886338670894,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.000599751266390066,
+        "mc_se": 4.326674887441456e-05
+      },
+      "mean_selected_k": 57.681
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0010789198552403863,
+        "mc_se": 8.490583916373514e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -9.980640887767488e-06,
+        "mc_se": 1.3117755175137057e-05
+      },
+      "regret_ratio_to_envelope": 0.9908342030118856,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0005854274001055514,
+        "mc_se": 4.872573853935236e-05
+      },
+      "mean_selected_k": 56.595
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.001088900496128154,
+        "mc_se": 8.948259266965043e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0,
+        "mc_se": 0.0
+      },
+      "regret_ratio_to_envelope": 1.0,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0005954080409933188,
+        "mc_se": 5.3595523863721314e-05
+      },
+      "mean_selected_k": 56.7775
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.015494353878293505,
+        "mc_se": 0.0005057037555594188
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.01440545338216535,
+        "mc_se": 0.0005001618052075674
+      },
+      "regret_ratio_to_envelope": 14.229356982926706,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.015000861423158669,
+        "mc_se": 0.0005060670594313497
+      },
+      "mean_selected_k": 94.6705
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "harmonic",
+      "regret": {
+        "mean": 0.0009817742071346574,
+        "mc_se": 7.39443986038954e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00010712628899349652,
+        "mc_se": 2.3144604521368897e-05
+      },
+      "regret_ratio_to_envelope": 0.9016197628943969,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004882817519998224,
+        "mc_se": 4.046850360829829e-05
+      },
+      "mean_selected_k": 56.5945
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "L": 1024,
+      "n": 8192,
+      "n_over_L": 8,
+      "price": 0.1,
+      "method": "geometric_grid",
+      "regret": {
+        "mean": 0.0009774606357458658,
+        "mc_se": 7.45395619300363e-05
+      },
+      "paired_difference_from_envelope": {
+        "mean": -0.00011143986038228842,
+        "mc_se": 2.3285324242922725e-05
+      },
+      "regret_ratio_to_envelope": 0.8976583620096241,
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      },
+      "extra_regret_from_full_label": {
+        "mean": 0.0004839681806110304,
+        "mc_se": 4.135062282430292e-05
+      },
+      "mean_selected_k": 56.4995
+    }
+  ]
+}

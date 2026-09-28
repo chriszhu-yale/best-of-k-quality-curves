@@ -1,0 +1,116 @@
+{
+  "status": "pass",
+  "source": "fresh official downloads",
+  "source_files": [
+    {
+      "path": "sources/ppe/data.zip",
+      "sha256": "2eaafe748c193139675888f94a7e10537bb165b2b700c51f9521255163c2ed4d",
+      "bytes": 167315632
+    },
+    {
+      "path": "sources/geval/summeval.json",
+      "sha256": "b109068754e58722f7e50f1bef70cf121eb34c9015fc3486f51bc5b8e3e3ec81",
+      "bytes": 5052406
+    },
+    {
+      "path": "sources/geval/gpt4_coh_detailed.json",
+      "sha256": "bec62a6a8408b7f0c7a55a665d8c9a44b97eecf671bf0b4319284b192d218508",
+      "bytes": 11728239
+    },
+    {
+      "path": "sources/geval/gpt4_con_detailed.json",
+      "sha256": "e09609ab249fc6aa2e4f11b7c16d7531b7036b163c8251e54a04ce4c3efa76ed",
+      "bytes": 12027524
+    },
+    {
+      "path": "sources/geval/gpt4_flu_detailed.json",
+      "sha256": "4f08454a9ac1c3c58f6e4d067a00ed37d83d4de2206b010d8a1ba6ef18ceae7d",
+      "bytes": 7633836
+    },
+    {
+      "path": "sources/geval/gpt4_rel_detailed.json",
+      "sha256": "c222933ff5ba552bb9ec3d2b495022a89b8019cf246710988a4e49804d47585a",
+      "bytes": 11435439
+    }
+  ],
+  "prepared_settings": 19,
+  "prepared_shapes": {
+    "PPE_math__Skywork-Reward-Llama-3.1-8B": [
+      512,
+      32
+    ],
+    "PPE_math__ArmoRM-Llama3-8B-v0.1": [
+      512,
+      32
+    ],
+    "PPE_math__internlm2-1_8b-reward": [
+      512,
+      32
+    ],
+    "PPE_mmlu_pro__Skywork-Reward-Llama-3.1-8B": [
+      512,
+      32
+    ],
+    "PPE_mmlu_pro__ArmoRM-Llama3-8B-v0.1": [
+      512,
+      32
+    ],
+    "PPE_mmlu_pro__internlm2-1_8b-reward": [
+      512,
+      32
+    ],
+    "PPE_gpqa__Skywork-Reward-Llama-3.1-8B": [
+      512,
+      32
+    ],
+    "PPE_gpqa__ArmoRM-Llama3-8B-v0.1": [
+      512,
+      32
+    ],
+    "PPE_gpqa__internlm2-1_8b-reward": [
+      512,
+      32
+    ],
+    "PPE_ifeval__Skywork-Reward-Llama-3.1-8B": [
+      512,
+      32
+    ],
+    "PPE_ifeval__ArmoRM-Llama3-8B-v0.1": [
+      512,
+      32
+    ],
+    "PPE_ifeval__internlm2-1_8b-reward": [
+      512,
+      32
+    ],
+    "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B": [
+      507,
+      32
+    ],
+    "PPE_mbpp_plus__ArmoRM-Llama3-8B-v0.1": [
+      507,
+      32
+    ],
+    "PPE_mbpp_plus__internlm2-1_8b-reward": [
+      507,
+      32
+    ],
+    "SummEval_coherence__GPT4": [
+      100,
+      16
+    ],
+    "SummEval_consistency__GPT4": [
+      100,
+      16
+    ],
+    "SummEval_fluency__GPT4": [
+      100,
+      16
+    ],
+    "SummEval_relevance__GPT4": [
+      100,
+      16
+    ]
+  },
+  "followup_replay": "artifacts/cached_replay.json"
+}

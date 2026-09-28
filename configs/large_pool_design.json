@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "name": "SAL_3B_2048",
+      "domain": "MATH500",
+      "generator": "Llama-3.2-3B-Instruct",
+      "judge": "Llama3.1-8B-PRM-Deepseek-Data",
+      "family": "SAL",
+      "L": 2048,
+      "M": 500,
+      "repo": "HuggingFaceH4/Llama-3.2-3B-Instruct-best-of-N-completions",
+      "revision": "ececaacab21564bc1b89c334e14185d8f4e605eb",
+      "aggregation": "last",
+      "prefix": "HuggingFaceH4_MATH-500--T-0.8--top_p-1.0--n-2048--max_tokens-2048--bsz-8--seed-0--agg_strategy-last/"
+    },
+    {
+      "name": "RLH_MATH500_DS_ORM-Deepseek",
+      "domain": "MATH500",
+      "generator": "DeepSeek-Math-7B-Instruct",
+      "judge": "Llama3.1-8B-ORM-Deepseek-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 500,
+      "repo": "RLHFlow/DS-MATH500-Test-Result-of-DS-ORM",
+      "revision": "1532ef9e1b5110bf9a6320b1ab9640dafa4589c4",
+      "prefix": "data/",
+      "aggregation": "scalar"
+    },
+    {
+      "name": "RLH_MATH500_DS_ORM-Mistral",
+      "domain": "MATH500",
+      "generator": "DeepSeek-Math-7B-Instruct",
+      "judge": "Llama3.1-8B-ORM-Mistral-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 500,
+      "repo": "RLHFlow/DS-MATH500-Test-Result-of-Mistral-ORM",
+      "revision": "35d03b32e35e01e36c76083cfdcf282c604ba859",
+      "prefix": "data/",
+      "aggregation": "scalar"
+    },
+    {
+      "name": "RLH_MATH500_Mistral_ORM-Mistral",
+      "domain": "MATH500",
+      "generator": "Mistral-7B-MetaMath-finetuned",
+      "judge": "Llama3.1-8B-ORM-Mistral-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 500,
+      "repo": "RLHFlow/Mistral-MATH500-Test-Result-of-Mistral-ORM",
+      "revision": "0788cd5d47688d8a290e0153c032de9035acdad8",
+      "prefix": "data/",
+      "aggregation": "scalar"
+    },
+    {
+      "name": "RLH_MATH500_Mistral_PRM-Mistral",
+      "domain": "MATH500",
+      "generator": "Mistral-7B-MetaMath-finetuned",
+      "judge": "Llama3.1-8B-PRM-Mistral-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 500,
+      "repo": "RLHFlow/Mistral-MATH500-Test-Result-of-Mistral-PRM",
+      "revision": "46f20a8fc67f9639c91d7bc952a6eced5a1269e4",
+      "prefix": "data/",
+      "aggregation": "mean"
+    },
+    {
+      "name": "RLH_GSM8K_DS_ORM-Deepseek",
+      "domain": "GSM8K",
+      "generator": "DeepSeek-Math-7B-Instruct",
+      "judge": "Llama3.1-8B-ORM-Deepseek-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 1319,
+      "repo": "RLHFlow/DS-GSM8K-Test-Result-of-DS-ORM",
+      "revision": "19c74572dcbd12eb071410017c7d180565acced6",
+      "prefix": "data/",
+      "aggregation": "scalar"
+    },
+    {
+      "name": "RLH_GSM8K_DS_ORM-Mistral",
+      "domain": "GSM8K",
+      "generator": "DeepSeek-Math-7B-Instruct",
+      "judge": "Llama3.1-8B-ORM-Mistral-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 1319,
+      "repo": "RLHFlow/DS-GSM8K-Test-Result-of-Mistral-ORM",
+      "revision": "6a3d3d785dbf0ef60e9259c27120f5ab0ca5ad89",
+      "prefix": "data/",
+      "aggregation": "scalar"
+    },
+    {
+      "name": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "domain": "GSM8K",
+      "generator": "Mistral-7B-MetaMath-finetuned",
+      "judge": "Llama3.1-8B-ORM-Mistral-Data",
+      "family": "RLHFlow",
+      "L": 1024,
+      "M": 1319,
+      "repo": "RLHFlow/Mistral-GSM8K-Test-Result-of-Mistral-ORM",
+      "revision": "8f799de1543262e99666b45a7d5b7d329a1d7fe4",
+      "prefix": "data/",
+      "aggregation": "scalar"
+    }
+  ]
+}

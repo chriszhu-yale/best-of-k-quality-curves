@@ -1,0 +1,9 @@
+{
+  "theory_stage_passed": true,
+  "wall_seconds": 7.42,
+  "current_decoder_cases": 25,
+  "original_result_files_checked": 529,
+  "original_result_files_restored_after_numeric_replay": [],
+  "original_numerical_records_unchanged": true,
+  "checker": "experiments/sequential_lower_bound.py"
+}

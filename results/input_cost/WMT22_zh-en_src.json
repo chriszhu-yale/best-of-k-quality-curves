@@ -1,0 +1,481 @@
+{
+  "case": "WMT22_zh-en_src",
+  "M": 1875,
+  "L": 14,
+  "truth": [
+    0.8713756952380929,
+    0.8928049465201445,
+    0.8990877890109872,
+    0.9021556896436879,
+    0.9039908251748235,
+    0.9051859223443207,
+    0.9059904944832928,
+    0.9065318937062922,
+    0.9068837050949037,
+    0.9070927451215437,
+    0.9071905113553099,
+    0.9071980776556763,
+    0.9071273142857129,
+    0.9069802666666653
+  ],
+  "plan_sha256": "64f8951b4552928e7cbc287fc00a7e3af786f94ecd950d382c62fde54841cd14",
+  "rows": [
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "envelope",
+      "alpha": 0.0,
+      "n_lower": 512,
+      "n_upper": 512,
+      "probability_upper": 0.0,
+      "expected_labels": 512.0,
+      "expected_inputs": 460.3929086303148,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        19,
+        22,
+        27,
+        36,
+        59,
+        220
+      ],
+      "quotas_upper": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        19,
+        22,
+        27,
+        36,
+        59,
+        220
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.0143887567746824,
+        "se": 0.00019653216574673824
+      },
+      "labels": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 460.197,
+        "se": 0.1884136159906993
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.0006586264126637875,
+      "raw_key": "envelope_alpha_0"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "whole_pool",
+      "alpha": 0.0,
+      "n_lower": 512,
+      "n_upper": 512,
+      "probability_upper": 0.0,
+      "expected_labels": 512.0,
+      "expected_inputs": 37.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.027997119899028526,
+        "se": 0.0004896248311479962
+      },
+      "labels": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 37.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.0005859363363338588,
+      "raw_key": "whole_pool_alpha_0"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "envelope",
+      "alpha": 0.5,
+      "n_lower": 349,
+      "n_upper": 350,
+      "probability_upper": 0.49328930733813653,
+      "expected_labels": 349.4932893073381,
+      "expected_inputs": 325.0134213853237,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        13,
+        15,
+        18,
+        25,
+        40,
+        150
+      ],
+      "quotas_upper": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        13,
+        15,
+        18,
+        25,
+        40,
+        151
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.01771861489110153,
+        "se": 0.0002446205474848834
+      },
+      "labels": {
+        "mean": 349.51,
+        "se": 0.015816135752773183
+      },
+      "distinct_inputs": {
+        "mean": 324.879,
+        "se": 0.13665662821112642
+      },
+      "cost": {
+        "mean": 511.9495,
+        "se": 0.07186699252518235
+      },
+      "cost_range": [
+        504.0,
+        518.0
+      ],
+      "probability_cost_exceeds_expectation": 0.456,
+      "cost_q05_q95": [
+        508.0,
+        515.5
+      ],
+      "maximum_coordinate_bias": 0.0009402644787288583,
+      "raw_key": "envelope_alpha_0.5"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "whole_pool",
+      "alpha": 0.5,
+      "n_lower": 494,
+      "n_upper": 494,
+      "probability_upper": 0.0,
+      "expected_labels": 494.0,
+      "expected_inputs": 36.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.028364605326119393,
+        "se": 0.0004920369059520013
+      },
+      "labels": {
+        "mean": 494.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 36.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.0005820000000003045,
+      "raw_key": "whole_pool_alpha_0.5"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "envelope",
+      "alpha": 1.0,
+      "n_lower": 263,
+      "n_upper": 264,
+      "probability_upper": 0.0013570394113865234,
+      "expected_labels": 263.00135703941135,
+      "expected_inputs": 248.99864296058863,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        10,
+        11,
+        14,
+        19,
+        31,
+        113
+      ],
+      "quotas_upper": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        10,
+        11,
+        14,
+        19,
+        31,
+        114
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.020710471411511243,
+        "se": 0.0002860621047405467
+      },
+      "labels": {
+        "mean": 263.001,
+        "se": 0.0009999999999999998
+      },
+      "distinct_inputs": {
+        "mean": 248.856,
+        "se": 0.10637000789028164
+      },
+      "cost": {
+        "mean": 511.857,
+        "se": 0.10637606341121514
+      },
+      "cost_range": [
+        501.0,
+        522.0
+      ],
+      "probability_cost_exceeds_expectation": 0.451,
+      "cost_q05_q95": [
+        506.0,
+        517.0
+      ],
+      "maximum_coordinate_bias": 0.001080276639634059,
+      "raw_key": "envelope_alpha_1"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "whole_pool",
+      "alpha": 1.0,
+      "n_lower": 477,
+      "n_upper": 477,
+      "probability_upper": 0.0,
+      "expected_labels": 477.0,
+      "expected_inputs": 35.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.028763216087496834,
+        "se": 0.0005042612565963063
+      },
+      "labels": {
+        "mean": 477.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 35.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.00043536246498498965,
+      "raw_key": "whole_pool_alpha_1"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "envelope",
+      "alpha": 5.0,
+      "n_lower": 86,
+      "n_upper": 87,
+      "probability_upper": 0.6298874722562853,
+      "expected_labels": 86.62988747225629,
+      "expected_inputs": 85.07402250554874,
+      "expected_total_cost": 512.0,
+      "quotas_lower": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        6,
+        10,
+        37
+      ],
+      "quotas_upper": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        4,
+        6,
+        10,
+        37
+      ],
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.035632081575527136,
+        "se": 0.0005129202878176969
+      },
+      "labels": {
+        "mean": 86.642,
+        "se": 0.015167928865407635
+      },
+      "distinct_inputs": {
+        "mean": 85.088,
+        "se": 0.04056971656176441
+      },
+      "cost": {
+        "mean": 512.082,
+        "se": 0.20876987536725902
+      },
+      "cost_range": [
+        491.0,
+        522.0
+      ],
+      "probability_cost_exceeds_expectation": 0.415,
+      "cost_q05_q95": [
+        501.0,
+        522.0
+      ],
+      "maximum_coordinate_bias": 0.0014537347896828035,
+      "raw_key": "envelope_alpha_5"
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "method": "whole_pool",
+      "alpha": 5.0,
+      "n_lower": 377,
+      "n_upper": 377,
+      "probability_upper": 0.0,
+      "expected_labels": 377.0,
+      "expected_inputs": 27.0,
+      "expected_total_cost": 512.0,
+      "replications": 1000,
+      "sup_error": {
+        "mean": 0.03306533476464741,
+        "se": 0.0005667347545832434
+      },
+      "labels": {
+        "mean": 377.0,
+        "se": 0.0
+      },
+      "distinct_inputs": {
+        "mean": 27.0,
+        "se": 0.0
+      },
+      "cost": {
+        "mean": 512.0,
+        "se": 0.0
+      },
+      "cost_range": [
+        512.0,
+        512.0
+      ],
+      "probability_cost_exceeds_expectation": 0.0,
+      "cost_q05_q95": [
+        512.0,
+        512.0
+      ],
+      "maximum_coordinate_bias": 0.0003510544390102899,
+      "raw_key": "whole_pool_alpha_5"
+    }
+  ],
+  "raw_sha256": "48fc60e8a4fbeffc8e633a60ee42d18cedf7cf7db9b51a70b1000eb16e6fec5a"
+}

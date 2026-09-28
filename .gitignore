@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.download
+*.part
+sources/
+data/
+results/**/*_inputs.npz
+results/**/*_arrays.npz
+results/**/*checker_cache.json
+results/budget_selection/input_*.npz
+artifacts/local_validation/

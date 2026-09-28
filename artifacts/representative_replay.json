@@ -1,0 +1,100 @@
+{
+  "status": "pass",
+  "scope": "four representative released corpora; all eight paired independent-query designs and three fixed-quota designs; 1000 replications per setting",
+  "rows": [
+    {
+      "case": "PPE_math__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "replications": 1000,
+      "iid_max_absolute_difference": {
+        "uniform": 0.0,
+        "target_mixture": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0,
+        "dyadic": 0.0,
+        "generic_minimax": 0.0,
+        "gaussian_width": 0.0,
+        "envelope": 0.0
+      },
+      "finite_max_absolute_difference": {
+        "envelope": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0
+      },
+      "prepared_input_sha256": "16369f0b1e8832d08b8a3b5d34377221ce135eb84accb203e00f61a65b30ce81"
+    },
+    {
+      "case": "SummEval_coherence__GPT4",
+      "M": 100,
+      "L": 16,
+      "T": 512,
+      "replications": 1000,
+      "iid_max_absolute_difference": {
+        "uniform": 0.0,
+        "target_mixture": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0,
+        "dyadic": 0.0,
+        "generic_minimax": 0.0,
+        "gaussian_width": 0.0,
+        "envelope": 0.0
+      },
+      "finite_max_absolute_difference": {
+        "envelope": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0
+      },
+      "prepared_input_sha256": "35b42678e9a98e0efcea9431bab302c6c159f5050a2b5b542b82d3c386ef75e5"
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "M": 1315,
+      "L": 14,
+      "T": 512,
+      "replications": 1000,
+      "iid_max_absolute_difference": {
+        "uniform": 0.0,
+        "target_mixture": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0,
+        "dyadic": 0.0,
+        "generic_minimax": 0.0,
+        "gaussian_width": 0.0,
+        "envelope": 0.0
+      },
+      "finite_max_absolute_difference": {
+        "envelope": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0
+      },
+      "prepared_input_sha256": "1f7f8ec1f0c8255cec21a4901921d962ec799c904b80252ffd1fb77c64b5ad06"
+    },
+    {
+      "case": "SAL_256",
+      "M": 500,
+      "L": 256,
+      "T": 512,
+      "replications": 1000,
+      "iid_max_absolute_difference": {
+        "uniform": 0.0,
+        "target_mixture": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0,
+        "dyadic": 0.0,
+        "generic_minimax": 0.0,
+        "gaussian_width": 0.0,
+        "envelope": 0.0
+      },
+      "finite_max_absolute_difference": {
+        "envelope": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0
+      },
+      "prepared_input_sha256": "08cdb11aceaab9291e37c4156fc90c6786232c96b506961595d83638eafb7bdc"
+    }
+  ],
+  "raw_source_acquisition_rerun": false,
+  "original_numerical_records_unchanged": true
+}

@@ -1,0 +1,89 @@
+{
+  "checked_pool_sizes": [
+    {
+      "L": 2,
+      "J": 1,
+      "coefficient_error": 0.0
+    },
+    {
+      "L": 3,
+      "J": 1,
+      "coefficient_error": 0.0
+    },
+    {
+      "L": 15,
+      "J": 1,
+      "coefficient_error": 0.0
+    },
+    {
+      "L": 16,
+      "J": 2,
+      "coefficient_error": 2.7755575615628914e-17
+    },
+    {
+      "L": 17,
+      "J": 2,
+      "coefficient_error": 8.326672684688674e-17
+    },
+    {
+      "L": 31,
+      "J": 2,
+      "coefficient_error": 5.551115123125783e-17
+    },
+    {
+      "L": 32,
+      "J": 2,
+      "coefficient_error": 6.938893903907228e-18
+    },
+    {
+      "L": 33,
+      "J": 2,
+      "coefficient_error": 5.551115123125783e-17
+    },
+    {
+      "L": 63,
+      "J": 2,
+      "coefficient_error": 2.7755575615628914e-17
+    },
+    {
+      "L": 64,
+      "J": 2,
+      "coefficient_error": 3.469446951953614e-18
+    },
+    {
+      "L": 65,
+      "J": 2,
+      "coefficient_error": 2.7755575615628914e-17
+    },
+    {
+      "L": 255,
+      "J": 2,
+      "coefficient_error": 1.1102230246251565e-16
+    },
+    {
+      "L": 256,
+      "J": 3,
+      "coefficient_error": 5.551115123125783e-17
+    },
+    {
+      "L": 257,
+      "J": 3,
+      "coefficient_error": 1.1102230246251565e-16
+    },
+    {
+      "L": 1024,
+      "J": 3,
+      "coefficient_error": 1.1102230246251565e-16
+    },
+    {
+      "L": 2048,
+      "J": 3,
+      "coefficient_error": 6.938893903907228e-18
+    }
+  ],
+  "c0": 0.7792855276338635,
+  "minimum_sign_margin_multiple": 1.0054278994819086,
+  "maximum_kl_over_epsilon_squared": 27.91873604701738,
+  "integer_mass_inequality": true,
+  "method": "direct integer binomial coefficients; analytic proof audited separately"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "selection_pool_sizes": 63,
+  "exact_fixed_quota_configurations": 27,
+  "checks": [
+    "combinatorial selection weights",
+    "linear-time envelope maxima",
+    "grid D=|K|",
+    "quota cost and caps",
+    "independent-query unbiasedness",
+    "fixed-quota unbiasedness",
+    "budget tie rule"
+  ]
+}

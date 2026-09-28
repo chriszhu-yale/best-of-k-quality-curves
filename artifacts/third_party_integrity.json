@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "sha256": {
+    "grader.py": "ed9494a388e7117735fccf2985de6c444d5bdba4d493b425e92a91e9ab97742a",
+    "LICENSE": "fad7c7435d19a4c635225d0d64915c12175608f44c68eedc62eaa5253bf43b79",
+    "parser.py": "262dd9dd3137bcc74ef491928220274fdf2bb95cb619590889a84a35164e1878",
+    "utils.py": "5c9d0c0103e556ee2f10ab9a626cb9cdc731a8594c3cf0410d1612a5f515b116",
+    "examples.py": "07aacef0144e11d7c9210beef2f4d1a9bf935d440bbb394e65a588eef861ce7b"
+  }
+}

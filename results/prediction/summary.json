@@ -1,0 +1,177 @@
+{
+  "groups": {
+    "PPE": {
+      "envelope_half": {
+        "settings": 15,
+        "mean_error": 0.04552600512487205,
+        "mean_within_setting_se": 0.0005915520584864415,
+        "mean_paired_difference": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      },
+      "isotonic_plugin": {
+        "settings": 15,
+        "mean_error": 0.0695025024771486,
+        "mean_within_setting_se": 0.0008560227053891749,
+        "mean_paired_difference": 0.02397649735227656,
+        "mean_within_setting_paired_se": 0.0010399903959544493
+      },
+      "envelope_isotonic": {
+        "settings": 15,
+        "mean_error": 0.049814555655068524,
+        "mean_within_setting_se": 0.000654071359904813,
+        "mean_paired_difference": 0.004288550530196466,
+        "mean_within_setting_paired_se": 0.00047513539626009446
+      }
+    },
+    "SummEval": {
+      "envelope_half": {
+        "settings": 4,
+        "mean_error": 0.025757866173435756,
+        "mean_within_setting_se": 0.00036057141766691095,
+        "mean_paired_difference": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      },
+      "uniform_score": {
+        "settings": 4,
+        "mean_error": 0.021312326391247895,
+        "mean_within_setting_se": 0.0003867099741810639,
+        "mean_paired_difference": -0.004445539782187865,
+        "mean_within_setting_paired_se": 0.0005222797295945249
+      },
+      "envelope_score": {
+        "settings": 4,
+        "mean_error": 0.016743918737772718,
+        "mean_within_setting_se": 0.000266295570411167,
+        "mean_paired_difference": -0.009013947435663038,
+        "mean_within_setting_paired_se": 0.00034000491650883994
+      },
+      "isotonic_plugin": {
+        "settings": 4,
+        "mean_error": 0.01201007455948085,
+        "mean_within_setting_se": 0.0001818937892101974,
+        "mean_paired_difference": -0.01374779161395491,
+        "mean_within_setting_paired_se": 0.0004148367468427923
+      },
+      "envelope_isotonic": {
+        "settings": 4,
+        "mean_error": 0.012858729057846081,
+        "mean_within_setting_se": 0.0002101385704679215,
+        "mean_paired_difference": -0.012899137115589675,
+        "mean_within_setting_paired_se": 0.000385844989819802
+      }
+    },
+    "WMT22": {
+      "envelope_half": {
+        "settings": 4,
+        "mean_error": 0.026950365138039625,
+        "mean_within_setting_se": 0.00038448892205585327,
+        "mean_paired_difference": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      },
+      "uniform_score": {
+        "settings": 4,
+        "mean_error": 0.017126736651353936,
+        "mean_within_setting_se": 0.0003407446506420431,
+        "mean_paired_difference": -0.00982362848668569,
+        "mean_within_setting_paired_se": 0.0005121655851371022
+      },
+      "envelope_score": {
+        "settings": 4,
+        "mean_error": 0.010731370708262956,
+        "mean_within_setting_se": 0.00014668107391289245,
+        "mean_paired_difference": -0.016218994429776666,
+        "mean_within_setting_paired_se": 0.00038579730791532036
+      },
+      "isotonic_plugin": {
+        "settings": 4,
+        "mean_error": 0.013839212308603927,
+        "mean_within_setting_se": 0.0001290865205992202,
+        "mean_paired_difference": -0.013111152829435693,
+        "mean_within_setting_paired_se": 0.00040910147960531676
+      },
+      "envelope_isotonic": {
+        "settings": 4,
+        "mean_error": 0.011513534549248175,
+        "mean_within_setting_se": 0.0001577985052978069,
+        "mean_paired_difference": -0.015436830588791448,
+        "mean_within_setting_paired_se": 0.0003886723613597922
+      }
+    },
+    "SAL": {
+      "envelope_half": {
+        "settings": 4,
+        "mean_error": 0.03343004932992886,
+        "mean_within_setting_se": 0.00036976807289509916,
+        "mean_paired_difference": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      },
+      "uniform_score": {
+        "settings": 4,
+        "mean_error": 0.4336396909939838,
+        "mean_within_setting_se": 0.00921657253700755,
+        "mean_paired_difference": 0.4002096416640549,
+        "mean_within_setting_paired_se": 0.009217490445123499
+      },
+      "envelope_score": {
+        "settings": 4,
+        "mean_error": 0.04325879278269237,
+        "mean_within_setting_se": 0.00048794919593419373,
+        "mean_paired_difference": 0.009828743452763515,
+        "mean_within_setting_paired_se": 0.00039856780857841923
+      },
+      "isotonic_plugin": {
+        "settings": 4,
+        "mean_error": 0.26994204258142723,
+        "mean_within_setting_se": 0.0005493234465477318,
+        "mean_paired_difference": 0.23651199325149838,
+        "mean_within_setting_paired_se": 0.0006795023492804788
+      },
+      "envelope_isotonic": {
+        "settings": 4,
+        "mean_error": 0.032576518113506286,
+        "mean_within_setting_se": 0.00040089939095933275,
+        "mean_paired_difference": -0.0008535312164225697,
+        "mean_within_setting_paired_se": 0.0003864176997755782
+      }
+    },
+    "RLH": {
+      "envelope_half": {
+        "settings": 7,
+        "mean_error": 0.030173542711784185,
+        "mean_within_setting_se": 0.0003279172440758532,
+        "mean_paired_difference": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      },
+      "uniform_score": {
+        "settings": 7,
+        "mean_error": 0.2689085360824783,
+        "mean_within_setting_se": 0.006438382220440424,
+        "mean_paired_difference": 0.2387349933706941,
+        "mean_within_setting_paired_se": 0.006445469466945674
+      },
+      "envelope_score": {
+        "settings": 7,
+        "mean_error": 0.026081051785791898,
+        "mean_within_setting_se": 0.0003022179925211166,
+        "mean_paired_difference": -0.004092490925992293,
+        "mean_within_setting_paired_se": 0.00032685051272715295
+      },
+      "isotonic_plugin": {
+        "settings": 7,
+        "mean_error": 0.21034942763623524,
+        "mean_within_setting_se": 0.0003191457388266973,
+        "mean_paired_difference": 0.18017588492445105,
+        "mean_within_setting_paired_se": 0.0004917854199281898
+      },
+      "envelope_isotonic": {
+        "settings": 7,
+        "mean_error": 0.02574377602163398,
+        "mean_within_setting_se": 0.00029896928329817746,
+        "mean_paired_difference": -0.0044297666901502095,
+        "mean_within_setting_paired_se": 0.0003582257083951596
+      }
+    }
+  },
+  "settings": 34,
+  "replications_per_setting": 1000
+}

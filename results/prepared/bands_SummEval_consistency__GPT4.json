@@ -1,0 +1,285 @@
+{
+  "case": "SummEval_consistency__GPT4",
+  "rows": [
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 512,
+      "method": "hoeffding",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.1582807818360343,
+        "se": 0.00023542326935101956
+      },
+      "average_width": {
+        "mean": 0.05209436939848152,
+        "se": 2.282796994535075e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.17975526059705838,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 512,
+      "method": "hoeffding_serfling",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.14813254919499622,
+        "se": 0.00022584999256664766
+      },
+      "average_width": {
+        "mean": 0.04434312577384733,
+        "se": 2.2285261038411912e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.15977385249012996,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 512,
+      "method": "direct",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.1260684995569722,
+        "se": 8.952160612113218e-05
+      },
+      "average_width": {
+        "mean": 0.05938438719903503,
+        "se": 1.4677351975704496e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.1272446370535795,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 512,
+      "method": "cover",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.1260684995569722,
+        "se": 8.952160612113218e-05
+      },
+      "average_width": {
+        "mean": 0.05938438719903503,
+        "se": 1.4677351975704496e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.1272446370535795,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 512,
+      "method": "multiscale",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.32708600560858886,
+        "se": 0.00023552373170121585
+      },
+      "average_width": {
+        "mean": 0.16392036706055854,
+        "se": 2.2125700863888927e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.5173635607796201,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 512,
+      "method": "cover_intersection",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.13360943578845808,
+        "se": 0.00013809545245656405
+      },
+      "average_width": {
+        "mean": 0.04475249718107734,
+        "se": 1.732486819086184e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.13652530106023467,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 1024,
+      "method": "hoeffding",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.09515327572414471,
+        "se": 7.894585685665981e-05
+      },
+      "average_width": {
+        "mean": 0.01528565792256536,
+        "se": 7.006885148697951e-06
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.10349085910317068,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 1024,
+      "method": "hoeffding_serfling",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.076329769642677,
+        "se": 4.67100017240416e-06
+      },
+      "average_width": {
+        "mean": 0.0125576654351547,
+        "se": 3.116098726387523e-06
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.0763460734460021,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 1024,
+      "method": "direct",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.058284349775534317,
+        "se": 0.0
+      },
+      "average_width": {
+        "mean": 0.017413296189718812,
+        "se": 2.960821503464835e-06
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.05828434977553436,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 1024,
+      "method": "cover",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.058284349775534317,
+        "se": 0.0
+      },
+      "average_width": {
+        "mean": 0.017413296189718812,
+        "se": 2.960821503464835e-06
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.05828434977553436,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 1024,
+      "method": "multiscale",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.2032510382884282,
+        "se": 7.894585685665983e-05
+      },
+      "average_width": {
+        "mean": 0.05144508132185364,
+        "se": 6.619666353894809e-06
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.3196863842317376,
+      "nominal": 0.95
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "n": 1024,
+      "method": "cover_intersection",
+      "replications": 1000,
+      "max_width": {
+        "mean": 0.06322497356459578,
+        "se": 0.0
+      },
+      "average_width": {
+        "mean": 0.012096857386542877,
+        "se": 3.0444927281534965e-06
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.06322497356459572,
+      "nominal": 0.95
+    }
+  ],
+  "geometry": [
+    {
+      "n": 512,
+      "radius": 0.06362231852678975,
+      "method": "direct",
+      "anchors": 0,
+      "alpha": 0.05,
+      "multiscale_radius": 0.25868178038981005,
+      "direct_radius": 0.06362231852678975,
+      "hoeffding_max_radius": 0.07988692624506553,
+      "half_failure_cover": {
+        "radius": 0.06826265053011733,
+        "method": "direct",
+        "anchors": 0,
+        "alpha": 0.025,
+        "multiscale_radius": 0.26766365057905456,
+        "direct_radius": 0.06826265053011733,
+        "hoeffding_max_radius": 0.08406268389967576
+      }
+    },
+    {
+      "n": 1024,
+      "radius": 0.02914217488776718,
+      "method": "direct",
+      "anchors": 0,
+      "alpha": 0.05,
+      "multiscale_radius": 0.1598431921158688,
+      "direct_radius": 0.02914217488776718,
+      "hoeffding_max_radius": 0.03817303672300132,
+      "half_failure_cover": {
+        "radius": 0.03161248678229786,
+        "method": "direct",
+        "anchors": 0,
+        "alpha": 0.025,
+        "multiscale_radius": 0.1653932188709644,
+        "direct_radius": 0.03161248678229786,
+        "hoeffding_max_radius": 0.04016837385497209
+      }
+    }
+  ]
+}

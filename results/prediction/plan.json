@@ -1,0 +1,295 @@
+{
+  "replications": 1000,
+  "pilot_fraction": 0.125,
+  "budgets": "512 for L<=32; 2L otherwise",
+  "isotonic": "increasing least squares, clipped endpoint extrapolation, uniform-record training draws",
+  "score_maps": {
+    "SummEval": "released 1--5 ratings map to [0,1]; fluency judge 1--3 maps to [0,1]",
+    "WMT22": "GEMBA direct-assessment score divided by 100",
+    "SAL/RLHFlow": "released bounded reward score, without calibration"
+  },
+  "methods": [
+    "envelope_half",
+    "uniform_score",
+    "envelope_score",
+    "isotonic_plugin",
+    "envelope_isotonic"
+  ],
+  "no_probability_map_for_PPE": true,
+  "selection": "all 34 primary settings; all outcomes retained",
+  "interpretation": "record-specific prediction plus importance correction; no claimed reproduction of tuned StratPPI",
+  "cases": [
+    {
+      "name": "PPE_math__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "16369f0b1e8832d08b8a3b5d34377221ce135eb84accb203e00f61a65b30ce81"
+    },
+    {
+      "name": "PPE_math__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "eedd06aaf47a31c2968f777148734509a54fcee96341f78e854bdbd690f06e8d"
+    },
+    {
+      "name": "PPE_math__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "1b2fd992d5847b5056b17e1b35809ce0fff0e81e9eba8919c0155fcdb7cc242b"
+    },
+    {
+      "name": "PPE_mmlu_pro__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "ed5df934fe4c773be498ca0f05f76b966ffdcf66fb2105152248e5055bd436aa"
+    },
+    {
+      "name": "PPE_mmlu_pro__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "3041185defe34515eca4b3299cad142a32551d5a83b7319bdc47b3a7c0c67ecd"
+    },
+    {
+      "name": "PPE_mmlu_pro__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "3b8899188584d2a23e81267ba5703c913ff541436433ee92437805785084ba78"
+    },
+    {
+      "name": "PPE_gpqa__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "83fd1a7be60fa7aa8eca1ad20c802167523ff1d7023ff31756bca0df8780e883"
+    },
+    {
+      "name": "PPE_gpqa__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "26fa9b6a4d4e0c2cfa39a9e7ac5527e74e0eec05905f7cfcd0e28ae14d446db3"
+    },
+    {
+      "name": "PPE_gpqa__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "b92de31bd3a1b54e1c0d659572594ea81edd65a507a00bd8e48f74fbda18f84a"
+    },
+    {
+      "name": "PPE_ifeval__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "cb503153b7077a555d8e57f9fae62705d29d4f88c5b50e295d64c7309c4aebe1"
+    },
+    {
+      "name": "PPE_ifeval__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "e91e46c78ba14fa90e967c10d35ef515fb3b9aa7e2a047fa5aa0771b8aaee8b6"
+    },
+    {
+      "name": "PPE_ifeval__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "82faac349f6b8d0ce19f1c82c839fc08c1261199b53b29b7eebf8d7f6c1a4b27"
+    },
+    {
+      "name": "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B",
+      "M": 507,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "d1645f4e9de71d4cef59fe4484a98d47b694152d1be551137850dbe6b964265a"
+    },
+    {
+      "name": "PPE_mbpp_plus__ArmoRM-Llama3-8B-v0.1",
+      "M": 507,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "a22216c0824b511adc4392d5fa275c07ed50b921c6ddfbb1c9cd6c7560d43c1f"
+    },
+    {
+      "name": "PPE_mbpp_plus__internlm2-1_8b-reward",
+      "M": 507,
+      "L": 32,
+      "T": 512,
+      "score_prediction": false,
+      "input_sha256": "05b55e400dab916e4e078efb334c0edbde234e56fc4aa5a43bb7a4c3f20b756c"
+    },
+    {
+      "name": "SummEval_coherence__GPT4",
+      "M": 100,
+      "L": 16,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "35b42678e9a98e0efcea9431bab302c6c159f5050a2b5b542b82d3c386ef75e5"
+    },
+    {
+      "name": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "8340348ed91a04c9e44158e783b3ab93c88615ee7bb77e2b99074f5e96255804"
+    },
+    {
+      "name": "SummEval_fluency__GPT4",
+      "M": 100,
+      "L": 16,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "a54f7a5b12736adbe48f7b2688485cdf720d6edd2a94f84fd60c2a048960e1df"
+    },
+    {
+      "name": "SummEval_relevance__GPT4",
+      "M": 100,
+      "L": 16,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "4c17d042321bdd7152249a5003c76adc200ee8a704fc3873dc507cb2fb67b888"
+    },
+    {
+      "name": "WMT22_en-de_src",
+      "M": 1315,
+      "L": 14,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "1f7f8ec1f0c8255cec21a4901921d962ec799c904b80252ffd1fb77c64b5ad06"
+    },
+    {
+      "name": "WMT22_en-de_refA",
+      "M": 1315,
+      "L": 14,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "0abbc7dda7b2ad53acce07d62639b0eabd976eb1a40485e827374d7a689ec75b"
+    },
+    {
+      "name": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "bc9ab3f4571d7775b3afd3415939c0d1220743ba308894af9b6bc34dcfaf9805"
+    },
+    {
+      "name": "WMT22_zh-en_refA",
+      "M": 1875,
+      "L": 14,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "183bc75d5b54349d96f0be2e8ec0c9bcb5f8f1f60ba9b059a620a76daf6a304f"
+    },
+    {
+      "name": "SAL_256",
+      "M": 500,
+      "L": 256,
+      "T": 512,
+      "score_prediction": true,
+      "input_sha256": "08cdb11aceaab9291e37c4156fc90c6786232c96b506961595d83638eafb7bdc"
+    },
+    {
+      "name": "SAL_1024",
+      "M": 500,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "7a1e861f5924f12577115b43c46af7299840a1a2f632b985ce396a7f39486333"
+    },
+    {
+      "name": "SAL_2048",
+      "M": 500,
+      "L": 2048,
+      "T": 4096,
+      "score_prediction": true,
+      "input_sha256": "adc86f6387534a41f99864020f6dadca060865e1e2b7e428d0b5083635a0ce97"
+    },
+    {
+      "name": "RLH_GSM8K_DS_ORM-Deepseek",
+      "M": 1319,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "fb3b845a6039e3e6cc4936b2df57e86aabfec4e2c8ba12ded88c374ed637c2ff"
+    },
+    {
+      "name": "RLH_GSM8K_DS_ORM-Mistral",
+      "M": 1319,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "b2542c6cfa3d928fe4de0bf5f73e2ee03f39a1c6f02087c4aff3fde9111bbcf1"
+    },
+    {
+      "name": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "M": 1319,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "7acbcde71ce2abbc262110fd3144295b718c5bc4447679645e47d4ebd00d5e16"
+    },
+    {
+      "name": "RLH_MATH500_DS_ORM-Deepseek",
+      "M": 500,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "846a3437f78b3a9cd40c8872bc0d636bd2017620c5478c52582336d68eaa189a"
+    },
+    {
+      "name": "RLH_MATH500_DS_ORM-Mistral",
+      "M": 500,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "02ec52307e14440c25c1ecda0a07541f4032be67b4b81eb0cc5eecd4abb70ff0"
+    },
+    {
+      "name": "RLH_MATH500_Mistral_ORM-Mistral",
+      "M": 500,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "3f491cd50e80151acea6fa18ae192b45c7c321cbac082014e0b0c2112c60bcc7"
+    },
+    {
+      "name": "RLH_MATH500_Mistral_PRM-Mistral",
+      "M": 500,
+      "L": 1024,
+      "T": 2048,
+      "score_prediction": true,
+      "input_sha256": "8884f1f70e54930fa7d434d8123f3f09c64b752e45f77214f50af37eb26fe298"
+    },
+    {
+      "name": "SAL_3B_2048",
+      "M": 500,
+      "L": 2048,
+      "T": 4096,
+      "score_prediction": true,
+      "input_sha256": "4ef7545fed10c4ab11203b3e936211a104e1b7c7ec2c8d83729810f5897cc860"
+    }
+  ]
+}

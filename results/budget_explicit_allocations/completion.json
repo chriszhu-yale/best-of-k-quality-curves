@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "total_seconds": 65.90809691697359,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "total_seconds": 65.43709916714579,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "total_seconds": 65.39800341706723,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "total_seconds": 21.54809633316472,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "total_seconds": 21.53162566712126,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "total_seconds": 22.455364999826998,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "total_seconds": 22.253680707886815,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "SAL_2048",
+      "total_seconds": 44.17298133345321,
+      "envelope_choices_exact": true
+    },
+    {
+      "case": "SAL_3B_2048",
+      "total_seconds": 44.28362787468359,
+      "envelope_choices_exact": true
+    }
+  ],
+  "wall_seconds": 133.40493791690096,
+  "original_source_hashes_unchanged": true,
+  "workers": 3,
+  "all_envelope_choices_exact": true,
+  "new_methods": [
+    "harmonic",
+    "geometric_grid"
+  ]
+}

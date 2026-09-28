@@ -1,0 +1,24 @@
+{
+  "version": "v9",
+  "purpose": "Explain variation in judge-selected quality curves and visualize finite-label reconstruction.",
+  "written_before_replaying_audits": true,
+  "prior_knowledge": "All reference curves and v8 aggregate errors have already been examined. Cases illustrate known rising, interior-peak, and declining curves; they are not a random sample of settings.",
+  "main_reference_panels": [
+    {"task": "math", "judges": ["Skywork-Reward-Llama-3.1-8B", "ArmoRM-Llama3-8B-v0.1", "internlm2-1_8b-reward"]},
+    {"judge": "Skywork-Reward-Llama-3.1-8B", "tasks": ["math", "mbpp_plus"]}
+  ],
+  "main_reconstruction_cases": [
+    "PPE_math__Skywork-Reward-Llama-3.1-8B",
+    "PPE_math__internlm2-1_8b-reward",
+    "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B"
+  ],
+  "main_protocol": "distinct",
+  "main_budget": 512,
+  "replications": 1000,
+  "displayed_replication_zero_based": 0,
+  "randomness": "Replay the exact v8 seeds and batch order; never select a replication by its estimation error.",
+  "shading": "Pointwise 2.5th and 97.5th percentiles of the 1000 estimates conditional on the fixed corpus. These summarize audit variability; they are not computed confidence intervals from the displayed audit.",
+  "appendix_reference_scope": "All 15 PPE task/judge reference curves.",
+  "appendix_reconstruction_scope": "The three main cases at budgets 128 and 1024 under both iid and distinct protocols; all 15 PPE cases at budget 512 are released numerically.",
+  "comparators": "Existing v8 comparisons, methods, budgets, and metrics remain unchanged. The reconstruction panels illustrate the Envelope estimator and do not establish superiority over optimized designs."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "python": "3.12.14",
+  "modules": [
+    "check_sal_outcomes",
+    "check_large_sal",
+    "prepare_large_pools"
+  ],
+  "small_checker_cases": 4,
+  "isolated_dependency_directory": true,
+  "full_corpus_checker_rerun": false
+}

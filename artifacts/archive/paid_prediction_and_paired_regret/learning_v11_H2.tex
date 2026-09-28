@@ -1,0 +1,36 @@
+\subsection{Paid prediction and residual allocation}\label{app:paid_prediction}
+We compare three independent-query procedures at the same total cost $T$. Envelope uses all queries with $g=1/2$. The other two procedures spend $p=T/8$ or $T/4$ queries on an Envelope pilot, then use the remaining $T-p$ queries for estimation. The pilot fractions and fitting rules are common to all 22 settings: 15 PPE settings, four SummEval dimensions, and the three SAL releases. Small-pool experiments use $T=512$; SAL uses both $2L$ and $8L$. Each experiment has 1,000 replications.
+
+\paragraph{Learning predictions from judge scores.}
+We use one common, low-capacity prediction rule across settings: six score-quantile bins, with duplicate boundaries merged. This fixes model complexity without tuning on the evaluation labels. In a bin containing $N_j$ pilot observations with outcome sum $S_j$, set $g_j=(S_j+2)/(N_j+4)$. This bounded estimate shrinks the pilot mean toward $1/2$, including in an empty bin. Let $g_{ir}$ denote the resulting prediction for corpus record $(i,r)$ and compute its exact, label-free target mean
+\[
+ G_k=\frac1M\sum_{i,r}a_{kr}g_{ir}.
+\]
+\textbf{Envelope + scores} keeps $q=q^{\env}$ for the subsequent queries. Each independently draws a pool $I_t$ uniformly and a rank $R_t$ from $q$, and returns
+\begin{equation}\label{eq:pilot_est}
+ \widehat\theta_k=G_k+\frac1{T-p}\sum_{t=1}^{T-p}
+ \frac{a_{kR_t}}{q_{R_t}}(y_{I_tR_t}-g_{I_tR_t}).
+\end{equation}
+The correction is conditionally unbiased given the pilot. Pilot observations affect fitting but are not reused in this correction; every pilot and subsequent query is charged, including repeated records. Appendix~\ref{app:pilot_guarantee} gives the corresponding Envelope guarantee.
+
+\paragraph{Learning the allocation.}
+\textbf{Pilot-MMV} uses the same pilot and predictor, and additionally learns the residual second moment at each rank. Write $N_r$ for the pilot count and $Q_r$ for its sum of squared fitted residuals. Group ranks by $\lfloor\log_2(L-r+1)\rfloor$. Let $\overline v_j$ be the mean squared pilot residual in group $j$, using the pooled pilot mean if that group is empty. Set
+\[
+ \widehat v_r=\max\left\{10^{-4},\frac{Q_r+4\overline v_{j(r)}}{N_r+4}\right\},
+ \qquad q^{\rm pilot}\in\argmin_{q\in\Delta_L}\max_k\sum_r\frac{a_{kr}^2\widehat v_r}{q_r}.
+\]
+This is a Neyman-type allocation for several residual means. For one target, the objective gives $q_r\propto a_{kr}\sqrt{\widehat v_r}$. Variance-adaptive stratified sampling studies the related problem of learning an allocation for one weighted mean \citep{carpentier2015}. Here the optimizer protects all candidate budgets. We use the dual solver in Appendix~\ref{app:designs}, with a checked relative gap of at most $10^{-4}$ for each fitted objective. Pilot-MMV then uses~\eqref{eq:pilot_est} with its learned proposal.
+
+The shared pilot and post-pilot pool draws pair the two learned procedures; shared uniform variables pair their rank draws. Complete outcomes are used only to evaluate accuracy. Table~\ref{tab:learning_main} gives collection summaries, and Table~\ref{tab:learning_paired} gives paired differences at both pilot fractions and both SAL budgets. All fitting choices are fixed across settings. At pilot fraction $1/8$ and the main label budgets, the mean total-variation distance $\tfrac12\sum_r|q_r^{\rm pilot}-q_r^{\env}|$ is 0.106 on PPE, 0.279 on SummEval, and 0.160--0.174 on SAL. Fitting changes the proposals as well as the predictions. A pilot improves the final error only when its reduction in residual variation offsets the smaller correction sample. The paired results report this tradeoff without selecting a pilot fraction separately for each dataset.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}\input{tables/v11_learning_main.tex}
+\caption{Paid-pilot prediction and allocation fitting. Mean maximum error ($\times10^3$), with average within-setting Monte Carlo SEs. PPE/SummEval use $T=512$ and SAL 1B uses $T=2L$. Both pilot fractions are retained.}\label{tab:learning_main}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}\input{tables/v11_learning_paired.tex}
+\caption{Paid learning: paired error differences against Envelope, multiplied by $10^3$. Each entry is a mean $\pm1.96$ paired Monte Carlo SE. Negative values favor the learned procedure. E+S denotes Envelope + scores; P-MMV denotes Pilot-MMV. PPE and SummEval use $T=512$.}\label{tab:learning_paired}
+\end{table}
+\FloatBarrier
+

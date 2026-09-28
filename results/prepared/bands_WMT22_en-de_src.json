@@ -1,0 +1,285 @@
+{
+  "case": "WMT22_en-de_src",
+  "rows": [
+    {
+      "case": "WMT22_en-de_src",
+      "n": 512,
+      "method": "hoeffding",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.15881528450397134,
+        "se": 0.00010939520282746987
+      },
+      "average_width": {
+        "mean": 0.1420336665997065,
+        "se": 8.28650687970703e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.24205785931622176,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 512,
+      "method": "hoeffding_serfling",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.15582258415216532,
+        "se": 0.0001296501460015347
+      },
+      "average_width": {
+        "mean": 0.13697863877435248,
+        "se": 8.286506879707032e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.22138727484189705,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 512,
+      "method": "direct",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.15127115964650573,
+        "se": 0.00013329614672194065
+      },
+      "average_width": {
+        "mean": 0.1382737674719496,
+        "se": 8.286506879707028e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.19809367234258765,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 512,
+      "method": "cover",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.15127115964650573,
+        "se": 0.00013329614672194065
+      },
+      "average_width": {
+        "mean": 0.1382737674719496,
+        "se": 8.286506879707028e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.19809367234258765,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 512,
+      "method": "multiscale",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.35328045189927604,
+        "se": 0.0001332961467219407
+      },
+      "average_width": {
+        "mean": 0.3402830597247198,
+        "se": 8.286506879707027e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.6021122568481282,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 512,
+      "method": "cover_intersection",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.15676516960334588,
+        "se": 0.00013386366911887827
+      },
+      "average_width": {
+        "mean": 0.1406429689377985,
+        "se": 8.286506879707032e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.2091348217381208,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 1024,
+      "method": "hoeffding",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.12496137726274816,
+        "se": 9.34057861492709e-05
+      },
+      "average_width": {
+        "mean": 0.10760365372149508,
+        "se": 4.7507562003205974e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.17037380359928053,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 1024,
+      "method": "hoeffding_serfling",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.12381537215492032,
+        "se": 9.35239067441008e-05
+      },
+      "average_width": {
+        "mean": 0.10013359643858015,
+        "se": 4.750756200320599e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.14551954829972283,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 1024,
+      "method": "direct",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.11706313687311456,
+        "se": 9.343869378436163e-05
+      },
+      "average_width": {
+        "mean": 0.1009505819029674,
+        "se": 4.7504628752933166e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.13201661759264083,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 1024,
+      "method": "cover",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.11706313687311456,
+        "se": 9.343869378436163e-05
+      },
+      "average_width": {
+        "mean": 0.1009505819029674,
+        "se": 4.7504628752933166e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.13201661759264083,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 1024,
+      "method": "multiscale",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.262955852521011,
+        "se": 9.351752911439735e-05
+      },
+      "average_width": {
+        "mean": 0.246842412675,
+        "se": 4.7507562003205974e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.42380014300195773,
+      "nominal": 0.95
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "n": 1024,
+      "method": "cover_intersection",
+      "replications": 2000,
+      "max_width": {
+        "mean": 0.12072082060514328,
+        "se": 9.351752911439735e-05
+      },
+      "average_width": {
+        "mean": 0.10260546394959398,
+        "se": 4.750756200320597e-05
+      },
+      "coverage": {
+        "mean": 1.0,
+        "se": 0.0
+      },
+      "raw_max_width": 0.13933007917022222,
+      "nominal": 0.95
+    }
+  ],
+  "geometry": [
+    {
+      "n": 512,
+      "radius": 0.09904683617129383,
+      "method": "direct",
+      "anchors": 0,
+      "alpha": 0.05,
+      "multiscale_radius": 0.3010561284240641,
+      "direct_radius": 0.09904683617129383,
+      "hoeffding_max_radius": 0.11069363742094931,
+      "half_failure_cover": {
+        "radius": 0.1045674108690604,
+        "method": "direct",
+        "anchors": 0,
+        "alpha": 0.025,
+        "multiscale_radius": 0.311533018974419,
+        "direct_radius": 0.1045674108690604,
+        "hoeffding_max_radius": 0.11659869134998267
+      }
+    },
+    {
+      "n": 1024,
+      "radius": 0.06600830879632041,
+      "method": "direct",
+      "anchors": 0,
+      "alpha": 0.05,
+      "multiscale_radius": 0.21190007150097886,
+      "direct_radius": 0.06600830879632041,
+      "hoeffding_max_radius": 0.07275977414986193,
+      "half_failure_cover": {
+        "radius": 0.06966503958511111,
+        "method": "direct",
+        "anchors": 0,
+        "alpha": 0.025,
+        "multiscale_radius": 0.21927429061536605,
+        "direct_radius": 0.06966503958511111,
+        "hoeffding_max_radius": 0.07664121124263118
+      }
+    }
+  ]
+}

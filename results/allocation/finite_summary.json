@@ -1,0 +1,114 @@
+{
+  "protocol": "distinct v8 Table 3 budgets; proportional quota",
+  "cases": 26,
+  "groups": {
+    "PPE": {
+      "envelope": {
+        "mean": 0.04133387942315731,
+        "mean_within_setting_se": 0.0005267264390370045
+      },
+      "geometric_grid": {
+        "mean": 0.04278767675933402,
+        "mean_within_setting_se": 0.0005599631739473963
+      },
+      "harmonic": {
+        "mean": 0.04408706402115159,
+        "mean_within_setting_se": 0.0006028356368364759
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.001453797336176701,
+        "mean_within_setting_se": 0.00042311906902421024
+      }
+    },
+    "SummEval": {
+      "envelope": {
+        "mean": 0.007988174889907801,
+        "mean_within_setting_se": 0.00015533486212545894
+      },
+      "geometric_grid": {
+        "mean": 0.010229477012459475,
+        "mean_within_setting_se": 0.00020823231287159515
+      },
+      "harmonic": {
+        "mean": 0.009389944464546473,
+        "mean_within_setting_se": 0.00018598878856339923
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0022413021225516742,
+        "mean_within_setting_se": 0.0001849411798539239
+      }
+    },
+    "WMT22": {
+      "envelope": {
+        "mean": 0.010841366377313678,
+        "mean_within_setting_se": 0.0001491424202510211
+      },
+      "geometric_grid": {
+        "mean": 0.011766109552522299,
+        "mean_within_setting_se": 0.00017301134599882918
+      },
+      "harmonic": {
+        "mean": 0.011302450429999458,
+        "mean_within_setting_se": 0.00016078022654364356
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0009247431752086204,
+        "mean_within_setting_se": 0.00012749554646544327
+      }
+    },
+    "SAL_256": {
+      "envelope": {
+        "mean": 0.05507120669836853,
+        "mean_within_setting_se": 0.0006849338826581208
+      },
+      "geometric_grid": {
+        "mean": 0.0562936398549126,
+        "mean_within_setting_se": 0.0007353653727838612
+      },
+      "harmonic": {
+        "mean": 0.060024776526086655,
+        "mean_within_setting_se": 0.0008441057611124866
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0012224331565440782,
+        "mean_within_setting_se": 0.000556864540772028
+      }
+    },
+    "SAL_1024": {
+      "envelope": {
+        "mean": 0.028387612920949813,
+        "mean_within_setting_se": 0.0003532493045404929
+      },
+      "geometric_grid": {
+        "mean": 0.029090676679204633,
+        "mean_within_setting_se": 0.00033180537249356015
+      },
+      "harmonic": {
+        "mean": 0.03134272595387331,
+        "mean_within_setting_se": 0.0003961278572011112
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.0007030637582548157,
+        "mean_within_setting_se": 0.00028510995583353095
+      }
+    },
+    "SAL_2048": {
+      "envelope": {
+        "mean": 0.01946372487290842,
+        "mean_within_setting_se": 0.00024588501044266566
+      },
+      "geometric_grid": {
+        "mean": 0.019586828711432327,
+        "mean_within_setting_se": 0.00024442183690434637
+      },
+      "harmonic": {
+        "mean": 0.020850154064340997,
+        "mean_within_setting_se": 0.00023606578260319735
+      },
+      "paired_difference_from_envelope": {
+        "mean": 0.000123103838523905,
+        "mean_within_setting_se": 0.00010372249760602558
+      }
+    }
+  }
+}

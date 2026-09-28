@@ -1,0 +1,1950 @@
+{
+  "split_count": 100,
+  "audits_per_split": 20,
+  "rows": [
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03377016759061584,
+        "mc_se": 0.0009884392705557267
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.004465089849612217,
+        "mc_se": 0.00018685913933381277
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.004255407505003039,
+        "mc_se": 0.00021873401698450906
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.004046159374390831,
+        "mc_se": 0.0001965247811405077
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0040491014765101875,
+        "mc_se": 0.00020172570299273953
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.04563492492552632,
+        "mc_se": 0.0011475161399750477
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03004704402937544,
+        "mc_se": 0.0010861346798982643
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.001845559429841182,
+        "mc_se": 0.000195776106111718
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.002246867251660376,
+        "mc_se": 0.00018246853503083523
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.001973056944678102,
+        "mc_se": 0.00018475958482928122
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.00197248982291833,
+        "mc_se": 0.00018542439568145028
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_2048",
+      "id": 1,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.02570757292946614,
+        "mc_se": 0.0010180128729790987
+      },
+      "full_label_regret": {
+        "mean": 0.0015114415832922967,
+        "mc_se": 0.0001887298998592095
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.04622042067879854,
+        "mc_se": 0.0012289805408737923
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.00501415583178869,
+        "mc_se": 0.000197982284255309
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.003954758098293832,
+        "mc_se": 0.0001734567074755694
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.004009009105116999,
+        "mc_se": 0.00017550133766108995
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.00397780616895316,
+        "mc_se": 0.00018366600679800088
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 4096,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.04001500899660366,
+        "mc_se": 0.0010019478401062732
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03576338622451889,
+        "mc_se": 0.0012809000865055765
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.001972354033773983,
+        "mc_se": 0.0001598513546119083
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0016939508328349781,
+        "mc_se": 0.00014008212868766199
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0016148940440199849,
+        "mc_se": 0.00014025658979528057
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0015798966105382574,
+        "mc_se": 0.00013759245917666522
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "SAL_3B_2048",
+      "id": 2,
+      "domain": "MATH500",
+      "L": 2048,
+      "labels": 16384,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.022447149451880737,
+        "mc_se": 0.0008313721753102287
+      },
+      "full_label_regret": {
+        "mean": 0.0009182447059546861,
+        "mc_se": 0.00012779070455384153
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03390525749613005,
+        "mc_se": 0.000970964863303046
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.006327937322956816,
+        "mc_se": 0.0002867215649992029
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.006084238780268579,
+        "mc_se": 0.00029354182572938913
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.005756489931366976,
+        "mc_se": 0.000253483580734935
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.006015187145807446,
+        "mc_se": 0.0002805248079188986
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.0344570463782998,
+        "mc_se": 0.0009440588951777528
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.030097742874340347,
+        "mc_se": 0.0010395034315341663
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.00404667348679719,
+        "mc_se": 0.0002510180651543683
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.003756811502515287,
+        "mc_se": 0.00026103203048009156
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.003527804454340719,
+        "mc_se": 0.00026381447242408907
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0035301298679679878,
+        "mc_se": 0.0002669340271633919
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Deepseek",
+      "id": 3,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.020622302393703832,
+        "mc_se": 0.0007804810211276814
+      },
+      "full_label_regret": {
+        "mean": 0.002738139536412248,
+        "mc_se": 0.0003187700859751389
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.0328233358956427,
+        "mc_se": 0.0008868281454430822
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.005339735809058404,
+        "mc_se": 0.0002481080243612569
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.005506997828986761,
+        "mc_se": 0.00027033984085456965
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.005247124525870668,
+        "mc_se": 0.0002548008225243473
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0052880122151289476,
+        "mc_se": 0.00025206778653214976
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.035701534652195124,
+        "mc_se": 0.0010069736304984538
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.02805198392680848,
+        "mc_se": 0.0008133036909490238
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.003386457158451496,
+        "mc_se": 0.00027874650516196864
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.002814966460118273,
+        "mc_se": 0.00021504053987535747
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0025877170444308217,
+        "mc_se": 0.0002215395588667402
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.002609792022695938,
+        "mc_se": 0.00023027007808122343
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_DS_ORM-Mistral",
+      "id": 4,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.021998149069791865,
+        "mc_se": 0.000665605391284702
+      },
+      "full_label_regret": {
+        "mean": 0.0013969860148343738,
+        "mc_se": 0.00021003272012490044
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.030133470823549134,
+        "mc_se": 0.0008375818551621998
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.005157708216107731,
+        "mc_se": 0.0002496464789351304
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.00516450731957419,
+        "mc_se": 0.0002776864537315421
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.005130888170780526,
+        "mc_se": 0.00027623301451705756
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.005033883923202868,
+        "mc_se": 0.00026263980373087694
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.047010478524875186,
+        "mc_se": 0.001223919956156411
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.026019297528934705,
+        "mc_se": 0.0007645965852114657
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0034248369369189067,
+        "mc_se": 0.0003470705847014423
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0030678694635015214,
+        "mc_se": 0.0002520485030681294
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.002904685965994656,
+        "mc_se": 0.00026230171182027817
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0029062552788905564,
+        "mc_se": 0.00026280096504778565
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_ORM-Mistral",
+      "id": 5,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.024289051864110553,
+        "mc_se": 0.0010090378616204698
+      },
+      "full_label_regret": {
+        "mean": 0.0021789993648096808,
+        "mc_se": 0.000306458556214388
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.034294377763052906,
+        "mc_se": 0.0009404512124458834
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.005555813073884529,
+        "mc_se": 0.00019326705096262155
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.004548330945458352,
+        "mc_se": 0.00020775150790474902
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.004531836052238197,
+        "mc_se": 0.00019519488953383365
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.004546638067552533,
+        "mc_se": 0.0001935059339384861
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.04823448392278715,
+        "mc_se": 0.0012449597126562772
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.028585091311123047,
+        "mc_se": 0.0009861235076763547
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0013975809426922002,
+        "mc_se": 0.00014717548000075015
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0016978002846759703,
+        "mc_se": 0.00013637256895908655
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0015200982166251895,
+        "mc_se": 0.00014327489931565952
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0015446443127570878,
+        "mc_se": 0.00014373428588604212
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_MATH500_Mistral_PRM-Mistral",
+      "id": 6,
+      "domain": "MATH500",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.02125848582023756,
+        "mc_se": 0.0007636941646240859
+      },
+      "full_label_regret": {
+        "mean": 0.0010247408069341086,
+        "mc_se": 0.00014623631785892042
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.016964063792841263,
+        "mc_se": 0.0005199074999562053
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.003113706079182153,
+        "mc_se": 7.134440965614271e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0022326929505936985,
+        "mc_se": 6.986880414369516e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0023747520874440424,
+        "mc_se": 7.80907705592264e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0023114393642112256,
+        "mc_se": 7.951350169090332e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.023248398746662666,
+        "mc_se": 0.0007208807928242586
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.007950420775168795,
+        "mc_se": 0.0002950308937414762
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.001351815903026328,
+        "mc_se": 6.63398128942615e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0006558039334579894,
+        "mc_se": 3.514266188543304e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0006293374893300091,
+        "mc_se": 3.497031110961135e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0006396852022663965,
+        "mc_se": 3.636323015940995e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Deepseek",
+      "id": 7,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.009704388117985062,
+        "mc_se": 0.00043078229073101657
+      },
+      "full_label_regret": {
+        "mean": 0.00019007916313081407,
+        "mc_se": 2.5125096994252024e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03218288861040453,
+        "mc_se": 0.0008829688876941267
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0035317281352486357,
+        "mc_se": 0.00010642350439423828
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0025459989044433824,
+        "mc_se": 7.482122498919769e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0026867781439502635,
+        "mc_se": 7.568815901790968e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0026659773382067603,
+        "mc_se": 8.103271305115551e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.02301171173551818,
+        "mc_se": 0.0007121907331713976
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.016215855058967752,
+        "mc_se": 0.0007640022511383253
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0015630165525436018,
+        "mc_se": 5.2400315090210643e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0010291594262666346,
+        "mc_se": 5.31458760097269e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0010099820578458275,
+        "mc_se": 5.137268199243787e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.0010177324078493083,
+        "mc_se": 5.046263891902722e-05
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_DS_ORM-Mistral",
+      "id": 8,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.010809398737899472,
+        "mc_se": 0.0004103154418972235
+      },
+      "full_label_regret": {
+        "mean": 0.00038506103123791657,
+        "mc_se": 4.855406902262383e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.03388270836983868,
+        "mc_se": 0.0007903275751760573
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0035834102622045463,
+        "mc_se": 0.0001269082179645549
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0029374786260035696,
+        "mc_se": 0.0001341388913932097
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0030688494083013383,
+        "mc_se": 0.00014037246413159328
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.003030196691933065,
+        "mc_se": 0.00013614893273974224
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 2048,
+      "n_over_L": 2.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.03728030537330562,
+        "mc_se": 0.0008710999009127654
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "uniform",
+      "regret": {
+        "mean": 0.0214935060037255,
+        "mc_se": 0.0007845377493144526
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "target_mixture",
+      "regret": {
+        "mean": 0.0019167266588754378,
+        "mc_se": 0.00012763900119517292
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "generic_minimax",
+      "regret": {
+        "mean": 0.0010932437215249013,
+        "mc_se": 7.731281437621678e-05
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "gaussian_width",
+      "regret": {
+        "mean": 0.0010789198552403863,
+        "mc_se": 8.490583916373514e-05
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "envelope",
+      "regret": {
+        "mean": 0.001088900496128154,
+        "mc_se": 8.948259266965043e-05
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    },
+    {
+      "case": "RLH_GSM8K_Mistral_ORM-Mistral",
+      "id": 9,
+      "domain": "GSM8K",
+      "L": 1024,
+      "labels": 8192,
+      "n_over_L": 8.0,
+      "price": 0.1,
+      "method": "whole_pool",
+      "regret": {
+        "mean": 0.015494353878293505,
+        "mc_se": 0.0005057037555594188
+      },
+      "full_label_regret": {
+        "mean": 0.0004934924551348352,
+        "mc_se": 6.382413606874837e-05
+      }
+    }
+  ]
+}

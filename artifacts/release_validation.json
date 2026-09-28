@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "core_python_modules": 37,
+  "quickcheck": true,
+  "theory_cli": true,
+  "representative_real_replay": {
+    "settings": 4,
+    "replications_per_setting": 1000,
+    "independent_query_methods": 8,
+    "fixed_quota_methods": 3,
+    "max_absolute_error_vector_difference": 0.0
+  },
+  "fresh_small_source_pipeline": {
+    "official_files": 6,
+    "settings": 19,
+    "responsible_validation": "independent release verification"
+  },
+  "cache_upgrade": {
+    "from_settings": 19,
+    "to_settings": 20,
+    "inconsistency_rejected": true
+  },
+  "checker_smoke": {
+    "python": "3.12.14",
+    "cases": 4,
+    "full_corpus_rerun": false
+  },
+  "figures": {
+    "main": 3,
+    "optional_independent_query_panel": 1,
+    "pixel_comparison": "pass"
+  },
+  "scope": "No upstream full text or candidate-level arrays are included in the review code distribution."
+}

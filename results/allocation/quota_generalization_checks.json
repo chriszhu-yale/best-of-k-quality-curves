@@ -1,0 +1,4685 @@
+{
+  "checks": [
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 3.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 3.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 4.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 4.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 3,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.75
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.75
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 1.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 2,
+      "n": 4,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 1.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 3.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 3.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 4.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 4.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 3,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 0.75
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 0.75
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 1.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 4,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 1.0
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.42857142857142855
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.21428571428571427
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.42857142857142855
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.21428571428571427
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0625,
+      "bound": 0.5714285714285714
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0625,
+      "bound": 0.2857142857142857
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.5714285714285714
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 9,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.2857142857142857
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.375
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.1875
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.375
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.1875
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.5
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.25
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.5
+    },
+    {
+      "L": 2,
+      "M": 5,
+      "n": 10,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.25
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 3.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 3.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 4.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 4.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 3,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.5,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 0.75
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 1.5
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 0.75
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 1.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.5,
+      "bound": 2.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 4,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 1.0
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 5.1015202530354045e-05,
+      "bound": 0.015228426395939087
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 5.1015202530354045e-05,
+      "bound": 0.007614213197969543
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 5.1015202530354045e-05,
+      "bound": 0.015228426395939087
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 5.1015202530354045e-05,
+      "bound": 0.007614213197969543
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.00010203040506070809,
+      "bound": 0.02030456852791878
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.00010203040506070809,
+      "bound": 0.01015228426395939
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 5.1015202530354045e-05,
+      "bound": 0.02030456852791878
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 199,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 5.1015202530354045e-05,
+      "bound": 0.01015228426395939
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.015151515151515152
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.007575757575757576
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.015151515151515152
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.007575757575757576
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.020202020202020204
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.010101010101010102
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.020202020202020204
+    },
+    {
+      "L": 2,
+      "M": 100,
+      "n": 200,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.010101010101010102
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 3.333333333333333
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 1.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 3.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 1.8333333333333333
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 4.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 6.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 4,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 3.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 0.8333333333333333
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.8333333333333333
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 0.9166666666666666
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 1.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 3.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 5,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 1.5
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 1.111111111111111
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.5555555555555555
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 1.222222222222222
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.611111111111111
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 1.3333333333333333
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.6666666666666666
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 2,
+      "n": 6,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 1.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 3.333333333333333
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 1.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 3.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 1.8333333333333333
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 4.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 6.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 4,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 3.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.111111111111111
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 0.5555555555555555
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.222222222222222
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 0.611111111111111
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.3333333333333333
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 0.6666666666666666
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 6,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 1.0
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.020833333333333332,
+      "bound": 0.303030303030303
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.020833333333333332,
+      "bound": 0.1515151515151515
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.020833333333333332,
+      "bound": 0.3333333333333333
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.020833333333333332,
+      "bound": 0.16666666666666666
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.020833333333333332,
+      "bound": 0.36363636363636365
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.020833333333333332,
+      "bound": 0.18181818181818182
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.020833333333333332,
+      "bound": 0.5454545454545454
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 14,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.020833333333333332,
+      "bound": 0.2727272727272727
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.27777777777777773
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.13888888888888887
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.3055555555555555
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.15277777777777776
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.3333333333333333
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.16666666666666666
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.5
+    },
+    {
+      "L": 3,
+      "M": 5,
+      "n": 15,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.25
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 3.333333333333333
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 1.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 3.6666666666666665
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 1.8333333333333333
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 4.0
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 6.0
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 4,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 3.0
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.111111111111111
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 0.5555555555555555
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.222222222222222
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 0.611111111111111
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 1.3333333333333333
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 0.6666666666666666
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.3333333333333333,
+      "bound": 2.0
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 6,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.3333333333333333,
+      "bound": 1.0
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.01126126126126126
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.00563063063063063
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.012387387387387387
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.006193693693693694
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.013513513513513514
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.006756756756756757
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.02027027027027027
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 299,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 3.401013502023603e-05,
+      "bound": 0.010135135135135136
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.01122334455667789
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.005611672278338945
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.012345679012345678
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.006172839506172839
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.013468013468013467
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.006734006734006734
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.020202020202020204
+    },
+    {
+      "L": 3,
+      "M": 100,
+      "n": 300,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.010101010101010102
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.2692307692307692,
+      "bound": 4.642857142857142
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.2692307692307692,
+      "bound": 2.321428571428571
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.2692307692307692,
+      "bound": 6.503124653124653
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.2692307692307692,
+      "bound": 3.2515623265623264
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.2692307692307692,
+      "bound": 8.0
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.2692307692307692,
+      "bound": 4.0
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.2692307692307692,
+      "bound": 10.0
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 15,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.2692307692307692,
+      "bound": 5.0
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.07142857142857142,
+      "bound": 0.3571428571428571
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.17857142857142855
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.07142857142857142,
+      "bound": 0.5002403579326656
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.2501201789663328
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.07142857142857142,
+      "bound": 0.6153846153846154
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.3076923076923077
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.07142857142857142,
+      "bound": 0.7692307692307693
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 27,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.38461538461538464
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.33163265306122447
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.16581632653061223
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.46450890379461807
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.23225445189730903
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.5714285714285714
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.2857142857142857
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.7142857142857143
+    },
+    {
+      "L": 14,
+      "M": 2,
+      "n": 28,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.35714285714285715
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 4.642857142857142
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 2.321428571428571
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 6.503124653124653
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 3.2515623265623264
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 8.0
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 4.0
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 10.0
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 15,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 5.0
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.07142857142857142,
+      "bound": 0.33163265306122447
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.16581632653061223
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.07692307692307691,
+      "bound": 0.46450890379461807
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.23225445189730903
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.07142857142857142,
+      "bound": 0.5714285714285714
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.2857142857142857
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.07692307692307691,
+      "bound": 0.7142857142857143
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 28,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.07142857142857142,
+      "bound": 0.35714285714285715
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.004464285714285714,
+      "bound": 0.0844155844155844
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.004464285714285714,
+      "bound": 0.0422077922077922
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.004464285714285714,
+      "bound": 0.11823863005681187
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.004464285714285714,
+      "bound": 0.059119315028405936
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.004464285714285714,
+      "bound": 0.14545454545454545
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.004464285714285714,
+      "bound": 0.07272727272727272
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.004464285714285714,
+      "bound": 0.18181818181818182
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 69,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.004464285714285714,
+      "bound": 0.09090909090909091
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.08290816326530612
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.04145408163265306
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.11612722594865452
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.05806361297432726
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.14285714285714285
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.07142857142857142
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.17857142857142858
+    },
+    {
+      "L": 14,
+      "M": 5,
+      "n": 70,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.08928571428571429
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 4.642857142857142
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 2.321428571428571
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 6.503124653124653
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 3.2515623265623264
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 8.0
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 4.0
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 10.0
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 15,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 5.0
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.12362637362637363,
+      "bound": 0.33163265306122447
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.13428571428571429,
+      "bound": 0.16581632653061223
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.11625,
+      "bound": 0.46450890379461807
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.192,
+      "bound": 0.23225445189730903
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.13428571428571429,
+      "bound": 0.5714285714285714
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.2425,
+      "bound": 0.2857142857142857
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.09890109890109891,
+      "bound": 0.7142857142857143
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 28,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.13428571428571429,
+      "bound": 0.35714285714285715
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.00335224342444559
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.001676121712222795
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.004695396861461843
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.0023476984307309215
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.005776173285198556
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.002888086642599278
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.007220216606498195
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1399,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 7.287886075764863e-06,
+      "bound": 0.0036101083032490976
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.003349824778396207
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0016749123891981034
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0046920091292385665
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0023460045646192832
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.005772005772005772
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.002886002886002886
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.007215007215007215
+    },
+    {
+      "L": 14,
+      "M": 100,
+      "n": 1400,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0036075036075036075
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.26666666666666666,
+      "bound": 4.748901098901099
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.26666666666666666,
+      "bound": 2.3744505494505495
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.26666666666666666,
+      "bound": 6.761457986457986
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.26666666666666666,
+      "bound": 3.380728993228993
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 10.0
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 5.0
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.26666666666666666,
+      "bound": 10.0
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 17,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.26666666666666666,
+      "bound": 5.0
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0625,
+      "bound": 0.31659340659340657
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0625,
+      "bound": 0.15829670329670328
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0625,
+      "bound": 0.4507638657638657
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0625,
+      "bound": 0.22538193288193284
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.06666666666666668,
+      "bound": 0.6666666666666666
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.06666666666666668,
+      "bound": 0.3333333333333333
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0625,
+      "bound": 0.6666666666666666
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 31,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0625,
+      "bound": 0.3333333333333333
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.2968063186813187
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.14840315934065934
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.4225911241536241
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.21129556207681205
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.625
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.3125
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.625
+    },
+    {
+      "L": 16,
+      "M": 2,
+      "n": 32,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.3125
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 4.748901098901099
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 2.3744505494505495
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 6.761457986457986
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 3.380728993228993
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 10.0
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 5.0
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 10.0
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 17,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 5.0
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0625,
+      "bound": 0.2968063186813187
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.06547619047619048,
+      "bound": 0.14840315934065934
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.06666666666666668,
+      "bound": 0.4225911241536241
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0625,
+      "bound": 0.21129556207681205
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.06666666666666668,
+      "bound": 0.625
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.06666666666666668,
+      "bound": 0.3125
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.06666666666666668,
+      "bound": 0.625
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 32,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0625,
+      "bound": 0.3125
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.00390625,
+      "bound": 0.07537938252223966
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.03768969126111983
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.00390625,
+      "bound": 0.10732472994377755
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.053662364971888775
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0041666666666666675,
+      "bound": 0.15873015873015872
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0041666666666666675,
+      "bound": 0.07936507936507936
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.00390625,
+      "bound": 0.15873015873015872
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 79,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.07936507936507936
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.07420157967032967
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.037100789835164835
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.10564778103840602
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.05282389051920301
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.15625
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.078125
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.15625
+    },
+    {
+      "L": 16,
+      "M": 5,
+      "n": 80,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.078125
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 4.748901098901099
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 2.3744505494505495
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 6.761457986457986
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 3.380728993228993
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 10.0
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 5.0
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 10.0
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 17,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 5.0
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.09821428571428571,
+      "bound": 0.2968063186813187
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.11625,
+      "bound": 0.14840315934065934
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.10222222222222223,
+      "bound": 0.4225911241536241
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.15833333333333333,
+      "bound": 0.21129556207681205
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.15833333333333333,
+      "bound": 0.625
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.2425,
+      "bound": 0.3125
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.09821428571428571,
+      "bound": 0.625
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 32,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.13428571428571429,
+      "bound": 0.3125
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 6.376900316294256e-06,
+      "bound": 0.0029999375229950087
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 6.376900316294256e-06,
+      "bound": 0.0014999687614975043
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 6.376900316294256e-06,
+      "bound": 0.004271293737497148
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 6.376900316294256e-06,
+      "bound": 0.002135646868748574
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 6.802027004047207e-06,
+      "bound": 0.006317119393556538
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 6.802027004047207e-06,
+      "bound": 0.003158559696778269
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 6.376900316294256e-06,
+      "bound": 0.006317119393556538
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1599,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 6.376900316294256e-06,
+      "bound": 0.003158559696778269
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.002998043623043623
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0014990218115218115
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.004268597213672971
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0021342986068364853
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.006313131313131313
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0031565656565656565
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.006313131313131313
+    },
+    {
+      "L": 16,
+      "M": 100,
+      "n": 1600,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0031565656565656565
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.25806451612903225,
+      "bound": 5.261635944700461
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.25806451612903225,
+      "bound": 2.6308179723502305
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.25806451612903225,
+      "bound": 8.116990390873042
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.25806451612903225,
+      "bound": 4.058495195436521
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 12.0
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 6.0
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.25806451612903225,
+      "bound": 12.0
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 33,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.25806451612903225,
+      "bound": 6.0
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.169730191764531
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.0848650958822655
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.261838399705582
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.130919199852791
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.032258064516129024,
+      "bound": 0.3870967741935484
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.032258064516129024,
+      "bound": 0.1935483870967742
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.3870967741935484
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 63,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.1935483870967742
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.1644261232718894
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0822130616359447
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.25365594971478256
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.12682797485739128
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.375
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.1875
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.375
+    },
+    {
+      "L": 32,
+      "M": 2,
+      "n": 64,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.1875
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 5.261635944700461
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 2.6308179723502305
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 8.116990390873042
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 4.058495195436521
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 12.0
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 6.0
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 12.0
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 33,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 6.0
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.03125,
+      "bound": 0.1644261232718894
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.0822130616359447
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.03427419354838709,
+      "bound": 0.25365594971478256
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.12682797485739128
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.032258064516129024,
+      "bound": 0.375
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.032258064516129024,
+      "bound": 0.1875
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.03427419354838709,
+      "bound": 0.375
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 64,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.03125,
+      "bound": 0.1875
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.001953125,
+      "bound": 0.041430204288980005
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.001953125,
+      "bound": 0.020715102144490002
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.001953125,
+      "bound": 0.06391331016435466
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.001953125,
+      "bound": 0.03195665508217733
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.002016129032258064,
+      "bound": 0.09448818897637795
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.002016129032258064,
+      "bound": 0.047244094488188976
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.001953125,
+      "bound": 0.09448818897637795
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 159,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.001953125,
+      "bound": 0.047244094488188976
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.04110653081797235
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.020553265408986176
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.06341398742869564
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.03170699371434782
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.09375
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.046875
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.09375
+    },
+    {
+      "L": 32,
+      "M": 5,
+      "n": 160,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.046875
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 5.261635944700461
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 2.6308179723502305
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 8.116990390873042
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 4.058495195436521
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 12.0
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 6.0
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 12.0
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 33,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 6.0
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.06395995550611791,
+      "bound": 0.1644261232718894
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.06769230769230769,
+      "bound": 0.0822130616359447
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.062142857142857146,
+      "bound": 0.25365594971478256
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.10222222222222223,
+      "bound": 0.12682797485739128
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.091,
+      "bound": 0.375
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.13428571428571429,
+      "bound": 0.1875
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.051008064516129034,
+      "bound": 0.375
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 64,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.07416666666666667,
+      "bound": 0.1875
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 3.188450158147128e-06,
+      "bound": 0.0016613943620778216
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 3.188450158147128e-06,
+      "bound": 0.0008306971810389108
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 3.188450158147128e-06,
+      "bound": 0.002562990334977279
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 3.188450158147128e-06,
+      "bound": 0.0012814951674886394
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 3.2913033890550987e-06,
+      "bound": 0.003789074834227976
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 3.2913033890550987e-06,
+      "bound": 0.001894537417113988
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 3.188450158147128e-06,
+      "bound": 0.003789074834227976
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3199,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 3.188450158147128e-06,
+      "bound": 0.001894537417113988
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.001660869932039287
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0008304349660196435
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.002562181310250329
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0012810906551251645
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.003787878787878788
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.001893939393939394
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.003787878787878788
+    },
+    {
+      "L": 32,
+      "M": 100,
+      "n": 3200,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.001893939393939394
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.25098039215686274,
+      "bound": 6.790234379776301
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.25098039215686274,
+      "bound": 3.3951171898881505
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.25098039215686274,
+      "bound": 12.248689925634556
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.25098039215686274,
+      "bound": 6.124344962817278
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 18.0
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 9.0
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.25098039215686274,
+      "bound": 18.0
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 257,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.25098039215686274,
+      "bound": 9.0
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.00390625,
+      "bound": 0.026628370116769808
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.013314185058384904
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.00390625,
+      "bound": 0.04803407813974336
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.02401703906987168
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.00392156862745099,
+      "bound": 0.07058823529411765
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.00392156862745099,
+      "bound": 0.03529411764705882
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.00390625,
+      "bound": 0.07058823529411765
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 511,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.03529411764705882
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.026524353046001176
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.013262176523000588
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.047846445022009985
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.023923222511004993
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0703125
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.03515625
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0703125
+    },
+    {
+      "L": 256,
+      "M": 2,
+      "n": 512,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.03515625
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 6.790234379776301
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 3.3951171898881505
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 12.248689925634556
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 6.124344962817278
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 18.0
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 9.0
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.4,
+      "bound": 18.0
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 257,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.4,
+      "bound": 9.0
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0039522058823529506,
+      "bound": 0.026524353046001176
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.004351661935466214,
+      "bound": 0.013262176523000588
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.004442401960784321,
+      "bound": 0.047846445022009985
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.023923222511004993
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.00392156862745099,
+      "bound": 0.0703125
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.00392156862745099,
+      "bound": 0.03515625
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.004564950980392164,
+      "bound": 0.0703125
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 512,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.00390625,
+      "bound": 0.03515625
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.000244140625,
+      "bound": 0.0066375702637109495
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.000244140625,
+      "bound": 0.0033187851318554748
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.000244140625,
+      "bound": 0.011973303935126644
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.000244140625,
+      "bound": 0.005986651967563322
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.00024509803921568687,
+      "bound": 0.017595307917888565
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.00024509803921568687,
+      "bound": 0.008797653958944282
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.000244140625,
+      "bound": 0.017595307917888565
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1279,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.000244140625,
+      "bound": 0.008797653958944282
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.006631088261500294
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.003315544130750147
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.011961611255502496
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.005980805627751248
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.017578125
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0087890625
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.017578125
+    },
+    {
+      "L": 256,
+      "M": 5,
+      "n": 1280,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0087890625
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 6.790234379776301
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 3.3951171898881505
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 12.248689925634556
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 6.124344962817278
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 1.0,
+      "bound": 18.0
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 1.0,
+      "bound": 9.0
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.495,
+      "bound": 18.0
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 257,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.495,
+      "bound": 9.0
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.010386947255164267,
+      "bound": 0.026524353046001176
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.011109550851906853,
+      "bound": 0.013262176523000588
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.008937876331635007,
+      "bound": 0.047846445022009985
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.013488372093023256,
+      "bound": 0.023923222511004993
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.012467041472891805,
+      "bound": 0.0703125
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.02482758620689655,
+      "bound": 0.03515625
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.009682189810327747,
+      "bound": 0.0703125
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 512,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.010164705882352942,
+      "bound": 0.03515625
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 3.98556269768391e-07,
+      "bound": 0.00026793332990475877
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 3.98556269768391e-07,
+      "bound": 0.00013396666495237938
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 3.98556269768391e-07,
+      "bound": 0.0004833164947178533
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 3.98556269768391e-07,
+      "bound": 0.00024165824735892665
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 4.0011923553218957e-07,
+      "bound": 0.0007102552973207592
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 4.0011923553218957e-07,
+      "bound": 0.0003551276486603796
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 3.98556269768391e-07,
+      "bound": 0.0007102552973207592
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25599,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 3.98556269768391e-07,
+      "bound": 0.0003551276486603796
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "envelope",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0002679227580404159
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "envelope",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.00013396137902020795
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "harmonic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0004832974244647473
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "harmonic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.00024164871223237365
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "dyadic",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0007102272727272727
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "dyadic",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0003551136363636364
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "grid",
+      "rule": "P",
+      "kappa": 0.0,
+      "bound": 0.0007102272727272727
+    },
+    {
+      "L": 256,
+      "M": 100,
+      "n": 25600,
+      "method": "grid",
+      "rule": "A",
+      "kappa": 0.0,
+      "bound": 0.0003551136363636364
+    }
+  ],
+  "cases": 520
+}

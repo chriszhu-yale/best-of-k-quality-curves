@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "seed_namespace": "expansion_v1",
+  "source_design": "configs/large_pool_design.json",
+  "primary_settings": 9,
+  "new_settings": 8,
+  "point_reps": 1000,
+  "point_budgets": [
+    2,
+    4,
+    8
+  ],
+  "heldout_budget_multipliers": [
+    2,
+    8
+  ],
+  "point_methods": [
+    "uniform",
+    "target_mixture",
+    "generic_minimax",
+    "gaussian_width",
+    "envelope",
+    "harmonic",
+    "dyadic",
+    "power_half",
+    "power_three_halves"
+  ],
+  "heldout_methods": [
+    "uniform",
+    "target_mixture",
+    "generic_minimax",
+    "gaussian_width",
+    "envelope"
+  ],
+  "splits": 100,
+  "audits_per_split": 20,
+  "prices": [
+    0.0,
+    0.025,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "primary_price": 0.1,
+  "intervals": "Conditional Monte Carlo SEs; overlapping splits are not independent new questions",
+  "cost": "rho * (k-1)/(L-1), in quality units; candidate-count proxy, not measured tokens or dollars",
+  "decision": "Smallest maximizer of estimated quality minus prespecified cost, tolerance 1e-12",
+  "changed_pipeline": "Six prespecified matched edges, both directions, same L and price",
+  "calibration_size": "All three GSM8K configurations: 250 versus 659 calibration questions; identical 660 test questions",
+  "secondary_rule": "Mistral/MATH500 PRM last-step aggregation, not an additional checkpoint",
+  "source_design_sha256": "e59ba509a8ab73f57166c82caa11b4beb489a254db1b77c9cefdcb84b5b087d1"
+}

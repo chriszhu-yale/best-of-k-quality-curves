@@ -1,0 +1,317 @@
+{
+  "protocol": "iid v8 Table 3; same original seeds and complete setting set",
+  "reps": 1000,
+  "methods": [
+    "uniform",
+    "target_mixture",
+    "geometric_grid",
+    "harmonic",
+    "dyadic",
+    "generic_minimax",
+    "gaussian_width",
+    "envelope"
+  ],
+  "groups": {
+    "PPE": {
+      "uniform": {
+        "mean": 0.10734832456082462,
+        "mean_within_setting_se": 0.002225762491611685,
+        "paired_mean": 0.06211257623839277,
+        "mean_within_setting_paired_se": 0.0022776960826447895
+      },
+      "target_mixture": {
+        "mean": 0.07014569063437132,
+        "mean_within_setting_se": 0.0012045614797830564,
+        "paired_mean": 0.024909942311939475,
+        "mean_within_setting_paired_se": 0.0013034240865495224
+      },
+      "geometric_grid": {
+        "mean": 0.047067535484742996,
+        "mean_within_setting_se": 0.0006309891362511277,
+        "paired_mean": 0.0018317871623111494,
+        "mean_within_setting_paired_se": 0.0006068439227576891
+      },
+      "harmonic": {
+        "mean": 0.04816032899774081,
+        "mean_within_setting_se": 0.0006947298760522539,
+        "paired_mean": 0.002924580675308956,
+        "mean_within_setting_paired_se": 0.0006972017683442067
+      },
+      "dyadic": {
+        "mean": 0.05465622571403951,
+        "mean_within_setting_se": 0.0008475027894277315,
+        "paired_mean": 0.009420477391607665,
+        "mean_within_setting_paired_se": 0.0008774353180814268
+      },
+      "generic_minimax": {
+        "mean": 0.04658051616831019,
+        "mean_within_setting_se": 0.0005925830283569038,
+        "paired_mean": 0.001344767845878353,
+        "mean_within_setting_paired_se": 0.0005699336051975397
+      },
+      "gaussian_width": {
+        "mean": 0.04531137596947797,
+        "mean_within_setting_se": 0.0005874855851022489,
+        "paired_mean": 7.562764704611605e-05,
+        "mean_within_setting_paired_se": 0.0003011432369526807
+      },
+      "envelope": {
+        "mean": 0.045235748322431844,
+        "mean_within_setting_se": 0.0005876424178504577,
+        "paired_mean": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      }
+    },
+    "SummEval": {
+      "uniform": {
+        "mean": 0.06181175343616165,
+        "mean_within_setting_se": 0.001309171083215768,
+        "paired_mean": 0.03614691050386648,
+        "mean_within_setting_paired_se": 0.0013235986940625466
+      },
+      "target_mixture": {
+        "mean": 0.033475384652210366,
+        "mean_within_setting_se": 0.0005755835832015801,
+        "paired_mean": 0.007810541719915201,
+        "mean_within_setting_paired_se": 0.0005895522877756424
+      },
+      "geometric_grid": {
+        "mean": 0.026326162527309748,
+        "mean_within_setting_se": 0.00039677901183618653,
+        "paired_mean": 0.0006613195950145883,
+        "mean_within_setting_paired_se": 0.00027622281560888524
+      },
+      "harmonic": {
+        "mean": 0.02842196694256018,
+        "mean_within_setting_se": 0.00047145978438312445,
+        "paired_mean": 0.0027571240102650142,
+        "mean_within_setting_paired_se": 0.0004008458837181045
+      },
+      "dyadic": {
+        "mean": 0.03566384835353269,
+        "mean_within_setting_se": 0.0006057406198078979,
+        "paired_mean": 0.009999005421237522,
+        "mean_within_setting_paired_se": 0.0005713167404376514
+      },
+      "generic_minimax": {
+        "mean": 0.026525303035712648,
+        "mean_within_setting_se": 0.0003476087857406745,
+        "paired_mean": 0.0008604601034174907,
+        "mean_within_setting_paired_se": 0.0002839522073192542
+      },
+      "gaussian_width": {
+        "mean": 0.025788093507876565,
+        "mean_within_setting_se": 0.0003664426113930691,
+        "paired_mean": 0.00012325057558140428,
+        "mean_within_setting_paired_se": 0.0001133813628785807
+      },
+      "envelope": {
+        "mean": 0.025664842932295165,
+        "mean_within_setting_se": 0.00036101636083516256,
+        "paired_mean": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      }
+    },
+    "WMT22": {
+      "uniform": {
+        "mean": 0.0635197016971591,
+        "mean_within_setting_se": 0.001317683069551217,
+        "paired_mean": 0.0366033504617144,
+        "mean_within_setting_paired_se": 0.0013267851669367483
+      },
+      "target_mixture": {
+        "mean": 0.03777568875821008,
+        "mean_within_setting_se": 0.000666548026864257,
+        "paired_mean": 0.010859337522765366,
+        "mean_within_setting_paired_se": 0.0006487325965694676
+      },
+      "geometric_grid": {
+        "mean": 0.027861711832635583,
+        "mean_within_setting_se": 0.0004153179972427384,
+        "paired_mean": 0.00094536059719087,
+        "mean_within_setting_paired_se": 0.0002475087312807296
+      },
+      "harmonic": {
+        "mean": 0.02955213265465221,
+        "mean_within_setting_se": 0.0004997327661080429,
+        "paired_mean": 0.002635781419207497,
+        "mean_within_setting_paired_se": 0.00040131519722623455
+      },
+      "dyadic": {
+        "mean": 0.03283499368415596,
+        "mean_within_setting_se": 0.000594966193991675,
+        "paired_mean": 0.005918642448711254,
+        "mean_within_setting_paired_se": 0.0005347440127912765
+      },
+      "generic_minimax": {
+        "mean": 0.027938091857592467,
+        "mean_within_setting_se": 0.0003743030748144144,
+        "paired_mean": 0.001021740622147755,
+        "mean_within_setting_paired_se": 0.00029225526797698343
+      },
+      "gaussian_width": {
+        "mean": 0.026946480677018606,
+        "mean_within_setting_se": 0.00038477208804566534,
+        "paired_mean": 3.012944157389799e-05,
+        "mean_within_setting_paired_se": 0.00010711022062725553
+      },
+      "envelope": {
+        "mean": 0.02691635123544471,
+        "mean_within_setting_se": 0.00037981218528687383,
+        "paired_mean": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      }
+    },
+    "SAL_256": {
+      "uniform": {
+        "mean": 0.3014136809188494,
+        "mean_within_setting_se": 0.0066022951630155076,
+        "paired_mean": 0.2461249093165534,
+        "mean_within_setting_paired_se": 0.006643913512481541
+      },
+      "target_mixture": {
+        "mean": 0.1747478858391657,
+        "mean_within_setting_se": 0.0036223298492785404,
+        "paired_mean": 0.11945911423686965,
+        "mean_within_setting_paired_se": 0.003673064529935692
+      },
+      "geometric_grid": {
+        "mean": 0.057808020405234126,
+        "mean_within_setting_se": 0.0007129876275358575,
+        "paired_mean": 0.0025192488029380923,
+        "mean_within_setting_paired_se": 0.0006700622968801396
+      },
+      "harmonic": {
+        "mean": 0.05998081322511074,
+        "mean_within_setting_se": 0.0008295238957407191,
+        "paired_mean": 0.004692041622814714,
+        "mean_within_setting_paired_se": 0.0007791904971724297
+      },
+      "dyadic": {
+        "mean": 0.06837882411611149,
+        "mean_within_setting_se": 0.0009804019455000614,
+        "paired_mean": 0.013090052513815459,
+        "mean_within_setting_paired_se": 0.0009629981922782626
+      },
+      "generic_minimax": {
+        "mean": 0.05688642139205158,
+        "mean_within_setting_se": 0.0006514842418541349,
+        "paired_mean": 0.001597649789755556,
+        "mean_within_setting_paired_se": 0.0006396018860730029
+      },
+      "gaussian_width": {
+        "mean": 0.05456921876320299,
+        "mean_within_setting_se": 0.0006271102347078203,
+        "paired_mean": -0.0007195528390930452,
+        "mean_within_setting_paired_se": 0.0005104774029837571
+      },
+      "envelope": {
+        "mean": 0.05528877160229603,
+        "mean_within_setting_se": 0.0006290812242326248,
+        "paired_mean": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      }
+    },
+    "SAL_1024": {
+      "uniform": {
+        "mean": 0.2869994974599854,
+        "mean_within_setting_se": 0.00628828211396962,
+        "paired_mean": 0.25560846341899573,
+        "mean_within_setting_paired_se": 0.006307424478789105
+      },
+      "target_mixture": {
+        "mean": 0.18362884025316747,
+        "mean_within_setting_se": 0.0037721893940047663,
+        "paired_mean": 0.15223780621217783,
+        "mean_within_setting_paired_se": 0.0038045568016895092
+      },
+      "geometric_grid": {
+        "mean": 0.03310489248414535,
+        "mean_within_setting_se": 0.0003899421494724779,
+        "paired_mean": 0.0017138584431557206,
+        "mean_within_setting_paired_se": 0.00037877260307156744
+      },
+      "harmonic": {
+        "mean": 0.03450280180071234,
+        "mean_within_setting_se": 0.0004634385006185986,
+        "paired_mean": 0.003111767759722711,
+        "mean_within_setting_paired_se": 0.0004401085644403329
+      },
+      "dyadic": {
+        "mean": 0.03947129997360229,
+        "mean_within_setting_se": 0.000561460711197677,
+        "paired_mean": 0.008080265932612669,
+        "mean_within_setting_paired_se": 0.00055846150739362
+      },
+      "generic_minimax": {
+        "mean": 0.03197861128400783,
+        "mean_within_setting_se": 0.00035523761758417954,
+        "paired_mean": 0.0005875772430181985,
+        "mean_within_setting_paired_se": 0.00036110273606882094
+      },
+      "gaussian_width": {
+        "mean": 0.031799051184859026,
+        "mean_within_setting_se": 0.00034311654819467875,
+        "paired_mean": 0.00040801714386939496,
+        "mean_within_setting_paired_se": 0.0003019040164349785
+      },
+      "envelope": {
+        "mean": 0.03139103404098963,
+        "mean_within_setting_se": 0.00035052284108729706,
+        "paired_mean": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      }
+    },
+    "SAL_2048": {
+      "uniform": {
+        "mean": 0.2939884465312935,
+        "mean_within_setting_se": 0.006752938691833755,
+        "paired_mean": 0.2706306789926432,
+        "mean_within_setting_paired_se": 0.006759890130078523
+      },
+      "target_mixture": {
+        "mean": 0.18345163675855067,
+        "mean_within_setting_se": 0.003652295744032698,
+        "paired_mean": 0.16009386921990035,
+        "mean_within_setting_paired_se": 0.0036698400403780695
+      },
+      "geometric_grid": {
+        "mean": 0.024835135628047438,
+        "mean_within_setting_se": 0.00029206067141212004,
+        "paired_mean": 0.0014773680893970824,
+        "mean_within_setting_paired_se": 0.000289009136280555
+      },
+      "harmonic": {
+        "mean": 0.02587423410570561,
+        "mean_within_setting_se": 0.0003350818735143817,
+        "paired_mean": 0.002516466567055258,
+        "mean_within_setting_paired_se": 0.00034373999857422485
+      },
+      "dyadic": {
+        "mean": 0.028703108190795433,
+        "mean_within_setting_se": 0.0004034214605987771,
+        "paired_mean": 0.00534534065214508,
+        "mean_within_setting_paired_se": 0.0004200247819479664
+      },
+      "generic_minimax": {
+        "mean": 0.023304508075364466,
+        "mean_within_setting_se": 0.0002492701415828273,
+        "paired_mean": -5.32594632858851e-05,
+        "mean_within_setting_paired_se": 0.00027483007750802734
+      },
+      "gaussian_width": {
+        "mean": 0.02379660286940864,
+        "mean_within_setting_se": 0.00024964624345980187,
+        "paired_mean": 0.00043883533075828247,
+        "mean_within_setting_paired_se": 0.0002482443378512683
+      },
+      "envelope": {
+        "mean": 0.02335776753865036,
+        "mean_within_setting_se": 0.00025626979060351624,
+        "paired_mean": 0.0,
+        "mean_within_setting_paired_se": 0.0
+      }
+    }
+  },
+  "reproduction_max_error": 2.7755575615628914e-17
+}

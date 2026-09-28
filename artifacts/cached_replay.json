@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "rows": [
+    {
+      "case": "SummEval_coherence__GPT4",
+      "M": 100,
+      "L": 16,
+      "T": 512,
+      "replications": 1000,
+      "iid_max_absolute_difference": {
+        "uniform": 0.0,
+        "target_mixture": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0,
+        "dyadic": 0.0,
+        "generic_minimax": 0.0,
+        "gaussian_width": 0.0,
+        "envelope": 0.0
+      },
+      "finite_max_absolute_difference": {
+        "envelope": 0.0,
+        "geometric_grid": 0.0,
+        "harmonic": 0.0
+      }
+    }
+  ]
+}
