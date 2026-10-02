@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FIGURES = ROOT / "figures"
 INPUTS = ROOT / "results" / "figure_inputs"
 BLUE, ORANGE, GRAY, PURPLE = "#0072B2", "#D55E00", "#737373", "#8856A7"
-AUDIT_128_COLOR = "#B86B80"
+AUDIT_128_COLOR = "#D995AA"
 
 
 def configure():
@@ -50,7 +50,11 @@ def save(fig, name):
 
 
 def reconstruction(protocol, color_128=AUDIT_128_COLOR):
-    """Draw the first saved audit and its repeated-audit pointwise ranges."""
+    """Draw a typical saved audit and the pointwise ranges of all audits.
+
+    The typical audit has the median maximum error (the lower median of
+    the saved replications), so the drawn curve is representative.
+    """
     configure()
     plan = json.loads((INPUTS / "curve_reconstruction.json").read_text())
     rows = plan["audits"]
@@ -66,7 +70,7 @@ def reconstruction(protocol, color_128=AUDIT_128_COLOR):
             alpha = .20 if budget == 128 else .13
             ax.fill_between(k, row["pointwise_q025"], row["pointwise_q975"],
                             color=color, alpha=alpha, lw=0)
-            ax.plot(k, row["first_estimate"], color=color, ls=style, lw=1.35)
+            ax.plot(k, row["typical_estimate"], color=color, ls=style, lw=1.35)
         ax.plot(k, row["truth"], color="#222222", lw=1.5)
         ax.set_xscale("log", base=2)
         ax.set_xticks([1, 4, 16, 32], [1, 4, 16, 32])
@@ -240,7 +244,7 @@ def reference_curves():
         ax.grid(axis='y', lw=.5, alpha=.18)
         ax.set_xlabel('Candidate budget $k$', fontsize=9.5)
         ax.legend(frameon=False, loc='lower right' if i else 'upper left',
-                  fontsize=9.5, handlelength=1.45, labelspacing=.15)
+                  fontsize=8.5, handlelength=2.6, labelspacing=.15, borderaxespad=.3)
     axes[0].set_ylabel('Selected-answer correctness', fontsize=9.5)
     axes[0].set_title('(a) MATH: different judges', fontsize=9.5, loc='left')
     axes[1].set_title('(b) Skywork: different tasks', fontsize=9.5, loc='left')
@@ -262,8 +266,8 @@ def reference_curves():
     axes[2].set_xlabel('Judge rank $r$', fontsize=9.5)
     axes[2].set_ylabel('Selection probability', fontsize=9.5)
     axes[2].set_title('(c) Selection across ranks', fontsize=9.5, loc='left')
-    axes[2].legend(frameon=False, loc='upper left', fontsize=9.5,
-                   handlelength=1.4, labelspacing=.15)
+    axes[2].legend(frameon=False, loc='upper left', fontsize=8.5,
+                   handlelength=2.6, labelspacing=.15)
     axes[2].grid(axis='y', alpha=.18, lw=.5)
     save(fig, "reference_curves")
     return {"reference_curves": curves, "rank_probabilities": probabilities}
@@ -313,7 +317,7 @@ def allocation_geometry():
         axes[0].minorticks_off()
         axes[1].set(ylim=(0, 6.4), ylabel="Importance ratio $b_r/q_r$")
         axes[1].set_yticks([0, 2, 4, 6])
-        for ax, title in zip(axes, ["(a) Rank allocations", "(b) Coverage of selection weights"]):
+        for ax, title in zip(axes, ["(a) Rank allocations", "(b) Importance ratios"]):
             ax.set_title(title, loc="left", pad=5)
             ax.set_xlim(1, 32)
             ax.set_xticks([1, 8, 16, 24, 32])

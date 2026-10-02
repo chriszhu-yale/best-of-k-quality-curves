@@ -1,7 +1,8 @@
 """Replay Envelope audits, retaining trajectories for the curve-reconstruction figures.
 
-The first replication is the displayed audit. Exact reproduction of the saved
-stored summaries verifies that the plotted trajectories use the original protocol.
+The displayed audit is the typical replication, whose maximum error is the lower
+median over all replications. Exact reproduction of the saved stored summaries
+verifies that the plotted trajectories use the original protocol.
 """
 from pathlib import Path
 import hashlib
@@ -39,7 +40,7 @@ def replay(Y, A, record, budget, reps):
     u = rng.random((reps, budget))
     rr = np.minimum(np.searchsorted(q.cumsum(), u), L - 1)
     iid = .5 + (weighted_sums(rr, Y[ii, rr] - .5, L) / q) @ A.T / budget
-    # Compute the displayed estimates again directly from the sampled records.
+    # Compute the first replication's estimates again directly from the sampled records.
     direct_mu = np.array([Y[ids, r].mean() for r, ids in enumerate(first_addresses)])
     assert np.max(abs(A @ direct_mu - finite[0])) < 1e-12
     direct_iid = .5 + ((Y[ii[0], rr[0]] - .5)[None, :] * A[:, rr[0]] / q[rr[0]]).mean(1)
@@ -83,9 +84,12 @@ def main():
                 diffs = {k: abs(v - ref[k]) for k, v in diagnostics.items()}
                 assert max(diffs.values()) < 1e-12, (key, diffs)
                 lo, hi = np.quantile(est, [.025, .975], axis=0)
+                typical = int(np.argsort(err, kind="stable")[(len(err) - 1) // 2])
                 row = dict(case=name, protocol=protocol, budget=budget, M=Y.shape[0], L=32,
                     total_records=int(Y.size), replications=len(est), selected_replication=0,
                     truth=truth.tolist(), first_estimate=est[0].tolist(),
+                    typical_replication=typical, typical_estimate=est[typical].tolist(),
+                    typical_sup_error=float(err[typical]),
                     pointwise_q025=lo.tolist(), pointwise_q975=hi.tolist(),
                     **diagnostics, reference_summary_max_abs_difference=max(diffs.values()),
                     first_sup_error=float(err[0]), first_error_percentile=float(np.mean(err <= err[0])))
