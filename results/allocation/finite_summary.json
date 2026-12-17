@@ -1,5 +1,5 @@
 {
-  "protocol": "distinct v8 Table 3 budgets; proportional quota",
+  "protocol": "distinct primary budgets; proportional quota",
   "cases": 26,
   "groups": {
     "PPE": {

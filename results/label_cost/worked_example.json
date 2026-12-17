@@ -1,0 +1,120 @@
+{
+  "example_M1000_L256": [
+    {
+      "n": 2048,
+      "share": 0.008,
+      "envelope": 0.06516476673726783,
+      "uniform": 0.6378720080886492,
+      "top_quota": 603,
+      "top8_share": 0.52001953125,
+      "bottom_half_share": 0.13623046875,
+      "quotas_from_top": [
+        603,
+        152,
+        90,
+        64,
+        50,
+        41
+      ]
+    },
+    {
+      "n": 4096,
+      "share": 0.016,
+      "envelope": 0.043047936250635216,
+      "uniform": 0.44922305549287483,
+      "top_quota": 1000,
+      "top8_share": 0.4853515625,
+      "bottom_half_share": 0.15625,
+      "quotas_from_top": [
+        1000,
+        324,
+        193,
+        137,
+        107,
+        88
+      ]
+    },
+    {
+      "n": 8192,
+      "share": 0.032,
+      "envelope": 0.027023793476635433,
+      "uniform": 0.3150582184739971,
+      "top_quota": 1000,
+      "top8_share": 0.40185546875,
+      "bottom_half_share": 0.1873779296875,
+      "quotas_from_top": [
+        1000,
+        753,
+        447,
+        319,
+        248,
+        203
+      ]
+    },
+    {
+      "n": 16384,
+      "share": 0.064,
+      "envelope": 0.01701299366676329,
+      "uniform": 0.21907041048219197,
+      "top_quota": 1000,
+      "top8_share": 0.332275390625,
+      "bottom_half_share": 0.203125,
+      "quotas_from_top": [
+        1000,
+        1000,
+        1000,
+        713,
+        555,
+        455
+      ]
+    }
+  ],
+  "separate_audits_n4096": {
+    "grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "labels_each": 455,
+    "radius_single": 0.06366878109277332,
+    "radius_simultaneous": 0.08042540760485312
+  },
+  "separate_audits_n8192": {
+    "grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "labels_each": 910,
+    "radius_single": 0.045020626860581864,
+    "radius_simultaneous": 0.05686935109708376
+  },
+  "one_budget_alone": [
+    {
+      "error": 0.027,
+      "labels": 2531
+    },
+    {
+      "error": 0.043,
+      "labels": 998
+    }
+  ],
+  "sal_llama1b_math500_L2048": {
+    "pools": 500,
+    "random_response": 0.2593203125,
+    "selected_by_judge": 0.436,
+    "pool_contains_correct": 0.952
+  }
+}

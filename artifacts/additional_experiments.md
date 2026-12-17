@@ -25,7 +25,7 @@ $$
 
 $$
 
-The correction is conditionally unbiased given the pilot. Pilot observations affect fitting but are not reused in this correction; every pilot and subsequent query is charged, including repeated records. The paper’s “A paid pilot” argument in the Oracle analysis appendix gives the corresponding Envelope guarantee.
+The correction is conditionally unbiased given the pilot. Pilot observations affect fitting but are not reused in this correction; every pilot and subsequent query is charged, including repeated records. The paragraph “A pilot sample counted in the label budget” in Appendix A.2 of the paper gives the corresponding Envelope guarantee.
 
 ### Learning the allocation
 
@@ -36,7 +36,7 @@ $$
  \qquad q^{\mathrm{pilot}}\in\operatorname*{arg\,min}_{q\in\Delta_L}\max_k\sum_r\frac{a_{kr}^2\widehat v_r}{q_r}.
 
 $$
-This is a Neyman-type allocation for several residual means. For one target, the objective gives $q_r\propto a_{kr}\sqrt{\widehat v_r}$. Variance-adaptive stratified sampling studies the related problem of learning an allocation for one weighted mean [Carpentier, Munos, and Antos (2015)](https://www.jmlr.org/papers/v16/carpentier15a.html). Here the optimizer protects all candidate budgets. We use the dual solver in the paper’s “Allocation objectives and implementation” appendix, with a checked relative gap of at most $10^{-4}$ for each fitted objective. Pilot-MMV then uses the residual-corrected estimator above with its learned proposal.
+This is a Neyman-type allocation for several residual means. For one target, the objective gives $q_r\propto a_{kr}\sqrt{\widehat v_r}$. Variance-adaptive stratified sampling studies the related problem of learning an allocation for one weighted mean [Carpentier, Munos, and Antos (2015)](https://www.jmlr.org/papers/v16/carpentier15a.html). Here the optimizer protects all candidate budgets. We use the dual solver of Appendix D.2 of the paper, with a checked relative gap of at most $10^{-4}$ for each fitted objective. Pilot-MMV then uses the residual-corrected estimator above with its learned proposal.
 
 The shared pilot and post-pilot pool draws pair the two learned procedures; shared uniform variables pair their rank draws. Complete outcomes are used only to evaluate accuracy. Table A1 gives collection summaries, and Table A2 gives paired differences at both pilot fractions and both SAL budgets. All fitting choices are fixed across settings. At pilot fraction $1/8$ and the main label budgets, the mean total-variation distance $\tfrac12\sum_r|q_r^{\mathrm{pilot}}-q_r^{\mathrm{env}}|$ is 0.106 on PPE, 0.279 on SummEval, and 0.160–0.174 on SAL. Fitting changes the proposals as well as the predictions. A pilot improves the final error only when its reduction in residual variation offsets the smaller correction sample. The paired results report this tradeoff without selecting a pilot fraction separately for each dataset.
 
@@ -174,7 +174,3 @@ Mean ±1.96 paired Monte Carlo SE, in percentage points, at $\rho=0.1$. Both lab
 At $n=8L$, Harmonic and Grid-mixture have lower mean regret than Envelope in all nine configurations, by 0.006–0.017 and 0.007–0.021 percentage points, respectively. Some displayed paired intervals include zero. These results concern the chosen candidate budget; full-curve error also measures inaccuracies at candidate counts that the decision does not select.
 
 The complete absolute-regret table remains in [`tables/budget_comparisons.tex`](../tables/budget_comparisons.tex). The paired table is also retained in [`tables/budget_paired.tex`](../tables/budget_paired.tex), and its unrounded split-level summaries are in [`results/budget_explicit_allocations/summary.json`](../results/budget_explicit_allocations/summary.json). Original six-method decisions are retained in [`results/large_pool/heldout/`](../results/large_pool/heldout/); the Harmonic and Grid-mixture decisions and replayed Envelope control are retained in [`results/budget_explicit_allocations/`](../results/budget_explicit_allocations/).
-
-## Archived source and transcription
-
-The original paid-prediction subsection is preserved verbatim in [`archive/paid_prediction_and_paired_regret/learning_v11_H2.tex`](archive/paid_prediction_and_paired_regret/learning_v11_H2.tex). Its two result tables and the original paired-regret table are preserved byte for byte in the same archive’s [`tables/`](archive/paid_prediction_and_paired_regret/tables/) directory. The subsection’s relative `tables/...` inputs resolve from that archive directory; its remaining labels and custom notation refer to the paper and it is not a standalone LaTeX document. [`source_manifest.json`](archive/paid_prediction_and_paired_regret/source_manifest.json) records source hashes and the extraction boundary. Every displayed numeric entry, sign, uncertainty multiplier, setting, and budget is retained in the Markdown tables above.

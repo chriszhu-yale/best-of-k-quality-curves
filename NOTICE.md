@@ -4,4 +4,4 @@
 
 Dataset publishers, source URLs, revisions, and byte hashes are recorded in `DATA.md`, `configs/data_sources.json`, and `configs/large_pool_design.json`. Those files identify the public provenance of the evidence; their external project and author names are third-party attribution.
 
-The original accompanying research code has no repository-wide redistribution license assigned in this repository. This notice does not extend third-party licenses to other material.
+The original code in this repository is released under the MIT License in `LICENSE`. That license does not cover third-party material: the files in `experiments/vendor_qwen_math/` keep their upstream MIT license, and the datasets listed in `DATA.md` keep their own terms.

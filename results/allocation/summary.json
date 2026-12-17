@@ -1,5 +1,5 @@
 {
-  "protocol": "iid v8 Table 3; same original seeds and complete setting set",
+  "protocol": "iid primary budgets; fixed paired seeds and complete setting set",
   "reps": 1000,
   "methods": [
     "uniform",

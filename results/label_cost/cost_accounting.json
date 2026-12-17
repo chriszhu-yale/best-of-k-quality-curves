@@ -1,0 +1,180 @@
+{
+  "c_g": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "rows": [
+    {
+      "design": "PPE, n=512",
+      "M": 512,
+      "L": 32,
+      "n": 512,
+      "share_labelled": 0.03125,
+      "top_rank_quota": 195,
+      "smallest_quota": 6,
+      "expected_inputs_opened": 343.2746728073206,
+      "fraction_inputs_opened": 0.670458345326798,
+      "cost_ratio": {
+        "0.001": 31.038759689922475,
+        "0.01": 24.484848484848484,
+        "0.1": 8.380952380952381,
+        "1.0": 1.9393939393939394
+      }
+    },
+    {
+      "design": "SummEval, n=512",
+      "M": 100,
+      "L": 16,
+      "n": 512,
+      "share_labelled": 0.32,
+      "top_rank_quota": 100,
+      "smallest_quota": 18,
+      "expected_inputs_opened": 100.0,
+      "fraction_inputs_opened": 1.0,
+      "cost_ratio": {
+        "0.001": 3.1183800623052957,
+        "0.01": 3.0606060606060606,
+        "0.1": 2.619047619047619,
+        "1.0": 1.5151515151515151
+      }
+    },
+    {
+      "design": "WMT22 en-de, n=512",
+      "M": 1315,
+      "L": 14,
+      "n": 512,
+      "share_labelled": 0.027810972297664313,
+      "top_rank_quota": 220,
+      "smallest_quota": 16,
+      "expected_inputs_opened": 440.2223959865719,
+      "fraction_inputs_opened": 0.33476988287952236,
+      "cost_ratio": {
+        "0.001": 34.743707697818664,
+        "0.01": 26.71182301393478,
+        "0.1": 8.606459838504039,
+        "1.0": 1.9458830990381568
+      }
+    },
+    {
+      "design": "WMT22 zh-en, n=512",
+      "M": 1875,
+      "L": 14,
+      "n": 512,
+      "share_labelled": 0.019504761904761903,
+      "top_rank_quota": 220,
+      "smallest_quota": 16,
+      "expected_inputs_opened": 460.3929086303148,
+      "fraction_inputs_opened": 0.24554288460283458,
+      "cost_ratio": {
+        "0.001": 48.81792847189967,
+        "0.01": 34.2317624273725,
+        "0.1": 9.204654128147913,
+        "1.0": 1.961736790972274
+      }
+    },
+    {
+      "design": "MATH500 audit split, L=1024, n=2L",
+      "M": 250,
+      "L": 1024,
+      "n": 2048,
+      "share_labelled": 0.008,
+      "top_rank_quota": 250,
+      "smallest_quota": 1,
+      "expected_inputs_opened": 250.0,
+      "fraction_inputs_opened": 1.0,
+      "cost_ratio": {
+        "0.001": 111.2222222222222,
+        "0.01": 56.11111111111111,
+        "0.1": 10.185185185185185,
+        "1.0": 1.9841269841269842
+      }
+    },
+    {
+      "design": "MATH500 audit split, L=1024, n=8L",
+      "M": 250,
+      "L": 1024,
+      "n": 8192,
+      "share_labelled": 0.032,
+      "top_rank_quota": 250,
+      "smallest_quota": 3,
+      "expected_inputs_opened": 250.0,
+      "fraction_inputs_opened": 1.0,
+      "cost_ratio": {
+        "0.001": 30.33333333333333,
+        "0.01": 24.047619047619047,
+        "0.1": 8.333333333333334,
+        "1.0": 1.937984496124031
+      }
+    },
+    {
+      "design": "MATH500 audit split, L=2048, n=2L",
+      "M": 250,
+      "L": 2048,
+      "n": 4096,
+      "share_labelled": 0.008,
+      "top_rank_quota": 250,
+      "smallest_quota": 1,
+      "expected_inputs_opened": 250.0,
+      "fraction_inputs_opened": 1.0,
+      "cost_ratio": {
+        "0.001": 111.2222222222222,
+        "0.01": 56.11111111111111,
+        "0.1": 10.185185185185185,
+        "1.0": 1.9841269841269842
+      }
+    },
+    {
+      "design": "MATH500 audit split, L=2048, n=8L",
+      "M": 250,
+      "L": 2048,
+      "n": 16384,
+      "share_labelled": 0.032,
+      "top_rank_quota": 250,
+      "smallest_quota": 3,
+      "expected_inputs_opened": 250.0,
+      "fraction_inputs_opened": 1.0,
+      "cost_ratio": {
+        "0.001": 30.33333333333333,
+        "0.01": 24.047619047619047,
+        "0.1": 8.333333333333334,
+        "1.0": 1.937984496124031
+      }
+    },
+    {
+      "design": "GSM8K audit split, L=1024, n=2L",
+      "M": 659,
+      "L": 1024,
+      "n": 2048,
+      "share_labelled": 0.0030349013657056147,
+      "top_rank_quota": 410,
+      "smallest_quota": 1,
+      "expected_inputs_opened": 638.8383610410278,
+      "fraction_inputs_opened": 0.9694057071942759,
+      "cost_ratio": {
+        "0.001": 248.085370440015,
+        "0.01": 77.48428405122235,
+        "0.1": 10.6759941089838,
+        "1.0": 1.993948562783661
+      }
+    },
+    {
+      "design": "GSM8K audit split, L=1024, n=8L",
+      "M": 659,
+      "L": 1024,
+      "n": 8192,
+      "share_labelled": 0.012139605462822459,
+      "top_rank_quota": 659,
+      "smallest_quota": 2,
+      "expected_inputs_opened": 659.0,
+      "fraction_inputs_opened": 1.0,
+      "cost_ratio": {
+        "0.001": 76.18189167340338,
+        "0.01": 45.61960246744345,
+        "0.1": 9.809201623815968,
+        "1.0": 1.9760119940029985
+      }
+    }
+  ]
+}

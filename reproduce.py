@@ -4,6 +4,12 @@ import argparse
 import subprocess
 import sys
 ROOT=Path(__file__).resolve().parent
+# Closed-form checks and analyses for Sections 4.1 and 5.2 and Appendices J to M;
+# `analyses` runs all of them in this order.
+ANALYSES={'instance-bound':['instance_lower_bound.py'],'variance-ratio':['variance_ratio.py'],
+          'worked-example':['worked_example.py'],'label-cost':['cost_accounting.py'],
+          'small-budgets':['small_pool_budgets.py'],'judges':['judge_evaluation.py'],
+          'sal-curve':['sal_curve_values.py']}
 
 def run(script,*args):
     command=[sys.executable,str(ROOT/'experiments'/script),*map(str,args)]
@@ -12,7 +18,7 @@ def run(script,*args):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('stage',choices=['quick','figures','tables','budget-tables','budget-explicit','prepare-small','prepare-wmt','prepare-sal','prepare-large','audit','allocation','pool','prediction','scaling','cost','lower-simulation','theory','budget-prepare','budget-run','large-prepare','large-point','large-budget'])
+    p.add_argument('stage',choices=['quick','figures','tables','budget-tables','budget-explicit','prepare-small','prepare-wmt','prepare-sal','prepare-large','audit','allocation','pool','prediction','scaling','cost','lower-simulation','theory','budget-prepare','budget-run','large-prepare','large-point','large-budget','analyses',*ANALYSES])
     p.add_argument('--index',type=int,default=0)
     p.add_argument('--kind',default='existing',choices=['existing','wmt','1024','2048'])
     p.add_argument('--case',default='')
@@ -60,4 +66,9 @@ def main():
     elif a.stage=='large-prepare':run('large_pool_experiments.py','prepare')
     elif a.stage=='large-point':run('large_pool_experiments.py','point','--index',a.index)
     elif a.stage=='large-budget':run('large_pool_experiments.py','heldout','--index',a.index)
+    elif a.stage=='analyses':
+        for scripts in ANALYSES.values():
+            for script in scripts:run(script)
+    elif a.stage in ANALYSES:
+        for script in ANALYSES[a.stage]:run(script)
 if __name__=='__main__':main()

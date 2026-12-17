@@ -244,7 +244,7 @@ def reference_curves():
         ax.grid(axis='y', lw=.5, alpha=.18)
         ax.set_xlabel('Candidate budget $k$', fontsize=9.5)
         ax.legend(frameon=False, loc='lower right' if i else 'upper left',
-                  fontsize=8.5, handlelength=2.6, labelspacing=.15, borderaxespad=.3)
+                  fontsize=9.5, handlelength=1.45, labelspacing=.15)
     axes[0].set_ylabel('Selected-answer correctness', fontsize=9.5)
     axes[0].set_title('(a) MATH: different judges', fontsize=9.5, loc='left')
     axes[1].set_title('(b) Skywork: different tasks', fontsize=9.5, loc='left')
@@ -266,8 +266,8 @@ def reference_curves():
     axes[2].set_xlabel('Judge rank $r$', fontsize=9.5)
     axes[2].set_ylabel('Selection probability', fontsize=9.5)
     axes[2].set_title('(c) Selection across ranks', fontsize=9.5, loc='left')
-    axes[2].legend(frameon=False, loc='upper left', fontsize=8.5,
-                   handlelength=2.6, labelspacing=.15)
+    axes[2].legend(frameon=False, loc='upper left', fontsize=9.5,
+                   handlelength=1.4, labelspacing=.15)
     axes[2].grid(axis='y', alpha=.18, lw=.5)
     save(fig, "reference_curves")
     return {"reference_curves": curves, "rank_probabilities": probabilities}
@@ -317,7 +317,7 @@ def allocation_geometry():
         axes[0].minorticks_off()
         axes[1].set(ylim=(0, 6.4), ylabel="Importance ratio $b_r/q_r$")
         axes[1].set_yticks([0, 2, 4, 6])
-        for ax, title in zip(axes, ["(a) Rank allocations", "(b) Importance ratios"]):
+        for ax, title in zip(axes, ["(a) Rank allocations", "(b) Coverage of selection weights"]):
             ax.set_title(title, loc="left", pad=5)
             ax.set_xlim(1, 32)
             ax.set_xticks([1, 8, 16, 24, 32])

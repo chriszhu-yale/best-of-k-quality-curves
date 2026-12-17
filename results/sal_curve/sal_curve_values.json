@@ -1,0 +1,11 @@
+{
+  "M": 500,
+  "L": 2048,
+  "theta_1": 0.2593203125,
+  "theta_138": 0.43944837286753236,
+  "theta_L": 0.436,
+  "peak_k": 701,
+  "peak": 0.4449104991904626,
+  "peak_minus_theta_138_points": 0.546212632293025,
+  "pools_with_a_correct_response": 0.952
+}

@@ -1,0 +1,306 @@
+{
+  "groups": {
+    "PPE": {
+      "settings": 15,
+      "scale_min": 0.9199659773436075,
+      "scale_max": 0.9934732629396792
+    },
+    "SummEval": {
+      "settings": 4,
+      "scale_min": 0.034505459145176776,
+      "scale_max": 0.1370124927899331
+    },
+    "WMT22": {
+      "settings": 4,
+      "scale_min": 0.03014737850692653,
+      "scale_max": 0.12965907322406253
+    },
+    "SAL_1024": {
+      "settings": 1,
+      "scale_min": 0.9089016704458086,
+      "scale_max": 0.9089016704458086
+    },
+    "SAL_2048": {
+      "settings": 1,
+      "scale_min": 0.9101161150790782,
+      "scale_max": 0.9101161150790782
+    }
+  },
+  "rows": [
+    {
+      "case": "PPE_gpqa__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.2393859624862671,
+      "min_rank_variance": 0.20467758178710938,
+      "max_rank_variance": 0.2492523193359375,
+      "Vstar": 0.526208427147277,
+      "scale": 0.9767930914617163,
+      "relative_gap": 7.394481754367392e-08
+    },
+    {
+      "case": "PPE_gpqa__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.23900949954986572,
+      "min_rank_variance": 0.2021484375,
+      "max_rank_variance": 0.24953842163085938,
+      "Vstar": 0.5246880356600294,
+      "scale": 0.9739708107371149,
+      "relative_gap": 9.187310563824295e-08
+    },
+    {
+      "case": "PPE_gpqa__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.2401219606399536,
+      "min_rank_variance": 0.21978378295898438,
+      "max_rank_variance": 0.24847412109375,
+      "Vstar": 0.5241437512551538,
+      "scale": 0.9729604634696735,
+      "relative_gap": 2.7242567706977828e-08
+    },
+    {
+      "case": "PPE_ifeval__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.24636709690093994,
+      "min_rank_variance": 0.23077011108398438,
+      "max_rank_variance": 0.24993896484375,
+      "Vstar": 0.5263903453114676,
+      "scale": 0.9771307835183717,
+      "relative_gap": 2.0287267984954254e-08
+    },
+    {
+      "case": "PPE_ifeval__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.2439509630203247,
+      "min_rank_variance": 0.22497177124023438,
+      "max_rank_variance": 0.2499847412109375,
+      "Vstar": 0.5131622234154981,
+      "scale": 0.952575612193873,
+      "relative_gap": 1.1317546432843008e-08
+    },
+    {
+      "case": "PPE_ifeval__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.24834907054901123,
+      "min_rank_variance": 0.24505615234375,
+      "max_rank_variance": 0.24999618530273438,
+      "Vstar": 0.531481591940816,
+      "scale": 0.9865815909891602,
+      "relative_gap": 1.6739598002927565e-08
+    },
+    {
+      "case": "PPE_math__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.21119213104248047,
+      "min_rank_variance": 0.0849609375,
+      "max_rank_variance": 0.2499847412109375,
+      "Vstar": 0.5051303953183021,
+      "scale": 0.9376662458812095,
+      "relative_gap": 8.641545946047128e-08
+    },
+    {
+      "case": "PPE_math__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.21285533905029297,
+      "min_rank_variance": 0.10494613647460938,
+      "max_rank_variance": 0.24993896484375,
+      "Vstar": 0.5067431535129437,
+      "scale": 0.940659985588619,
+      "relative_gap": 4.3216580468483e-08
+    },
+    {
+      "case": "PPE_math__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.22242021560668945,
+      "min_rank_variance": 0.15597152709960938,
+      "max_rank_variance": 0.24419784545898438,
+      "Vstar": 0.49559507965250627,
+      "scale": 0.9199659773436075,
+      "relative_gap": 3.4013946477079984e-08
+    },
+    {
+      "case": "PPE_mbpp_plus__ArmoRM-Llama3-8B-v0.1",
+      "M": 507,
+      "L": 32,
+      "mean_rank_variance": 0.2450036277130042,
+      "min_rank_variance": 0.23528587934595901,
+      "max_rank_variance": 0.24992122124575689,
+      "Vstar": 0.5266359818365198,
+      "scale": 0.9775867550465787,
+      "relative_gap": 1.2699476056578763e-08
+    },
+    {
+      "case": "PPE_mbpp_plus__Skywork-Reward-Llama-3.1-8B",
+      "M": 507,
+      "L": 32,
+      "mean_rank_variance": 0.2451524320265781,
+      "min_rank_variance": 0.2388649634894498,
+      "max_rank_variance": 0.24999124680508245,
+      "Vstar": 0.5336252682191692,
+      "scale": 0.9905608662553841,
+      "relative_gap": 1.0407307749140506e-07
+    },
+    {
+      "case": "PPE_mbpp_plus__internlm2-1_8b-reward",
+      "M": 507,
+      "L": 32,
+      "mean_rank_variance": 0.2447339806807265,
+      "min_rank_variance": 0.23011176857330862,
+      "max_rank_variance": 0.24999902742278715,
+      "Vstar": 0.5339060101622963,
+      "scale": 0.9910820034633471,
+      "relative_gap": 2.2140326977744703e-07
+    },
+    {
+      "case": "PPE_mmlu_pro__ArmoRM-Llama3-8B-v0.1",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.23442089557647705,
+      "min_rank_variance": 0.1595306396484375,
+      "max_rank_variance": 0.24999618530273438,
+      "Vstar": 0.500433122209604,
+      "scale": 0.9289467657577927,
+      "relative_gap": 7.382662264801678e-08
+    },
+    {
+      "case": "PPE_mmlu_pro__Skywork-Reward-Llama-3.1-8B",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.23826706409454346,
+      "min_rank_variance": 0.18651962280273438,
+      "max_rank_variance": 0.24999618530273438,
+      "Vstar": 0.5078815400065594,
+      "scale": 0.942773155969423,
+      "relative_gap": 8.433322062036878e-08
+    },
+    {
+      "case": "PPE_mmlu_pro__internlm2-1_8b-reward",
+      "M": 512,
+      "L": 32,
+      "mean_rank_variance": 0.24635398387908936,
+      "min_rank_variance": 0.22497177124023438,
+      "max_rank_variance": 0.25,
+      "Vstar": 0.5351942060954379,
+      "scale": 0.9934732629396792,
+      "relative_gap": 1.5756027370009886e-08
+    },
+    {
+      "case": "SummEval_coherence__GPT4",
+      "M": 100,
+      "L": 16,
+      "mean_rank_variance": 0.047591232638888904,
+      "min_rank_variance": 0.023738888888888924,
+      "max_rank_variance": 0.06912430555555554,
+      "Vstar": 0.0677618159350073,
+      "scale": 0.1370124927899331,
+      "relative_gap": 4.141314202136422e-08
+    },
+    {
+      "case": "SummEval_consistency__GPT4",
+      "M": 100,
+      "L": 16,
+      "mean_rank_variance": 0.03298845486111112,
+      "min_rank_variance": 0.00013611111111111132,
+      "max_rank_variance": 0.15259097222222223,
+      "Vstar": 0.017065250939804644,
+      "scale": 0.034505459145176776,
+      "relative_gap": 6.148668244030808e-08
+    },
+    {
+      "case": "SummEval_fluency__GPT4",
+      "M": 100,
+      "L": 16,
+      "mean_rank_variance": 0.022323697916666663,
+      "min_rank_variance": 0.0022298611111111234,
+      "max_rank_variance": 0.10093333333333337,
+      "Vstar": 0.019915348592987915,
+      "scale": 0.040268276725684345,
+      "relative_gap": 7.508321889279372e-08
+    },
+    {
+      "case": "SummEval_relevance__GPT4",
+      "M": 100,
+      "L": 16,
+      "mean_rank_variance": 0.0290765625,
+      "min_rank_variance": 0.010340972222222222,
+      "max_rank_variance": 0.05142430555555556,
+      "Vstar": 0.03901196542762959,
+      "scale": 0.07888110078101972,
+      "relative_gap": 1.777804818179941e-08
+    },
+    {
+      "case": "WMT22_en-de_refA",
+      "M": 1315,
+      "L": 14,
+      "mean_rank_variance": 0.010250635193387583,
+      "min_rank_variance": 0.005662558207289297,
+      "max_rank_variance": 0.026622692371437936,
+      "Vstar": 0.014642542804203715,
+      "scale": 0.03014737850692653,
+      "relative_gap": 8.964611630224886e-08
+    },
+    {
+      "case": "WMT22_en-de_src",
+      "M": 1315,
+      "L": 14,
+      "mean_rank_variance": 0.01037176729624949,
+      "min_rank_variance": 0.006732084396189058,
+      "max_rank_variance": 0.025791124472523925,
+      "Vstar": 0.016528445253255915,
+      "scale": 0.03403024336987875,
+      "relative_gap": 2.1208659982793296e-08
+    },
+    {
+      "case": "WMT22_zh-en_refA",
+      "M": 1875,
+      "L": 14,
+      "mean_rank_variance": 0.03857135530699184,
+      "min_rank_variance": 0.02522811021539566,
+      "max_rank_variance": 0.06646596091903986,
+      "Vstar": 0.060141222728732964,
+      "scale": 0.12382413558333352,
+      "relative_gap": 9.282486835990927e-08
+    },
+    {
+      "case": "WMT22_zh-en_src",
+      "M": 1875,
+      "L": 14,
+      "mean_rank_variance": 0.03866432733248996,
+      "min_rank_variance": 0.025673169150862644,
+      "max_rank_variance": 0.07061117589731492,
+      "Vstar": 0.06297524440476705,
+      "scale": 0.12965907322406253,
+      "relative_gap": 1.6476331752280068e-08
+    },
+    {
+      "case": "SAL_1024",
+      "M": 500,
+      "L": 1024,
+      "mean_rank_variance": 0.18003886328124993,
+      "min_rank_variance": 0.021516000000000073,
+      "max_rank_variance": 0.24897599999999995,
+      "Vstar": 0.6865482934801305,
+      "scale": 0.9089016704458086,
+      "relative_gap": 2.3170094258525391e-07
+    },
+    {
+      "case": "SAL_2048",
+      "M": 500,
+      "L": 2048,
+      "mean_rank_variance": 0.1799895664062499,
+      "min_rank_variance": 0.009900000000000072,
+      "max_rank_variance": 0.24870399999999843,
+      "Vstar": 0.7268710011979533,
+      "scale": 0.9101161150790782,
+      "relative_gap": 2.733004369465725e-07
+    }
+  ]
+}
